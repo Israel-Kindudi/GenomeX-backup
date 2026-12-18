@@ -1,0 +1,2707 @@
+{
+  "generated_at": "2026-10-06T23:00:15.021260Z",
+  "k_windows": 3,
+  "tf_filter": "M1",
+  "results": [
+    {
+      "source": "dataclean_jul_oct",
+      "name": "OHLC BreakX 1200",
+      "tf": "M1",
+      "strategy": "bb_macd_tm",
+      "t_min": "2026-07-24 01:53:00",
+      "t_max": "2026-10-01 14:21:00",
+      "bars": 100000,
+      "windows": [
+        {
+          "sharpe": -0.502391539121721,
+          "total_pnl": -906.9953571428487,
+          "trades": 191
+        },
+        {
+          "sharpe": -0.5368456304622954,
+          "total_pnl": -1078.7767857144208,
+          "trades": 198
+        },
+        {
+          "sharpe": -0.46214770457596177,
+          "total_pnl": -947.8810714284919,
+          "trades": 181
+        }
+      ],
+      "mean_sharpe": -0.5004616247199927,
+      "consistency": 0.0,
+      "total_trades": 570,
+      "total_pnl": -2933.6532142857614
+    },
+    {
+      "source": "dataclean_jul_oct",
+      "name": "OHLC BreakX 1200",
+      "tf": "M1",
+      "strategy": "rsi_vwma",
+      "t_min": "2026-07-24 01:53:00",
+      "t_max": "2026-10-01 14:21:00",
+      "bars": 100000,
+      "windows": [
+        {
+          "sharpe": -0.19815859486609588,
+          "total_pnl": -549.1296428565984,
+          "trades": 733
+        },
+        {
+          "sharpe": -0.18143373446102226,
+          "total_pnl": -435.52964285662165,
+          "trades": 625
+        },
+        {
+          "sharpe": -0.18154736840678248,
+          "total_pnl": -500.55214285659895,
+          "trades": 710
+        }
+      ],
+      "mean_sharpe": -0.18704656591130023,
+      "consistency": 0.0,
+      "total_trades": 2068,
+      "total_pnl": -1485.211428569819
+    },
+    {
+      "source": "dataclean_jul_oct",
+      "name": "OHLC BreakX 1200",
+      "tf": "M1",
+      "strategy": "trend_adx",
+      "t_min": "2026-07-24 01:53:00",
+      "t_max": "2026-10-01 14:21:00",
+      "bars": 100000,
+      "windows": [
+        {
+          "sharpe": -0.1565916654522955,
+          "total_pnl": -539.2707142856816,
+          "trades": 477
+        },
+        {
+          "sharpe": -0.15285569393912546,
+          "total_pnl": -535.54499999994,
+          "trades": 486
+        },
+        {
+          "sharpe": -0.1363822161834916,
+          "total_pnl": -452.42321428588184,
+          "trades": 457
+        }
+      ],
+      "mean_sharpe": -0.14860985852497086,
+      "consistency": 0.0,
+      "total_trades": 1420,
+      "total_pnl": -1527.2389285715035
+    },
+    {
+      "source": "dataclean_jul_oct",
+      "name": "OHLC BreakX 1800",
+      "tf": "M1",
+      "strategy": "bb_macd_tm",
+      "t_min": "2026-07-24 01:58:00",
+      "t_max": "2026-10-01 14:26:00",
+      "bars": 100000,
+      "windows": [
+        {
+          "sharpe": -0.9069582768787401,
+          "total_pnl": -938.3846428571705,
+          "trades": 193
+        },
+        {
+          "sharpe": -0.8265978696761921,
+          "total_pnl": -919.4460714285815,
+          "trades": 184
+        },
+        {
+          "sharpe": -0.9056936825020765,
+          "total_pnl": -929.7460714286135,
+          "trades": 185
+        }
+      ],
+      "mean_sharpe": -0.8797499430190029,
+      "consistency": 0.0,
+      "total_trades": 562,
+      "total_pnl": -2787.5767857143655
+    },
+    {
+      "source": "dataclean_jul_oct",
+      "name": "OHLC BreakX 1800",
+      "tf": "M1",
+      "strategy": "rsi_vwma",
+      "t_min": "2026-07-24 01:58:00",
+      "t_max": "2026-10-01 14:26:00",
+      "bars": 100000,
+      "windows": [
+        {
+          "sharpe": -0.5518448590269475,
+          "total_pnl": -648.4082142867555,
+          "trades": 498
+        },
+        {
+          "sharpe": -0.6072549385211917,
+          "total_pnl": -720.6185714297899,
+          "trades": 536
+        },
+        {
+          "sharpe": -0.588068480082669,
+          "total_pnl": -713.5117857157456,
+          "trades": 567
+        }
+      ],
+      "mean_sharpe": -0.5823894258769361,
+      "consistency": 0.0,
+      "total_trades": 1601,
+      "total_pnl": -2082.538571432291
+    },
+    {
+      "source": "dataclean_jul_oct",
+      "name": "OHLC BreakX 1800",
+      "tf": "M1",
+      "strategy": "trend_adx",
+      "t_min": "2026-07-24 01:58:00",
+      "t_max": "2026-10-01 14:26:00",
+      "bars": 100000,
+      "windows": [
+        {
+          "sharpe": -0.4544279951573414,
+          "total_pnl": -862.9778571426432,
+          "trades": 475
+        },
+        {
+          "sharpe": -0.4833166919199075,
+          "total_pnl": -903.1296428571368,
+          "trades": 487
+        },
+        {
+          "sharpe": -0.45631130383149787,
+          "total_pnl": -850.2060714285035,
+          "trades": 478
+        }
+      ],
+      "mean_sharpe": -0.46468533030291564,
+      "consistency": 0.0,
+      "total_trades": 1440,
+      "total_pnl": -2616.3135714282835
+    },
+    {
+      "source": "dataclean_jul_oct",
+      "name": "OHLC BreakX 600",
+      "tf": "M1",
+      "strategy": "bb_macd_tm",
+      "t_min": "2026-07-24 01:53:00",
+      "t_max": "2026-10-01 14:21:00",
+      "bars": 100000,
+      "windows": [
+        {
+          "sharpe": -0.018704935170230273,
+          "total_pnl": -43.849642857239814,
+          "trades": 132
+        },
+        {
+          "sharpe": -0.23346026564530395,
+          "total_pnl": -731.4964285713795,
+          "trades": 149
+        },
+        {
+          "sharpe": -0.0671907323636598,
+          "total_pnl": -163.79821428570722,
+          "trades": 124
+        }
+      ],
+      "mean_sharpe": -0.10645197772639801,
+      "consistency": 0.0,
+      "total_trades": 405,
+      "total_pnl": -939.1442857143265
+    },
+    {
+      "source": "dataclean_jul_oct",
+      "name": "OHLC BreakX 600",
+      "tf": "M1",
+      "strategy": "rsi_vwma",
+      "t_min": "2026-07-24 01:53:00",
+      "t_max": "2026-10-01 14:21:00",
+      "bars": 100000,
+      "windows": [
+        {
+          "sharpe": 0.06861176706872653,
+          "total_pnl": 479.0835714283312,
+          "trades": 871
+        },
+        {
+          "sharpe": 0.05644095410706968,
+          "total_pnl": 366.2982142857654,
+          "trades": 799
+        },
+        {
+          "sharpe": 0.08900758700823669,
+          "total_pnl": 740.7357142858236,
+          "trades": 1025
+        }
+      ],
+      "mean_sharpe": 0.0713534360613443,
+      "consistency": 1.0,
+      "total_trades": 2695,
+      "total_pnl": 1586.1174999999203
+    },
+    {
+      "source": "dataclean_jul_oct",
+      "name": "OHLC BreakX 600",
+      "tf": "M1",
+      "strategy": "trend_adx",
+      "t_min": "2026-07-24 01:53:00",
+      "t_max": "2026-10-01 14:21:00",
+      "bars": 100000,
+      "windows": [
+        {
+          "sharpe": 0.17415463282582877,
+          "total_pnl": 1025.162857142699,
+          "trades": 398
+        },
+        {
+          "sharpe": 0.16433932453630912,
+          "total_pnl": 961.726071428624,
+          "trades": 396
+        },
+        {
+          "sharpe": 0.21014427630444432,
+          "total_pnl": 1295.7657142858225,
+          "trades": 414
+        }
+      ],
+      "mean_sharpe": 0.1828794112221941,
+      "consistency": 1.0,
+      "total_trades": 1208,
+      "total_pnl": 3282.6546428571455
+    },
+    {
+      "source": "dataclean_jul_oct",
+      "name": "OHLC FX Vol 80",
+      "tf": "M1",
+      "strategy": "bb_macd_tm",
+      "t_min": "2026-07-19 13:45:00",
+      "t_max": "2026-10-01 14:11:00",
+      "bars": 100000,
+      "windows": [
+        {
+          "sharpe": -0.0600209733399691,
+          "total_pnl": -616.0528571427931,
+          "trades": 111
+        },
+        {
+          "sharpe": 0.05703588634457335,
+          "total_pnl": 718.4271428571665,
+          "trades": 103
+        },
+        {
+          "sharpe": 0.04251416715895965,
+          "total_pnl": 680.5378571428664,
+          "trades": 115
+        }
+      ],
+      "mean_sharpe": 0.0131763600545213,
+      "consistency": 0.6666666666666666,
+      "total_trades": 329,
+      "total_pnl": 782.9121428572398
+    },
+    {
+      "source": "dataclean_jul_oct",
+      "name": "OHLC FX Vol 80",
+      "tf": "M1",
+      "strategy": "rsi_vwma",
+      "t_min": "2026-07-19 13:45:00",
+      "t_max": "2026-10-01 14:11:00",
+      "bars": 100000,
+      "windows": [
+        {
+          "sharpe": -0.01605921405604717,
+          "total_pnl": -1931.0710714286834,
+          "trades": 1600
+        },
+        {
+          "sharpe": -0.0931140767142752,
+          "total_pnl": -13395.519285714465,
+          "trades": 1563
+        },
+        {
+          "sharpe": -0.027672452145760206,
+          "total_pnl": -3849.2499999999854,
+          "trades": 1369
+        }
+      ],
+      "mean_sharpe": -0.045615247638694185,
+      "consistency": 0.0,
+      "total_trades": 4532,
+      "total_pnl": -19175.840357143134
+    },
+    {
+      "source": "dataclean_jul_oct",
+      "name": "OHLC FX Vol 80",
+      "tf": "M1",
+      "strategy": "trend_adx",
+      "t_min": "2026-07-19 13:45:00",
+      "t_max": "2026-10-01 14:11:00",
+      "bars": 100000,
+      "windows": [
+        {
+          "sharpe": 0.0033419995853750206,
+          "total_pnl": 116.99821428572614,
+          "trades": 263
+        },
+        {
+          "sharpe": 0.09874039881179464,
+          "total_pnl": 4948.158928571516,
+          "trades": 291
+        },
+        {
+          "sharpe": 0.032487477710073015,
+          "total_pnl": 1559.4678571427794,
+          "trades": 270
+        }
+      ],
+      "mean_sharpe": 0.044856625369080895,
+      "consistency": 1.0,
+      "total_trades": 824,
+      "total_pnl": 6624.625000000022
+    },
+    {
+      "source": "dataclean_jul_oct",
+      "name": "OHLC GainX 400",
+      "tf": "M1",
+      "strategy": "bb_macd_tm",
+      "t_min": "2026-07-20 10:08:00",
+      "t_max": "2026-10-01 14:23:00",
+      "bars": 100000,
+      "windows": [
+        {
+          "sharpe": -0.4707053216186754,
+          "total_pnl": -1109.0542857142427,
+          "trades": 152
+        },
+        {
+          "sharpe": -0.4976090302547642,
+          "total_pnl": -1026.6496428570972,
+          "trades": 129
+        },
+        {
+          "sharpe": -0.4543983546671615,
+          "total_pnl": -948.1567857141927,
+          "trades": 138
+        }
+      ],
+      "mean_sharpe": -0.474237568846867,
+      "consistency": 0.0,
+      "total_trades": 419,
+      "total_pnl": -3083.8607142855326
+    },
+    {
+      "source": "dataclean_jul_oct",
+      "name": "OHLC GainX 400",
+      "tf": "M1",
+      "strategy": "rsi_vwma",
+      "t_min": "2026-07-20 10:08:00",
+      "t_max": "2026-10-01 14:23:00",
+      "bars": 100000,
+      "windows": [
+        {
+          "sharpe": -0.5710736094871367,
+          "total_pnl": -5200.748928571673,
+          "trades": 1038
+        },
+        {
+          "sharpe": -0.5763575855847475,
+          "total_pnl": -5763.550357142769,
+          "trades": 1154
+        },
+        {
+          "sharpe": -0.6016857509826503,
+          "total_pnl": -5897.885357142732,
+          "trades": 1115
+        }
+      ],
+      "mean_sharpe": -0.5830389820181782,
+      "consistency": 0.0,
+      "total_trades": 3307,
+      "total_pnl": -16862.184642857173
+    },
+    {
+      "source": "dataclean_jul_oct",
+      "name": "OHLC GainX 400",
+      "tf": "M1",
+      "strategy": "trend_adx",
+      "t_min": "2026-07-20 10:08:00",
+      "t_max": "2026-10-01 14:23:00",
+      "bars": 100000,
+      "windows": [
+        {
+          "sharpe": -0.33942676635311,
+          "total_pnl": -1997.3153571428993,
+          "trades": 362
+        },
+        {
+          "sharpe": -0.18648321397744844,
+          "total_pnl": -1177.897142857124,
+          "trades": 364
+        },
+        {
+          "sharpe": -0.3697672655777713,
+          "total_pnl": -2154.3457142855186,
+          "trades": 362
+        }
+      ],
+      "mean_sharpe": -0.29855908196944325,
+      "consistency": 0.0,
+      "total_trades": 1088,
+      "total_pnl": -5329.558214285542
+    },
+    {
+      "source": "dataclean_jul_oct",
+      "name": "OHLC GainX 600",
+      "tf": "M1",
+      "strategy": "bb_macd_tm",
+      "t_min": "2026-07-19 19:45:00",
+      "t_max": "2026-10-01 14:28:00",
+      "bars": 100000,
+      "windows": [
+        {
+          "sharpe": -0.6187809082356799,
+          "total_pnl": -1087.7782142857614,
+          "trades": 113
+        },
+        {
+          "sharpe": -0.3398637173485011,
+          "total_pnl": -726.1049999999959,
+          "trades": 136
+        },
+        {
+          "sharpe": -0.4903613220948172,
+          "total_pnl": -977.9271428570937,
+          "trades": 127
+        }
+      ],
+      "mean_sharpe": -0.48300198255966603,
+      "consistency": 0.0,
+      "total_trades": 376,
+      "total_pnl": -2791.810357142851
+    },
+    {
+      "source": "dataclean_jul_oct",
+      "name": "OHLC GainX 600",
+      "tf": "M1",
+      "strategy": "rsi_vwma",
+      "t_min": "2026-07-19 19:45:00",
+      "t_max": "2026-10-01 14:28:00",
+      "bars": 100000,
+      "windows": [
+        {
+          "sharpe": -0.6623933203784768,
+          "total_pnl": -5023.289285714025,
+          "trades": 952
+        },
+        {
+          "sharpe": -0.7152227038787837,
+          "total_pnl": -5707.237857142696,
+          "trades": 1020
+        },
+        {
+          "sharpe": -0.700871003507644,
+          "total_pnl": -5179.611428571559,
+          "trades": 945
+        }
+      ],
+      "mean_sharpe": -0.692829009254968,
+      "consistency": 0.0,
+      "total_trades": 2917,
+      "total_pnl": -15910.13857142828
+    },
+    {
+      "source": "dataclean_jul_oct",
+      "name": "OHLC GainX 600",
+      "tf": "M1",
+      "strategy": "trend_adx",
+      "t_min": "2026-07-19 19:45:00",
+      "t_max": "2026-10-01 14:28:00",
+      "bars": 100000,
+      "windows": [
+        {
+          "sharpe": -0.33986740693574563,
+          "total_pnl": -2266.2985714286187,
+          "trades": 451
+        },
+        {
+          "sharpe": -0.38542979549785766,
+          "total_pnl": -2558.0739285714226,
+          "trades": 456
+        },
+        {
+          "sharpe": -0.2972879535456415,
+          "total_pnl": -1934.3492857143137,
+          "trades": 433
+        }
+      ],
+      "mean_sharpe": -0.3408617186597483,
+      "consistency": 0.0,
+      "total_trades": 1340,
+      "total_pnl": -6758.721785714355
+    },
+    {
+      "source": "dataclean_jul_oct",
+      "name": "OHLC GainX 800",
+      "tf": "M1",
+      "strategy": "bb_macd_tm",
+      "t_min": "2026-07-15 22:20:00",
+      "t_max": "2026-09-23 10:48:00",
+      "bars": 100000,
+      "windows": [
+        {
+          "sharpe": -0.4465027261037751,
+          "total_pnl": -702.3846428571414,
+          "trades": 132
+        },
+        {
+          "sharpe": -0.6991848385052648,
+          "total_pnl": -1090.466071428542,
+          "trades": 142
+        },
+        {
+          "sharpe": -0.778867380389258,
+          "total_pnl": -1243.812857142897,
+          "trades": 142
+        }
+      ],
+      "mean_sharpe": -0.6415183149994327,
+      "consistency": 0.0,
+      "total_trades": 416,
+      "total_pnl": -3036.6635714285803
+    },
+    {
+      "source": "dataclean_jul_oct",
+      "name": "OHLC GainX 800",
+      "tf": "M1",
+      "strategy": "rsi_vwma",
+      "t_min": "2026-07-15 22:20:00",
+      "t_max": "2026-09-23 10:48:00",
+      "bars": 100000,
+      "windows": [
+        {
+          "sharpe": -1.0533614265234783,
+          "total_pnl": -4614.7639285714395,
+          "trades": 906
+        },
+        {
+          "sharpe": -0.9141419189089565,
+          "total_pnl": -3893.6742857142963,
+          "trades": 840
+        },
+        {
+          "sharpe": -1.097084023763478,
+          "total_pnl": -4362.366071428391,
+          "trades": 856
+        }
+      ],
+      "mean_sharpe": -1.0215291230653043,
+      "consistency": 0.0,
+      "total_trades": 2602,
+      "total_pnl": -12870.804285714126
+    },
+    {
+      "source": "dataclean_jul_oct",
+      "name": "OHLC GainX 800",
+      "tf": "M1",
+      "strategy": "trend_adx",
+      "t_min": "2026-07-15 22:20:00",
+      "t_max": "2026-09-23 10:48:00",
+      "bars": 100000,
+      "windows": [
+        {
+          "sharpe": -0.4999031999675826,
+          "total_pnl": -2321.4232142857945,
+          "trades": 514
+        },
+        {
+          "sharpe": -0.48710226138183604,
+          "total_pnl": -2339.4492857143778,
+          "trades": 520
+        },
+        {
+          "sharpe": -0.5988651075773035,
+          "total_pnl": -2725.663214285625,
+          "trades": 517
+        }
+      ],
+      "mean_sharpe": -0.528623522975574,
+      "consistency": 0.0,
+      "total_trades": 1551,
+      "total_pnl": -7386.535714285797
+    },
+    {
+      "source": "dataclean_jul_oct",
+      "name": "OHLC GainX 999",
+      "tf": "M1",
+      "strategy": "bb_macd_tm",
+      "t_min": "2026-07-19 19:45:00",
+      "t_max": "2026-10-01 14:21:00",
+      "bars": 100000,
+      "windows": [
+        {
+          "sharpe": -0.6897123648568098,
+          "total_pnl": -1552.665357142847,
+          "trades": 147
+        },
+        {
+          "sharpe": -0.6662017985959546,
+          "total_pnl": -1650.7075000000332,
+          "trades": 146
+        },
+        {
+          "sharpe": -0.47008866826403994,
+          "total_pnl": -1092.2835714286193,
+          "trades": 138
+        }
+      ],
+      "mean_sharpe": -0.6086676105722681,
+      "consistency": 0.0,
+      "total_trades": 431,
+      "total_pnl": -4295.656428571499
+    },
+    {
+      "source": "dataclean_jul_oct",
+      "name": "OHLC GainX 999",
+      "tf": "M1",
+      "strategy": "rsi_vwma",
+      "t_min": "2026-07-19 19:45:00",
+      "t_max": "2026-10-01 14:21:00",
+      "bars": 100000,
+      "windows": [
+        {
+          "sharpe": -0.9099880720135415,
+          "total_pnl": -4763.001071428633,
+          "trades": 746
+        },
+        {
+          "sharpe": -1.0358240078318233,
+          "total_pnl": -5589.361785714267,
+          "trades": 844
+        },
+        {
+          "sharpe": -0.7414146821464831,
+          "total_pnl": -4815.763214285631,
+          "trades": 859
+        }
+      ],
+      "mean_sharpe": -0.8957422539972826,
+      "consistency": 0.0,
+      "total_trades": 2449,
+      "total_pnl": -15168.12607142853
+    },
+    {
+      "source": "dataclean_jul_oct",
+      "name": "OHLC GainX 999",
+      "tf": "M1",
+      "strategy": "trend_adx",
+      "t_min": "2026-07-19 19:45:00",
+      "t_max": "2026-10-01 14:21:00",
+      "bars": 100000,
+      "windows": [
+        {
+          "sharpe": -0.48104916492101746,
+          "total_pnl": -3194.4821428572177,
+          "trades": 542
+        },
+        {
+          "sharpe": -0.5388829273394128,
+          "total_pnl": -3486.8392857143917,
+          "trades": 541
+        },
+        {
+          "sharpe": -0.5235566758240683,
+          "total_pnl": -3419.4925000000367,
+          "trades": 534
+        }
+      ],
+      "mean_sharpe": -0.5144962560281662,
+      "consistency": 0.0,
+      "total_trades": 1617,
+      "total_pnl": -10100.813928571646
+    },
+    {
+      "source": "dataclean_jul_oct",
+      "name": "OHLC MAX GainX 1000",
+      "tf": "M1",
+      "strategy": "bb_macd_tm",
+      "t_min": "2026-07-24 03:47:00",
+      "t_max": "2026-10-01 14:41:00",
+      "bars": 100000,
+      "windows": [
+        {
+          "sharpe": -0.39937040772926796,
+          "total_pnl": -1634.0594285714178,
+          "trades": 49
+        },
+        {
+          "sharpe": -0.1729492266356875,
+          "total_pnl": -888.7068571428827,
+          "trades": 54
+        },
+        {
+          "sharpe": -0.1450897727339612,
+          "total_pnl": -566.0032857142505,
+          "trades": 49
+        }
+      ],
+      "mean_sharpe": -0.23913646903297223,
+      "consistency": 0.0,
+      "total_trades": 152,
+      "total_pnl": -3088.769571428551
+    },
+    {
+      "source": "dataclean_jul_oct",
+      "name": "OHLC MAX GainX 1000",
+      "tf": "M1",
+      "strategy": "rsi_vwma",
+      "t_min": "2026-07-24 03:47:00",
+      "t_max": "2026-10-01 14:41:00",
+      "bars": 100000,
+      "windows": [
+        {
+          "sharpe": -0.4074056211069549,
+          "total_pnl": -22157.928607142472,
+          "trades": 1215
+        },
+        {
+          "sharpe": -0.3755489835643446,
+          "total_pnl": -20112.83110714286,
+          "trades": 1106
+        },
+        {
+          "sharpe": -0.30048412653209705,
+          "total_pnl": -14528.725714285567,
+          "trades": 1129
+        }
+      ],
+      "mean_sharpe": -0.36114624373446547,
+      "consistency": 0.0,
+      "total_trades": 3450,
+      "total_pnl": -56799.4854285709
+    },
+    {
+      "source": "dataclean_jul_oct",
+      "name": "OHLC MAX GainX 1000",
+      "tf": "M1",
+      "strategy": "trend_adx",
+      "t_min": "2026-07-24 03:47:00",
+      "t_max": "2026-10-01 14:41:00",
+      "bars": 100000,
+      "windows": [
+        {
+          "sharpe": -0.23057477444115043,
+          "total_pnl": -7696.197749999992,
+          "trades": 387
+        },
+        {
+          "sharpe": -0.27438082534595626,
+          "total_pnl": -9789.271142857091,
+          "trades": 405
+        },
+        {
+          "sharpe": -0.3075781862196768,
+          "total_pnl": -8577.811035714381,
+          "trades": 378
+        }
+      ],
+      "mean_sharpe": -0.2708445953355945,
+      "consistency": 0.0,
+      "total_trades": 1170,
+      "total_pnl": -26063.279928571465
+    },
+    {
+      "source": "dataclean_jul_oct",
+      "name": "OHLC MAX GainX 2000",
+      "tf": "M1",
+      "strategy": "bb_macd_tm",
+      "t_min": "2026-07-24 03:47:00",
+      "t_max": "2026-10-01 14:41:00",
+      "bars": 100000,
+      "windows": [
+        {
+          "sharpe": -0.10658002421142526,
+          "total_pnl": -942.8620000000374,
+          "trades": 30
+        },
+        {
+          "sharpe": -0.39406448368578634,
+          "total_pnl": -2809.59771428573,
+          "trades": 40
+        },
+        {
+          "sharpe": -0.378603152235807,
+          "total_pnl": -1898.6414285714127,
+          "trades": 25
+        }
+      ],
+      "mean_sharpe": -0.29308255337767286,
+      "consistency": 0.0,
+      "total_trades": 95,
+      "total_pnl": -5651.10114285718
+    },
+    {
+      "source": "dataclean_jul_oct",
+      "name": "OHLC MAX GainX 2000",
+      "tf": "M1",
+      "strategy": "rsi_vwma",
+      "t_min": "2026-07-24 03:47:00",
+      "t_max": "2026-10-01 14:41:00",
+      "bars": 100000,
+      "windows": [
+        {
+          "sharpe": -0.39471914898837834,
+          "total_pnl": -46441.7732500002,
+          "trades": 912
+        },
+        {
+          "sharpe": -0.40842796048692764,
+          "total_pnl": -32280.587178571404,
+          "trades": 963
+        },
+        {
+          "sharpe": -0.3700200458670165,
+          "total_pnl": -33412.279749999914,
+          "trades": 994
+        }
+      ],
+      "mean_sharpe": -0.3910557184474408,
+      "consistency": 0.0,
+      "total_trades": 2869,
+      "total_pnl": -112134.64017857151
+    },
+    {
+      "source": "dataclean_jul_oct",
+      "name": "OHLC MAX GainX 2000",
+      "tf": "M1",
+      "strategy": "trend_adx",
+      "t_min": "2026-07-24 03:47:00",
+      "t_max": "2026-10-01 14:41:00",
+      "bars": 100000,
+      "windows": [
+        {
+          "sharpe": -0.1851130301032218,
+          "total_pnl": -24595.54985714292,
+          "trades": 545
+        },
+        {
+          "sharpe": -0.2238710172246117,
+          "total_pnl": -19936.252035714264,
+          "trades": 578
+        },
+        {
+          "sharpe": -0.22236569118621494,
+          "total_pnl": -20525.645392857245,
+          "trades": 556
+        }
+      ],
+      "mean_sharpe": -0.21044991283801615,
+      "consistency": 0.0,
+      "total_trades": 1679,
+      "total_pnl": -65057.44728571443
+    },
+    {
+      "source": "dataclean_jul_oct",
+      "name": "OHLC MAX PainX 1000",
+      "tf": "M1",
+      "strategy": "bb_macd_tm",
+      "t_min": "2026-07-24 03:47:00",
+      "t_max": "2026-10-01 14:41:00",
+      "bars": 100000,
+      "windows": [
+        {
+          "sharpe": 0.36544683937902356,
+          "total_pnl": 2134.874964285729,
+          "trades": 65
+        },
+        {
+          "sharpe": 0.5377330492774501,
+          "total_pnl": 4233.244892857227,
+          "trades": 87
+        },
+        {
+          "sharpe": 0.4998127025500111,
+          "total_pnl": 3824.886249999996,
+          "trades": 90
+        }
+      ],
+      "mean_sharpe": 0.4676641970688283,
+      "consistency": 1.0,
+      "total_trades": 242,
+      "total_pnl": 10193.006107142952
+    },
+    {
+      "source": "dataclean_jul_oct",
+      "name": "OHLC MAX PainX 1000",
+      "tf": "M1",
+      "strategy": "rsi_vwma",
+      "t_min": "2026-07-24 03:47:00",
+      "t_max": "2026-10-01 14:41:00",
+      "bars": 100000,
+      "windows": [
+        {
+          "sharpe": 0.7954433323979114,
+          "total_pnl": 41912.882821428546,
+          "trades": 836
+        },
+        {
+          "sharpe": 0.6852764492648056,
+          "total_pnl": 37276.32903571415,
+          "trades": 800
+        },
+        {
+          "sharpe": 0.6948911305164696,
+          "total_pnl": 30900.858500000264,
+          "trades": 687
+        }
+      ],
+      "mean_sharpe": 0.725203637393062,
+      "consistency": 1.0,
+      "total_trades": 2323,
+      "total_pnl": 110090.07035714296
+    },
+    {
+      "source": "dataclean_jul_oct",
+      "name": "OHLC MAX PainX 1000",
+      "tf": "M1",
+      "strategy": "trend_adx",
+      "t_min": "2026-07-24 03:47:00",
+      "t_max": "2026-10-01 14:41:00",
+      "bars": 100000,
+      "windows": [
+        {
+          "sharpe": 0.6394341885656072,
+          "total_pnl": 18749.65424999995,
+          "trades": 342
+        },
+        {
+          "sharpe": 0.7537085119398521,
+          "total_pnl": 22219.24760714275,
+          "trades": 352
+        },
+        {
+          "sharpe": 0.6282160702011323,
+          "total_pnl": 18496.87146428571,
+          "trades": 360
+        }
+      ],
+      "mean_sharpe": 0.6737862569021972,
+      "consistency": 1.0,
+      "total_trades": 1054,
+      "total_pnl": 59465.77332142841
+    },
+    {
+      "source": "dataclean_jul_oct",
+      "name": "OHLC MAX PainX 2000",
+      "tf": "M1",
+      "strategy": "bb_macd_tm",
+      "t_min": "2026-07-24 03:47:00",
+      "t_max": "2026-10-01 14:41:00",
+      "bars": 100000,
+      "windows": [
+        {
+          "sharpe": 0.41674517040484615,
+          "total_pnl": 7165.398357142811,
+          "trades": 121
+        },
+        {
+          "sharpe": 1.040944970492506,
+          "total_pnl": 13270.897000000055,
+          "trades": 120
+        },
+        {
+          "sharpe": 0.576169606441403,
+          "total_pnl": 6783.371107142913,
+          "trades": 102
+        }
+      ],
+      "mean_sharpe": 0.6779532491129183,
+      "consistency": 1.0,
+      "total_trades": 343,
+      "total_pnl": 27219.66646428578
+    },
+    {
+      "source": "dataclean_jul_oct",
+      "name": "OHLC MAX PainX 2000",
+      "tf": "M1",
+      "strategy": "rsi_vwma",
+      "t_min": "2026-07-24 03:47:00",
+      "t_max": "2026-10-01 14:41:00",
+      "bars": 100000,
+      "windows": [
+        {
+          "sharpe": 1.1368420594406914,
+          "total_pnl": 81165.85189285703,
+          "trades": 715
+        },
+        {
+          "sharpe": 1.118293280046577,
+          "total_pnl": 73158.35185714277,
+          "trades": 633
+        },
+        {
+          "sharpe": 1.197616402962551,
+          "total_pnl": 72009.53735714276,
+          "trades": 711
+        }
+      ],
+      "mean_sharpe": 1.1509172474832732,
+      "consistency": 1.0,
+      "total_trades": 2059,
+      "total_pnl": 226333.74110714256
+    },
+    {
+      "source": "dataclean_jul_oct",
+      "name": "OHLC MAX PainX 2000",
+      "tf": "M1",
+      "strategy": "trend_adx",
+      "t_min": "2026-07-24 03:47:00",
+      "t_max": "2026-10-01 14:41:00",
+      "bars": 100000,
+      "windows": [
+        {
+          "sharpe": 1.1737681063160854,
+          "total_pnl": 51902.04114285753,
+          "trades": 498
+        },
+        {
+          "sharpe": 1.1086724626052098,
+          "total_pnl": 53696.17764285719,
+          "trades": 512
+        },
+        {
+          "sharpe": 1.1135263852227315,
+          "total_pnl": 43047.983285714174,
+          "trades": 497
+        }
+      ],
+      "mean_sharpe": 1.1319889847146756,
+      "consistency": 1.0,
+      "total_trades": 1507,
+      "total_pnl": 148646.20207142888
+    },
+    {
+      "source": "dataclean_jul_oct",
+      "name": "OHLC PainX 400",
+      "tf": "M1",
+      "strategy": "bb_macd_tm",
+      "t_min": "2026-07-24 02:07:00",
+      "t_max": "2026-10-01 14:35:00",
+      "bars": 100000,
+      "windows": [
+        {
+          "sharpe": -0.19813570054302332,
+          "total_pnl": -171.70857142854948,
+          "trades": 70
+        },
+        {
+          "sharpe": -0.023218666423606715,
+          "total_pnl": -18.847857142871362,
+          "trades": 65
+        },
+        {
+          "sharpe": -0.16527369981159631,
+          "total_pnl": -148.40178571431898,
+          "trades": 75
+        }
+      ],
+      "mean_sharpe": -0.12887602225940878,
+      "consistency": 0.0,
+      "total_trades": 210,
+      "total_pnl": -338.9582142857398
+    },
+    {
+      "source": "dataclean_jul_oct",
+      "name": "OHLC PainX 400",
+      "tf": "M1",
+      "strategy": "rsi_vwma",
+      "t_min": "2026-07-24 02:07:00",
+      "t_max": "2026-10-01 14:35:00",
+      "bars": 100000,
+      "windows": [
+        {
+          "sharpe": 0.2659948081236871,
+          "total_pnl": 1916.6049999998795,
+          "trades": 1038
+        },
+        {
+          "sharpe": 0.23334214988185645,
+          "total_pnl": 1510.1335714282905,
+          "trades": 934
+        },
+        {
+          "sharpe": 0.23105464938944792,
+          "total_pnl": 1524.8917857139313,
+          "trades": 941
+        }
+      ],
+      "mean_sharpe": 0.24346386913166382,
+      "consistency": 1.0,
+      "total_trades": 2913,
+      "total_pnl": 4951.630357142101
+    },
+    {
+      "source": "dataclean_jul_oct",
+      "name": "OHLC PainX 400",
+      "tf": "M1",
+      "strategy": "trend_adx",
+      "t_min": "2026-07-24 02:07:00",
+      "t_max": "2026-10-01 14:35:00",
+      "bars": 100000,
+      "windows": [
+        {
+          "sharpe": 0.23788058758582517,
+          "total_pnl": 585.7832142859406,
+          "trades": 294
+        },
+        {
+          "sharpe": 0.181626998912248,
+          "total_pnl": 500.8857142857887,
+          "trades": 303
+        },
+        {
+          "sharpe": 0.39005958817634157,
+          "total_pnl": 916.0453571430262,
+          "trades": 282
+        }
+      ],
+      "mean_sharpe": 0.2698557248914716,
+      "consistency": 1.0,
+      "total_trades": 879,
+      "total_pnl": 2002.7142857147555
+    },
+    {
+      "source": "dataclean_jul_oct",
+      "name": "OHLC PainX 600",
+      "tf": "M1",
+      "strategy": "bb_macd_tm",
+      "t_min": "2026-07-24 01:56:00",
+      "t_max": "2026-10-01 14:24:00",
+      "bars": 100000,
+      "windows": [
+        {
+          "sharpe": 0.32352907106530865,
+          "total_pnl": 160.58857142858324,
+          "trades": 56
+        },
+        {
+          "sharpe": 0.3032642091925135,
+          "total_pnl": 160.15892857137078,
+          "trades": 58
+        },
+        {
+          "sharpe": 0.21524259964396297,
+          "total_pnl": 110.75714285713912,
+          "trades": 53
+        }
+      ],
+      "mean_sharpe": 0.2806786266339284,
+      "consistency": 1.0,
+      "total_trades": 167,
+      "total_pnl": 431.50464285709313
+    },
+    {
+      "source": "dataclean_jul_oct",
+      "name": "OHLC PainX 600",
+      "tf": "M1",
+      "strategy": "rsi_vwma",
+      "t_min": "2026-07-24 01:56:00",
+      "t_max": "2026-10-01 14:24:00",
+      "bars": 100000,
+      "windows": [
+        {
+          "sharpe": 0.33769009583274795,
+          "total_pnl": 1663.2775000000256,
+          "trades": 875
+        },
+        {
+          "sharpe": 0.41135339763826584,
+          "total_pnl": 1989.7289285713778,
+          "trades": 879
+        },
+        {
+          "sharpe": 0.42816102916986687,
+          "total_pnl": 2174.7339285715716,
+          "trades": 946
+        }
+      ],
+      "mean_sharpe": 0.3924015075469602,
+      "consistency": 1.0,
+      "total_trades": 2700,
+      "total_pnl": 5827.740357142975
+    },
+    {
+      "source": "dataclean_jul_oct",
+      "name": "OHLC PainX 600",
+      "tf": "M1",
+      "strategy": "trend_adx",
+      "t_min": "2026-07-24 01:56:00",
+      "t_max": "2026-10-01 14:24:00",
+      "bars": 100000,
+      "windows": [
+        {
+          "sharpe": 0.5707589562513108,
+          "total_pnl": 1218.1639285714773,
+          "trades": 369
+        },
+        {
+          "sharpe": 0.3853111301531065,
+          "total_pnl": 869.7142857142317,
+          "trades": 354
+        },
+        {
+          "sharpe": 0.4460261694993344,
+          "total_pnl": 941.2339285714261,
+          "trades": 340
+        }
+      ],
+      "mean_sharpe": 0.4673654186345839,
+      "consistency": 1.0,
+      "total_trades": 1063,
+      "total_pnl": 3029.112142857135
+    },
+    {
+      "source": "dataclean_jul_oct",
+      "name": "OHLC PainX 800",
+      "tf": "M1",
+      "strategy": "bb_macd_tm",
+      "t_min": "2026-07-24 02:08:00",
+      "t_max": "2026-10-01 14:36:00",
+      "bars": 100000,
+      "windows": [
+        {
+          "sharpe": -0.08692914094629169,
+          "total_pnl": -31.752857142826542,
+          "trades": 57
+        },
+        {
+          "sharpe": 0.17554751512379813,
+          "total_pnl": 50.30964285720256,
+          "trades": 52
+        },
+        {
+          "sharpe": 0.12062472285949306,
+          "total_pnl": 42.906071428602445,
+          "trades": 60
+        }
+      ],
+      "mean_sharpe": 0.06974769901233317,
+      "consistency": 0.6666666666666666,
+      "total_trades": 169,
+      "total_pnl": 61.462857142978464
+    },
+    {
+      "source": "dataclean_jul_oct",
+      "name": "OHLC PainX 800",
+      "tf": "M1",
+      "strategy": "rsi_vwma",
+      "t_min": "2026-07-24 02:08:00",
+      "t_max": "2026-10-01 14:36:00",
+      "bars": 100000,
+      "windows": [
+        {
+          "sharpe": 0.29369538334218737,
+          "total_pnl": 766.9964285707538,
+          "trades": 815
+        },
+        {
+          "sharpe": 0.2802495410669506,
+          "total_pnl": 735.7342857135809,
+          "trades": 813
+        },
+        {
+          "sharpe": 0.30020152198538225,
+          "total_pnl": 802.0046428563073,
+          "trades": 834
+        }
+      ],
+      "mean_sharpe": 0.29138214879817337,
+      "consistency": 1.0,
+      "total_trades": 2462,
+      "total_pnl": 2304.735357140642
+    },
+    {
+      "source": "dataclean_jul_oct",
+      "name": "OHLC PainX 800",
+      "tf": "M1",
+      "strategy": "trend_adx",
+      "t_min": "2026-07-24 02:08:00",
+      "t_max": "2026-10-01 14:36:00",
+      "bars": 100000,
+      "windows": [
+        {
+          "sharpe": 0.2489753489397772,
+          "total_pnl": 351.09571428575146,
+          "trades": 428
+        },
+        {
+          "sharpe": 0.28833872423168533,
+          "total_pnl": 363.0271428573178,
+          "trades": 401
+        },
+        {
+          "sharpe": 0.30429006756121585,
+          "total_pnl": 381.09821428582654,
+          "trades": 403
+        }
+      ],
+      "mean_sharpe": 0.2805347135775595,
+      "consistency": 1.0,
+      "total_trades": 1232,
+      "total_pnl": 1095.2210714288958
+    },
+    {
+      "source": "dataclean_jul_oct",
+      "name": "OHLC SFX Vol 60",
+      "tf": "M1",
+      "strategy": "bb_macd_tm",
+      "t_min": "2026-07-24 01:48:00",
+      "t_max": "2026-10-01 14:16:00",
+      "bars": 100000,
+      "windows": [
+        {
+          "sharpe": -0.05071694281564445,
+          "total_pnl": -5447.966071428498,
+          "trades": 122
+        },
+        {
+          "sharpe": -0.05801380944757559,
+          "total_pnl": -7069.400714285963,
+          "trades": 138
+        },
+        {
+          "sharpe": -0.1302602339839526,
+          "total_pnl": -12892.316071428591,
+          "trades": 114
+        }
+      ],
+      "mean_sharpe": -0.07966366208239088,
+      "consistency": 0.0,
+      "total_trades": 374,
+      "total_pnl": -25409.682857143052
+    },
+    {
+      "source": "dataclean_jul_oct",
+      "name": "OHLC SFX Vol 60",
+      "tf": "M1",
+      "strategy": "rsi_vwma",
+      "t_min": "2026-07-24 01:48:00",
+      "t_max": "2026-10-01 14:16:00",
+      "bars": 100000,
+      "windows": [
+        {
+          "sharpe": -0.03289651073971154,
+          "total_pnl": -25882.755357141956,
+          "trades": 1407
+        },
+        {
+          "sharpe": -0.0651267463973512,
+          "total_pnl": -42449.26000000042,
+          "trades": 1314
+        },
+        {
+          "sharpe": -0.041415711000973195,
+          "total_pnl": -22499.308214283927,
+          "trades": 1277
+        }
+      ],
+      "mean_sharpe": -0.04647965604601198,
+      "consistency": 0.0,
+      "total_trades": 3998,
+      "total_pnl": -90831.3235714263
+    },
+    {
+      "source": "dataclean_jul_oct",
+      "name": "OHLC SFX Vol 60",
+      "tf": "M1",
+      "strategy": "trend_adx",
+      "t_min": "2026-07-24 01:48:00",
+      "t_max": "2026-10-01 14:16:00",
+      "bars": 100000,
+      "windows": [
+        {
+          "sharpe": -0.04044560035365371,
+          "total_pnl": -13014.41964285716,
+          "trades": 318
+        },
+        {
+          "sharpe": -0.005503833110106228,
+          "total_pnl": -1743.3210714289453,
+          "trades": 334
+        },
+        {
+          "sharpe": 0.030383049593142874,
+          "total_pnl": 8349.975714285596,
+          "trades": 349
+        }
+      ],
+      "mean_sharpe": -0.005188794623539022,
+      "consistency": 0.3333333333333333,
+      "total_trades": 1001,
+      "total_pnl": -6407.765000000509
+    },
+    {
+      "source": "dataclean_jul_oct",
+      "name": "OHLC SFX Vol 80",
+      "tf": "M1",
+      "strategy": "bb_macd_tm",
+      "t_min": "2026-07-24 01:49:00",
+      "t_max": "2026-10-01 14:17:00",
+      "bars": 100000,
+      "windows": [
+        {
+          "sharpe": -0.1408914093454216,
+          "total_pnl": -6668.459642857211,
+          "trades": 117
+        },
+        {
+          "sharpe": -0.14730554301121532,
+          "total_pnl": -8618.848928571591,
+          "trades": 122
+        },
+        {
+          "sharpe": -0.19647624583404594,
+          "total_pnl": -6264.726428571434,
+          "trades": 137
+        }
+      ],
+      "mean_sharpe": -0.1615577327302276,
+      "consistency": 0.0,
+      "total_trades": 376,
+      "total_pnl": -21552.035000000236
+    },
+    {
+      "source": "dataclean_jul_oct",
+      "name": "OHLC SFX Vol 80",
+      "tf": "M1",
+      "strategy": "rsi_vwma",
+      "t_min": "2026-07-24 01:49:00",
+      "t_max": "2026-10-01 14:17:00",
+      "bars": 100000,
+      "windows": [
+        {
+          "sharpe": -0.06070311713096232,
+          "total_pnl": -21829.007857142627,
+          "trades": 1376
+        },
+        {
+          "sharpe": -0.05300665199514174,
+          "total_pnl": -18054.483928571004,
+          "trades": 1243
+        },
+        {
+          "sharpe": -0.04783995771594574,
+          "total_pnl": -7553.249999999709,
+          "trades": 1221
+        }
+      ],
+      "mean_sharpe": -0.05384990894734993,
+      "consistency": 0.0,
+      "total_trades": 3840,
+      "total_pnl": -47436.74178571334
+    },
+    {
+      "source": "dataclean_jul_oct",
+      "name": "OHLC SFX Vol 80",
+      "tf": "M1",
+      "strategy": "trend_adx",
+      "t_min": "2026-07-24 01:49:00",
+      "t_max": "2026-10-01 14:17:00",
+      "bars": 100000,
+      "windows": [
+        {
+          "sharpe": 0.03853637429693839,
+          "total_pnl": 6458.811428571324,
+          "trades": 339
+        },
+        {
+          "sharpe": -0.007475772517891148,
+          "total_pnl": -1231.494285714376,
+          "trades": 326
+        },
+        {
+          "sharpe": 0.08083841811583,
+          "total_pnl": 6265.8689285713845,
+          "trades": 317
+        }
+      ],
+      "mean_sharpe": 0.03729967329829241,
+      "consistency": 0.6666666666666666,
+      "total_trades": 982,
+      "total_pnl": 11493.186071428332
+    },
+    {
+      "source": "dataclean_jul_oct",
+      "name": "OHLC SwitchX 600",
+      "tf": "M1",
+      "strategy": "bb_macd_tm",
+      "t_min": "2026-07-24 02:11:00",
+      "t_max": "2026-10-01 14:39:00",
+      "bars": 100000,
+      "windows": [
+        {
+          "sharpe": -0.11652829559561113,
+          "total_pnl": -145.08035714285506,
+          "trades": 83
+        },
+        {
+          "sharpe": -0.027592153109596347,
+          "total_pnl": -44.24464285715658,
+          "trades": 91
+        },
+        {
+          "sharpe": -0.0653693127564819,
+          "total_pnl": -84.81499999995867,
+          "trades": 80
+        }
+      ],
+      "mean_sharpe": -0.0698299204872298,
+      "consistency": 0.0,
+      "total_trades": 254,
+      "total_pnl": -274.1399999999703
+    },
+    {
+      "source": "dataclean_jul_oct",
+      "name": "OHLC SwitchX 600",
+      "tf": "M1",
+      "strategy": "rsi_vwma",
+      "t_min": "2026-07-24 02:11:00",
+      "t_max": "2026-10-01 14:39:00",
+      "bars": 100000,
+      "windows": [
+        {
+          "sharpe": 0.21670339015564888,
+          "total_pnl": 1551.948571428511,
+          "trades": 848
+        },
+        {
+          "sharpe": 0.19243492366126108,
+          "total_pnl": 1385.6050000002433,
+          "trades": 832
+        },
+        {
+          "sharpe": 0.2211879824734999,
+          "total_pnl": 1590.9653571427916,
+          "trades": 853
+        }
+      ],
+      "mean_sharpe": 0.21010876543013665,
+      "consistency": 1.0,
+      "total_trades": 2533,
+      "total_pnl": 4528.518928571546
+    },
+    {
+      "source": "dataclean_jul_oct",
+      "name": "OHLC SwitchX 600",
+      "tf": "M1",
+      "strategy": "trend_adx",
+      "t_min": "2026-07-24 02:11:00",
+      "t_max": "2026-10-01 14:39:00",
+      "bars": 100000,
+      "windows": [
+        {
+          "sharpe": 0.18946414791105057,
+          "total_pnl": 1023.1824999998498,
+          "trades": 444
+        },
+        {
+          "sharpe": 0.19173774898082294,
+          "total_pnl": 1094.2021428570442,
+          "trades": 465
+        },
+        {
+          "sharpe": 0.08522409727487715,
+          "total_pnl": 473.12071428577474,
+          "trades": 468
+        }
+      ],
+      "mean_sharpe": 0.1554753313889169,
+      "consistency": 1.0,
+      "total_trades": 1377,
+      "total_pnl": 2590.505357142669
+    },
+    {
+      "source": "dataclean_jul_oct",
+      "name": "OHLC TrendX 600",
+      "tf": "M1",
+      "strategy": "bb_macd_tm",
+      "t_min": "2026-07-24 02:04:00",
+      "t_max": "2026-10-01 14:32:00",
+      "bars": 100000,
+      "windows": [
+        {
+          "sharpe": -0.21685882490198685,
+          "total_pnl": -617.8721428571007,
+          "trades": 124
+        },
+        {
+          "sharpe": -0.1774076189090817,
+          "total_pnl": -484.632500000007,
+          "trades": 140
+        },
+        {
+          "sharpe": -0.20276510377011933,
+          "total_pnl": -476.62607142855995,
+          "trades": 112
+        }
+      ],
+      "mean_sharpe": -0.19901051586039598,
+      "consistency": 0.0,
+      "total_trades": 376,
+      "total_pnl": -1579.1307142856676
+    },
+    {
+      "source": "dataclean_jul_oct",
+      "name": "OHLC TrendX 600",
+      "tf": "M1",
+      "strategy": "rsi_vwma",
+      "t_min": "2026-07-24 02:04:00",
+      "t_max": "2026-10-01 14:32:00",
+      "bars": 100000,
+      "windows": [
+        {
+          "sharpe": -0.0017299684289914454,
+          "total_pnl": -14.042499999894062,
+          "trades": 967
+        },
+        {
+          "sharpe": 0.0451356436141034,
+          "total_pnl": 325.77178571412514,
+          "trades": 897
+        },
+        {
+          "sharpe": 0.0061348412754020365,
+          "total_pnl": 49.75535714298894,
+          "trades": 979
+        }
+      ],
+      "mean_sharpe": 0.016513505486837998,
+      "consistency": 0.6666666666666666,
+      "total_trades": 2843,
+      "total_pnl": 361.48464285722
+    },
+    {
+      "source": "dataclean_jul_oct",
+      "name": "OHLC TrendX 600",
+      "tf": "M1",
+      "strategy": "trend_adx",
+      "t_min": "2026-07-24 02:04:00",
+      "t_max": "2026-10-01 14:32:00",
+      "bars": 100000,
+      "windows": [
+        {
+          "sharpe": 0.06961605877748306,
+          "total_pnl": 399.8482142856956,
+          "trades": 378
+        },
+        {
+          "sharpe": 0.10344138473920107,
+          "total_pnl": 578.6696428569703,
+          "trades": 379
+        },
+        {
+          "sharpe": 0.11699610422633483,
+          "total_pnl": 673.7282142856566,
+          "trades": 381
+        }
+      ],
+      "mean_sharpe": 0.09668451591433964,
+      "consistency": 1.0,
+      "total_trades": 1138,
+      "total_pnl": 1652.2460714283225
+    },
+    {
+      "source": "ohlc_clean_jan_mar",
+      "name": "BreakX 1200 2026.01.01 to 2026.03.02",
+      "tf": "M1",
+      "strategy": "bb_macd_tm",
+      "t_min": "2026-01-01 00:01:00",
+      "t_max": "2026-03-01 23:59:00",
+      "bars": 86339,
+      "windows": [
+        {
+          "sharpe": -0.5745802774675706,
+          "total_pnl": -908.0882142858318,
+          "trades": 150
+        },
+        {
+          "sharpe": -0.7034659517855641,
+          "total_pnl": -1184.3999999998196,
+          "trades": 177
+        },
+        {
+          "sharpe": -0.5538946911390239,
+          "total_pnl": -1276.5464285712224,
+          "trades": 188
+        }
+      ],
+      "mean_sharpe": -0.6106469734640528,
+      "consistency": 0.0,
+      "total_trades": 515,
+      "total_pnl": -3369.0346428568737
+    },
+    {
+      "source": "ohlc_clean_jan_mar",
+      "name": "BreakX 1200 2026.01.01 to 2026.03.02",
+      "tf": "M1",
+      "strategy": "rsi_vwma",
+      "t_min": "2026-01-01 00:01:00",
+      "t_max": "2026-03-01 23:59:00",
+      "bars": 86339,
+      "windows": [
+        {
+          "sharpe": -0.11942591395028863,
+          "total_pnl": -292.3121428563609,
+          "trades": 663
+        },
+        {
+          "sharpe": -0.16657803931103324,
+          "total_pnl": -333.93607142815017,
+          "trades": 516
+        },
+        {
+          "sharpe": -0.15843878132236788,
+          "total_pnl": -372.89142857084516,
+          "trades": 616
+        }
+      ],
+      "mean_sharpe": -0.14814757819456326,
+      "consistency": 0.0,
+      "total_trades": 1795,
+      "total_pnl": -999.1396428553562
+    },
+    {
+      "source": "ohlc_clean_jan_mar",
+      "name": "BreakX 1200 2026.01.01 to 2026.03.02",
+      "tf": "M1",
+      "strategy": "trend_adx",
+      "t_min": "2026-01-01 00:01:00",
+      "t_max": "2026-03-01 23:59:00",
+      "bars": 86339,
+      "windows": [
+        {
+          "sharpe": -0.1169363820296831,
+          "total_pnl": -333.46964285708964,
+          "trades": 415
+        },
+        {
+          "sharpe": -0.17382307847652326,
+          "total_pnl": -499.8750000003638,
+          "trades": 413
+        },
+        {
+          "sharpe": -0.19486958785016442,
+          "total_pnl": -572.9782142855984,
+          "trades": 409
+        }
+      ],
+      "mean_sharpe": -0.1618763494521236,
+      "consistency": 0.0,
+      "total_trades": 1237,
+      "total_pnl": -1406.3228571430518
+    },
+    {
+      "source": "ohlc_clean_jan_mar",
+      "name": "BreakX 1200 2026.01.11 to 2026.02.02",
+      "tf": "M1",
+      "strategy": "bb_macd_tm",
+      "t_min": "2026-01-11 00:00:00",
+      "t_max": "2026-02-01 23:59:00",
+      "bars": 31678,
+      "windows": [
+        {
+          "sharpe": -0.5962951909558252,
+          "total_pnl": -316.34857142853434,
+          "trades": 53
+        },
+        {
+          "sharpe": -0.6716747423148711,
+          "total_pnl": -413.75035714280966,
+          "trades": 62
+        },
+        {
+          "sharpe": -0.5513165956636547,
+          "total_pnl": -343.9742857141682,
+          "trades": 66
+        }
+      ],
+      "mean_sharpe": -0.6064288429781169,
+      "consistency": 0.0,
+      "total_trades": 181,
+      "total_pnl": -1074.0732142855122
+    },
+    {
+      "source": "ohlc_clean_jan_mar",
+      "name": "BreakX 1200 2026.01.11 to 2026.02.02",
+      "tf": "M1",
+      "strategy": "rsi_vwma",
+      "t_min": "2026-01-11 00:00:00",
+      "t_max": "2026-02-01 23:59:00",
+      "bars": 31678,
+      "windows": [
+        {
+          "sharpe": -0.08115189676380959,
+          "total_pnl": -62.898571428260766,
+          "trades": 218
+        },
+        {
+          "sharpe": -0.11416447768403194,
+          "total_pnl": -91.28499999982887,
+          "trades": 208
+        },
+        {
+          "sharpe": -0.20392368924987733,
+          "total_pnl": -140.89571428552154,
+          "trades": 179
+        }
+      ],
+      "mean_sharpe": -0.13308002123257295,
+      "consistency": 0.0,
+      "total_trades": 605,
+      "total_pnl": -295.07928571361117
+    },
+    {
+      "source": "ohlc_clean_jan_mar",
+      "name": "BreakX 1200 2026.01.11 to 2026.02.02",
+      "tf": "M1",
+      "strategy": "trend_adx",
+      "t_min": "2026-01-11 00:00:00",
+      "t_max": "2026-02-01 23:59:00",
+      "bars": 31678,
+      "windows": [
+        {
+          "sharpe": -0.09723783385024323,
+          "total_pnl": -101.95999999999185,
+          "trades": 143
+        },
+        {
+          "sharpe": -0.12041255150670088,
+          "total_pnl": -139.56571428582538,
+          "trades": 165
+        },
+        {
+          "sharpe": -0.06294509818654445,
+          "total_pnl": -63.73821428582596,
+          "trades": 144
+        }
+      ],
+      "mean_sharpe": -0.09353182784782953,
+      "consistency": 0.0,
+      "total_trades": 452,
+      "total_pnl": -305.2639285716432
+    },
+    {
+      "source": "ohlc_clean_jan_mar",
+      "name": "BreakX 1200 2026.02.11 to 2026.04.02",
+      "tf": "M1",
+      "strategy": "bb_macd_tm",
+      "t_min": "2026-02-11 00:00:00",
+      "t_max": "2026-04-01 23:59:00",
+      "bars": 71679,
+      "windows": [
+        {
+          "sharpe": -0.5960804423518055,
+          "total_pnl": -1100.0182142855047,
+          "trades": 159
+        },
+        {
+          "sharpe": -0.5117405786718965,
+          "total_pnl": -754.1742857142526,
+          "trades": 139
+        },
+        {
+          "sharpe": -0.49498164067207007,
+          "total_pnl": -620.7200000000012,
+          "trades": 131
+        }
+      ],
+      "mean_sharpe": -0.5342675538985907,
+      "consistency": 0.0,
+      "total_trades": 429,
+      "total_pnl": -2474.9124999997584
+    },
+    {
+      "source": "ohlc_clean_jan_mar",
+      "name": "BreakX 1200 2026.02.11 to 2026.04.02",
+      "tf": "M1",
+      "strategy": "rsi_vwma",
+      "t_min": "2026-02-11 00:00:00",
+      "t_max": "2026-04-01 23:59:00",
+      "bars": 71679,
+      "windows": [
+        {
+          "sharpe": -0.17028790205129465,
+          "total_pnl": -317.65964285669907,
+          "trades": 489
+        },
+        {
+          "sharpe": -0.16935104098644607,
+          "total_pnl": -310.2878571423935,
+          "trades": 496
+        },
+        {
+          "sharpe": -0.19868570452772427,
+          "total_pnl": -371.40428571391385,
+          "trades": 490
+        }
+      ],
+      "mean_sharpe": -0.17944154918848834,
+      "consistency": 0.0,
+      "total_trades": 1475,
+      "total_pnl": -999.3517857130064
+    },
+    {
+      "source": "ohlc_clean_jan_mar",
+      "name": "BreakX 1200 2026.02.11 to 2026.04.02",
+      "tf": "M1",
+      "strategy": "trend_adx",
+      "t_min": "2026-02-11 00:00:00",
+      "t_max": "2026-04-01 23:59:00",
+      "bars": 71679,
+      "windows": [
+        {
+          "sharpe": -0.21662952551372525,
+          "total_pnl": -527.2053571427678,
+          "trades": 343
+        },
+        {
+          "sharpe": -0.19828068056523218,
+          "total_pnl": -458.02321428588766,
+          "trades": 325
+        },
+        {
+          "sharpe": -0.10597526324654963,
+          "total_pnl": -247.89821428562573,
+          "trades": 337
+        }
+      ],
+      "mean_sharpe": -0.173628489775169,
+      "consistency": 0.0,
+      "total_trades": 1005,
+      "total_pnl": -1233.1267857142811
+    },
+    {
+      "source": "ohlc_clean_jan_mar",
+      "name": "BreakX 1800 2026.01.11 to 2026.02.02",
+      "tf": "M1",
+      "strategy": "bb_macd_tm",
+      "t_min": "2026-01-11 00:00:00",
+      "t_max": "2026-02-01 23:59:00",
+      "bars": 31678,
+      "windows": [
+        {
+          "sharpe": -1.0633378762204648,
+          "total_pnl": -324.5742857141886,
+          "trades": 58
+        },
+        {
+          "sharpe": -0.7493723012324798,
+          "total_pnl": -268.99785714292375,
+          "trades": 59
+        },
+        {
+          "sharpe": -0.7729582856478151,
+          "total_pnl": -207.88428571418626,
+          "trades": 53
+        }
+      ],
+      "mean_sharpe": -0.8618894877002532,
+      "consistency": 0.0,
+      "total_trades": 170,
+      "total_pnl": -801.4564285712986
+    },
+    {
+      "source": "ohlc_clean_jan_mar",
+      "name": "BreakX 1800 2026.01.11 to 2026.02.02",
+      "tf": "M1",
+      "strategy": "rsi_vwma",
+      "t_min": "2026-01-11 00:00:00",
+      "t_max": "2026-02-01 23:59:00",
+      "bars": 31678,
+      "windows": [
+        {
+          "sharpe": -0.5998259924314487,
+          "total_pnl": -286.24035714310594,
+          "trades": 194
+        },
+        {
+          "sharpe": -0.7652045784958826,
+          "total_pnl": -291.91500000040105,
+          "trades": 186
+        },
+        {
+          "sharpe": -0.5846972071713269,
+          "total_pnl": -238.09392857192142,
+          "trades": 189
+        }
+      ],
+      "mean_sharpe": -0.6499092593662193,
+      "consistency": 0.0,
+      "total_trades": 569,
+      "total_pnl": -816.2492857154284
+    },
+    {
+      "source": "ohlc_clean_jan_mar",
+      "name": "BreakX 1800 2026.01.11 to 2026.02.02",
+      "tf": "M1",
+      "strategy": "trend_adx",
+      "t_min": "2026-01-11 00:00:00",
+      "t_max": "2026-02-01 23:59:00",
+      "bars": 31678,
+      "windows": [
+        {
+          "sharpe": -0.61668733484788,
+          "total_pnl": -369.7782142857177,
+          "trades": 160
+        },
+        {
+          "sharpe": -0.4833261717934977,
+          "total_pnl": -259.6692857142916,
+          "trades": 152
+        },
+        {
+          "sharpe": -0.40632131511378883,
+          "total_pnl": -245.61071428569267,
+          "trades": 159
+        }
+      ],
+      "mean_sharpe": -0.5021116072517221,
+      "consistency": 0.0,
+      "total_trades": 471,
+      "total_pnl": -875.058214285702
+    },
+    {
+      "source": "ohlc_clean_jan_mar",
+      "name": "BreakX 1800 2026.02.11 to 2026.04.02",
+      "tf": "M1",
+      "strategy": "bb_macd_tm",
+      "t_min": "2026-02-11 00:00:00",
+      "t_max": "2026-04-01 23:59:00",
+      "bars": 71679,
+      "windows": [
+        {
+          "sharpe": -0.9953400060816446,
+          "total_pnl": -655.3314285714296,
+          "trades": 133
+        },
+        {
+          "sharpe": -0.8309027441331239,
+          "total_pnl": -618.9203571428516,
+          "trades": 138
+        },
+        {
+          "sharpe": -0.8547786557737665,
+          "total_pnl": -791.5242857143603,
+          "trades": 150
+        }
+      ],
+      "mean_sharpe": -0.8936738019961784,
+      "consistency": 0.0,
+      "total_trades": 421,
+      "total_pnl": -2065.7760714286414
+    },
+    {
+      "source": "ohlc_clean_jan_mar",
+      "name": "BreakX 1800 2026.02.11 to 2026.04.02",
+      "tf": "M1",
+      "strategy": "rsi_vwma",
+      "t_min": "2026-02-11 00:00:00",
+      "t_max": "2026-04-01 23:59:00",
+      "bars": 71679,
+      "windows": [
+        {
+          "sharpe": -0.6860004095959586,
+          "total_pnl": -625.9628571437643,
+          "trades": 412
+        },
+        {
+          "sharpe": -0.5691602980073078,
+          "total_pnl": -452.59107142937137,
+          "trades": 373
+        },
+        {
+          "sharpe": -0.603057593650403,
+          "total_pnl": -449.70857142943714,
+          "trades": 340
+        }
+      ],
+      "mean_sharpe": -0.6194061004178898,
+      "consistency": 0.0,
+      "total_trades": 1125,
+      "total_pnl": -1528.2625000025728
+    },
+    {
+      "source": "ohlc_clean_jan_mar",
+      "name": "BreakX 1800 2026.02.11 to 2026.04.02",
+      "tf": "M1",
+      "strategy": "trend_adx",
+      "t_min": "2026-02-11 00:00:00",
+      "t_max": "2026-04-01 23:59:00",
+      "bars": 71679,
+      "windows": [
+        {
+          "sharpe": -0.4739514894418255,
+          "total_pnl": -697.1432142856502,
+          "trades": 383
+        },
+        {
+          "sharpe": -0.5796532706104659,
+          "total_pnl": -758.1357142858469,
+          "trades": 349
+        },
+        {
+          "sharpe": -0.6071583881222262,
+          "total_pnl": -806.3303571429278,
+          "trades": 340
+        }
+      ],
+      "mean_sharpe": -0.5535877160581725,
+      "consistency": 0.0,
+      "total_trades": 1072,
+      "total_pnl": -2261.609285714425
+    },
+    {
+      "source": "ohlc_clean_jan_mar",
+      "name": "BreakX 600 2026.01.01 to 2026.03.02",
+      "tf": "M1",
+      "strategy": "bb_macd_tm",
+      "t_min": "2026-01-01 00:01:00",
+      "t_max": "2026-03-01 23:59:00",
+      "bars": 86339,
+      "windows": [
+        {
+          "sharpe": -0.1883695988820727,
+          "total_pnl": -444.23250000002736,
+          "trades": 120
+        },
+        {
+          "sharpe": -0.1351505125698722,
+          "total_pnl": -309.9221428569581,
+          "trades": 117
+        },
+        {
+          "sharpe": -0.19644626615849398,
+          "total_pnl": -452.8232142857887,
+          "trades": 121
+        }
+      ],
+      "mean_sharpe": -0.17332212587014628,
+      "consistency": 0.0,
+      "total_trades": 358,
+      "total_pnl": -1206.9778571427742
+    },
+    {
+      "source": "ohlc_clean_jan_mar",
+      "name": "BreakX 600 2026.01.01 to 2026.03.02",
+      "tf": "M1",
+      "strategy": "rsi_vwma",
+      "t_min": "2026-01-01 00:01:00",
+      "t_max": "2026-03-01 23:59:00",
+      "bars": 86339,
+      "windows": [
+        {
+          "sharpe": 0.011534066379688504,
+          "total_pnl": 62.71821428561816,
+          "trades": 665
+        },
+        {
+          "sharpe": 0.028310421509558575,
+          "total_pnl": 167.49071428566822,
+          "trades": 707
+        },
+        {
+          "sharpe": 0.04521988362946484,
+          "total_pnl": 285.25071428567753,
+          "trades": 777
+        }
+      ],
+      "mean_sharpe": 0.028354790506237303,
+      "consistency": 1.0,
+      "total_trades": 2149,
+      "total_pnl": 515.4596428569639
+    },
+    {
+      "source": "ohlc_clean_jan_mar",
+      "name": "BreakX 600 2026.01.01 to 2026.03.02",
+      "tf": "M1",
+      "strategy": "trend_adx",
+      "t_min": "2026-01-01 00:01:00",
+      "t_max": "2026-03-01 23:59:00",
+      "bars": 86339,
+      "windows": [
+        {
+          "sharpe": 0.13336833591305894,
+          "total_pnl": 611.5339285713417,
+          "trades": 314
+        },
+        {
+          "sharpe": 0.15026634150307971,
+          "total_pnl": 750.1728571427666,
+          "trades": 340
+        },
+        {
+          "sharpe": 0.07528731905754646,
+          "total_pnl": 384.6117857144127,
+          "trades": 339
+        }
+      ],
+      "mean_sharpe": 0.11964066549122838,
+      "consistency": 1.0,
+      "total_trades": 993,
+      "total_pnl": 1746.318571428521
+    },
+    {
+      "source": "ohlc_clean_jan_mar",
+      "name": "BreakX 600 2026.01.11 to 2026.02.02",
+      "tf": "M1",
+      "strategy": "bb_macd_tm",
+      "t_min": "2026-01-11 00:00:00",
+      "t_max": "2026-02-01 23:59:00",
+      "bars": 31678,
+      "windows": [
+        {
+          "sharpe": -0.21627577681538793,
+          "total_pnl": -206.0428571428638,
+          "trades": 48
+        },
+        {
+          "sharpe": -0.13634250008796378,
+          "total_pnl": -114.70285714286729,
+          "trades": 45
+        },
+        {
+          "sharpe": -0.3310768194818415,
+          "total_pnl": -315.2574999999197,
+          "trades": 42
+        }
+      ],
+      "mean_sharpe": -0.22789836546173103,
+      "consistency": 0.0,
+      "total_trades": 135,
+      "total_pnl": -636.0032142856508
+    },
+    {
+      "source": "ohlc_clean_jan_mar",
+      "name": "BreakX 600 2026.01.11 to 2026.02.02",
+      "tf": "M1",
+      "strategy": "rsi_vwma",
+      "t_min": "2026-01-11 00:00:00",
+      "t_max": "2026-02-01 23:59:00",
+      "bars": 31678,
+      "windows": [
+        {
+          "sharpe": 0.07743033737151069,
+          "total_pnl": 151.79607142851455,
+          "trades": 241
+        },
+        {
+          "sharpe": -0.031382496385234,
+          "total_pnl": -57.95535714276775,
+          "trades": 221
+        },
+        {
+          "sharpe": 0.0004557517668410298,
+          "total_pnl": 0.9528571428381838,
+          "trades": 244
+        }
+      ],
+      "mean_sharpe": 0.015501197584372572,
+      "consistency": 0.6666666666666666,
+      "total_trades": 706,
+      "total_pnl": 94.79357142858498
+    },
+    {
+      "source": "ohlc_clean_jan_mar",
+      "name": "BreakX 600 2026.01.11 to 2026.02.02",
+      "tf": "M1",
+      "strategy": "trend_adx",
+      "t_min": "2026-01-11 00:00:00",
+      "t_max": "2026-02-01 23:59:00",
+      "bars": 31678,
+      "windows": [
+        {
+          "sharpe": 0.25298345654186255,
+          "total_pnl": 393.8521428570966,
+          "trades": 108
+        },
+        {
+          "sharpe": 0.05035375342285574,
+          "total_pnl": 83.59749999995984,
+          "trades": 114
+        },
+        {
+          "sharpe": 0.10781860298720644,
+          "total_pnl": 216.5646428570908,
+          "trades": 134
+        }
+      ],
+      "mean_sharpe": 0.13705193765064158,
+      "consistency": 1.0,
+      "total_trades": 356,
+      "total_pnl": 694.0142857141473
+    },
+    {
+      "source": "ohlc_clean_jan_mar",
+      "name": "FX Vol 80 2026.01.11 to 2026.02.02",
+      "tf": "M1",
+      "strategy": "bb_macd_tm",
+      "t_min": "2026-01-11 00:00:00",
+      "t_max": "2026-02-01 23:59:00",
+      "bars": 31678,
+      "windows": [
+        {
+          "sharpe": -0.26137529516015195,
+          "total_pnl": -2745.572142857214,
+          "trades": 29
+        },
+        {
+          "sharpe": 0.1877689140134668,
+          "total_pnl": 2800.6235714285576,
+          "trades": 46
+        },
+        {
+          "sharpe": 0.17394826322027412,
+          "total_pnl": 1897.2128571427893,
+          "trades": 33
+        }
+      ],
+      "mean_sharpe": 0.03344729402452965,
+      "consistency": 0.6666666666666666,
+      "total_trades": 108,
+      "total_pnl": 1952.2642857141327
+    },
+    {
+      "source": "ohlc_clean_jan_mar",
+      "name": "FX Vol 80 2026.01.11 to 2026.02.02",
+      "tf": "M1",
+      "strategy": "rsi_vwma",
+      "t_min": "2026-01-11 00:00:00",
+      "t_max": "2026-02-01 23:59:00",
+      "bars": 31678,
+      "windows": [
+        {
+          "sharpe": -0.0046261961577000014,
+          "total_pnl": -531.9632142855262,
+          "trades": 388
+        },
+        {
+          "sharpe": -0.18430855966049955,
+          "total_pnl": -16288.645000000368,
+          "trades": 356
+        },
+        {
+          "sharpe": -0.03174532816034507,
+          "total_pnl": -3781.007499999454,
+          "trades": 481
+        }
+      ],
+      "mean_sharpe": -0.0735600279928482,
+      "consistency": 0.0,
+      "total_trades": 1225,
+      "total_pnl": -20601.615714285348
+    },
+    {
+      "source": "ohlc_clean_jan_mar",
+      "name": "FX Vol 80 2026.01.11 to 2026.02.02",
+      "tf": "M1",
+      "strategy": "trend_adx",
+      "t_min": "2026-01-11 00:00:00",
+      "t_max": "2026-02-01 23:59:00",
+      "bars": 31678,
+      "windows": [
+        {
+          "sharpe": -0.04200505122062274,
+          "total_pnl": -1749.7098214284342,
+          "trades": 84
+        },
+        {
+          "sharpe": -0.3573609335504457,
+          "total_pnl": -11932.873035714234,
+          "trades": 81
+        },
+        {
+          "sharpe": 0.0015138396639874949,
+          "total_pnl": 48.47374999997555,
+          "trades": 74
+        }
+      ],
+      "mean_sharpe": -0.13261738170236032,
+      "consistency": 0.3333333333333333,
+      "total_trades": 239,
+      "total_pnl": -13634.109107142693
+    },
+    {
+      "source": "ohlc_clean_jan_mar",
+      "name": "GainX 999 2026.01.01 to 2026.03.02",
+      "tf": "M1",
+      "strategy": "bb_macd_tm",
+      "t_min": "2026-01-01 00:01:00",
+      "t_max": "2026-03-01 23:59:00",
+      "bars": 86339,
+      "windows": [
+        {
+          "sharpe": -0.4616460343540664,
+          "total_pnl": -946.48571428578,
+          "trades": 127
+        },
+        {
+          "sharpe": -0.724102243045819,
+          "total_pnl": -1646.5882142858027,
+          "trades": 138
+        },
+        {
+          "sharpe": -0.5494027121928363,
+          "total_pnl": -1298.697142857025,
+          "trades": 142
+        }
+      ],
+      "mean_sharpe": -0.578383663197574,
+      "consistency": 0.0,
+      "total_trades": 407,
+      "total_pnl": -3891.7710714286077
+    },
+    {
+      "source": "ohlc_clean_jan_mar",
+      "name": "GainX 999 2026.01.01 to 2026.03.02",
+      "tf": "M1",
+      "strategy": "rsi_vwma",
+      "t_min": "2026-01-01 00:01:00",
+      "t_max": "2026-03-01 23:59:00",
+      "bars": 86339,
+      "windows": [
+        {
+          "sharpe": -1.0200924557084041,
+          "total_pnl": -4227.24500000001,
+          "trades": 625
+        },
+        {
+          "sharpe": -0.9340102940306148,
+          "total_pnl": -4466.9232142855035,
+          "trades": 694
+        },
+        {
+          "sharpe": -0.9324270969860253,
+          "total_pnl": -4371.897500000021,
+          "trades": 692
+        }
+      ],
+      "mean_sharpe": -0.9621766155750148,
+      "consistency": 0.0,
+      "total_trades": 2011,
+      "total_pnl": -13066.065714285534
+    },
+    {
+      "source": "ohlc_clean_jan_mar",
+      "name": "GainX 999 2026.01.01 to 2026.03.02",
+      "tf": "M1",
+      "strategy": "trend_adx",
+      "t_min": "2026-01-01 00:01:00",
+      "t_max": "2026-03-01 23:59:00",
+      "bars": 86339,
+      "windows": [
+        {
+          "sharpe": -0.6197949889691714,
+          "total_pnl": -3313.165357143007,
+          "trades": 471
+        },
+        {
+          "sharpe": -0.43177210982561115,
+          "total_pnl": -2546.4064285714267,
+          "trades": 466
+        },
+        {
+          "sharpe": -0.42518649395880925,
+          "total_pnl": -2447.55964285729,
+          "trades": 455
+        }
+      ],
+      "mean_sharpe": -0.49225119758453056,
+      "consistency": 0.0,
+      "total_trades": 1392,
+      "total_pnl": -8307.131428571724
+    },
+    {
+      "source": "ohlc_clean_jan_mar",
+      "name": "GainX 999 2026.02.11 to 2026.04.02",
+      "tf": "M1",
+      "strategy": "bb_macd_tm",
+      "t_min": "2026-02-11 00:00:00",
+      "t_max": "2026-04-01 23:59:00",
+      "bars": 71679,
+      "windows": [
+        {
+          "sharpe": -0.5453923309719756,
+          "total_pnl": -1063.7285714284808,
+          "trades": 119
+        },
+        {
+          "sharpe": -0.5476678937246549,
+          "total_pnl": -943.1953571427875,
+          "trades": 104
+        },
+        {
+          "sharpe": -0.5708476606945454,
+          "total_pnl": -1041.802142857181,
+          "trades": 117
+        }
+      ],
+      "mean_sharpe": -0.5546359617970587,
+      "consistency": 0.0,
+      "total_trades": 340,
+      "total_pnl": -3048.7260714284494
+    },
+    {
+      "source": "ohlc_clean_jan_mar",
+      "name": "GainX 999 2026.02.11 to 2026.04.02",
+      "tf": "M1",
+      "strategy": "rsi_vwma",
+      "t_min": "2026-02-11 00:00:00",
+      "t_max": "2026-04-01 23:59:00",
+      "bars": 71679,
+      "windows": [
+        {
+          "sharpe": -0.9156809505460515,
+          "total_pnl": -3581.366071428565,
+          "trades": 575
+        },
+        {
+          "sharpe": -1.0213422451949894,
+          "total_pnl": -3253.797142857162,
+          "trades": 490
+        },
+        {
+          "sharpe": -0.8208231922554426,
+          "total_pnl": -2994.9117857142846,
+          "trades": 498
+        }
+      ],
+      "mean_sharpe": -0.9192821293321612,
+      "consistency": 0.0,
+      "total_trades": 1563,
+      "total_pnl": -9830.075000000012
+    },
+    {
+      "source": "ohlc_clean_jan_mar",
+      "name": "GainX 999 2026.02.11 to 2026.04.02",
+      "tf": "M1",
+      "strategy": "trend_adx",
+      "t_min": "2026-02-11 00:00:00",
+      "t_max": "2026-04-01 23:59:00",
+      "bars": 71679,
+      "windows": [
+        {
+          "sharpe": -0.4391569926747571,
+          "total_pnl": -2105.6732142857654,
+          "trades": 380
+        },
+        {
+          "sharpe": -0.5179484871143392,
+          "total_pnl": -2385.1589285716327,
+          "trades": 386
+        },
+        {
+          "sharpe": -0.6002132289931889,
+          "total_pnl": -2619.692500000121,
+          "trades": 375
+        }
+      ],
+      "mean_sharpe": -0.5191062362607618,
+      "consistency": 0.0,
+      "total_trades": 1141,
+      "total_pnl": -7110.524642857519
+    },
+    {
+      "source": "ohlc_clean_jan_mar",
+      "name": "SFX Vol 60 2026.01.11 to 2026.02.02",
+      "tf": "M1",
+      "strategy": "bb_macd_tm",
+      "t_min": "2026-01-11 00:00:00",
+      "t_max": "2026-02-01 23:59:00",
+      "bars": 31678,
+      "windows": [
+        {
+          "sharpe": 0.0594978798897677,
+          "total_pnl": 708.6449999998586,
+          "trades": 41
+        },
+        {
+          "sharpe": 0.39271268903368606,
+          "total_pnl": 3874.489642857152,
+          "trades": 35
+        },
+        {
+          "sharpe": 0.01903668289310712,
+          "total_pnl": 222.59571428556228,
+          "trades": 32
+        }
+      ],
+      "mean_sharpe": 0.15708241727218694,
+      "consistency": 1.0,
+      "total_trades": 108,
+      "total_pnl": 4805.730357142573
+    },
+    {
+      "source": "ohlc_clean_jan_mar",
+      "name": "SFX Vol 60 2026.01.11 to 2026.02.02",
+      "tf": "M1",
+      "strategy": "rsi_vwma",
+      "t_min": "2026-01-11 00:00:00",
+      "t_max": "2026-02-01 23:59:00",
+      "bars": 31678,
+      "windows": [
+        {
+          "sharpe": -0.04491518712396858,
+          "total_pnl": -3300.746071428599,
+          "trades": 430
+        },
+        {
+          "sharpe": -0.07530372781990256,
+          "total_pnl": -6843.1798214284645,
+          "trades": 467
+        },
+        {
+          "sharpe": -0.06677774676557084,
+          "total_pnl": -6100.127321428241,
+          "trades": 426
+        }
+      ],
+      "mean_sharpe": -0.062332220569813995,
+      "consistency": 0.0,
+      "total_trades": 1323,
+      "total_pnl": -16244.053214285304
+    },
+    {
+      "source": "ohlc_clean_jan_mar",
+      "name": "SFX Vol 60 2026.01.11 to 2026.02.02",
+      "tf": "M1",
+      "strategy": "trend_adx",
+      "t_min": "2026-01-11 00:00:00",
+      "t_max": "2026-02-01 23:59:00",
+      "bars": 31678,
+      "windows": [
+        {
+          "sharpe": 0.07802260894779892,
+          "total_pnl": 2936.6164285714767,
+          "trades": 120
+        },
+        {
+          "sharpe": 0.19311597232129363,
+          "total_pnl": 6927.191785714298,
+          "trades": 96
+        },
+        {
+          "sharpe": 0.0800816498815488,
+          "total_pnl": 3771.2658928572782,
+          "trades": 111
+        }
+      ],
+      "mean_sharpe": 0.11707341038354711,
+      "consistency": 1.0,
+      "total_trades": 327,
+      "total_pnl": 13635.074107143053
+    }
+  ]
+}

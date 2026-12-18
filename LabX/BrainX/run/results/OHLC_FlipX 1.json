@@ -1,0 +1,16 @@
+{
+  "symbol": "OHLC_FlipX 1",
+  "csv": "C:\\Users\\PC\\GenomeX\\genX-feature-dashboard-enhancement\\genX-feature-dashboard-enhancement\\data\\clean\\OHLC_FlipX 1_M1.csv",
+  "elapsed_s": 243.93,
+  "signals": 0,
+  "rejects": 6,
+  "skips": 0,
+  "orders_ok": 0,
+  "orders_err": 0,
+  "positions_opened": 14,
+  "positions_closed": 13,
+  "sl_moves": 3,
+  "partial_closes": 0,
+  "realized_pnl": 1026.8200000000006,
+  "final_equity": 10000.0
+}

@@ -1,0 +1,1 @@
+"""Constants both sides need. No MetaTrader5, no asyncio, no I/O."""

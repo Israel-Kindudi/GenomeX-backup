@@ -1,0 +1,96 @@
+{
+  "generated_at": "2026-10-06T23:12:57.591673+00:00",
+  "entry_delay": 1,
+  "slippage": 0.5,
+  "signals": [
+    {
+      "label": "painx_rsi",
+      "spread": 2.0,
+      "weight": 0.6
+    },
+    {
+      "label": "switchx_rsi",
+      "spread": 1.2,
+      "weight": 0.2
+    },
+    {
+      "label": "breakx_adx",
+      "spread": 1.3,
+      "weight": 0.2
+    }
+  ],
+  "ideal": {
+    "portfolio": {
+      "sharpe": 2.7486679854560947,
+      "total_pnl": 137705.99464285697,
+      "daily_mean": 1967.2284948979566,
+      "daily_std": 715.7024803675055,
+      "positive_days": 70,
+      "total_days": 70,
+      "positive_rate": 1.0
+    },
+    "per_signal": {
+      "painx_rsi": {
+        "n_trades": 2073,
+        "total_pnl": 226583.1846428568,
+        "mean_trade": 109.30206688029753,
+        "std_trade": 96.10899696096493,
+        "trade_sharpe": 1.1372719551383654,
+        "win_rate": 0.8726483357452967
+      },
+      "switchx_rsi": {
+        "n_trades": 2546,
+        "total_pnl": 5261.4646428572705,
+        "mean_trade": 2.066561132308433,
+        "std_trade": 8.51915940212327,
+        "trade_sharpe": 0.24257805667647406,
+        "win_rate": 0.706598586017282
+      },
+      "breakx_adx": {
+        "n_trades": 1209,
+        "total_pnl": 3518.9546428571452,
+        "mean_trade": 2.9106324589389123,
+        "std_trade": 14.820693991402827,
+        "trade_sharpe": 0.1963897547987746,
+        "win_rate": 0.5599669148056244
+      }
+    }
+  },
+  "realistic": {
+    "portfolio": {
+      "sharpe": 2.54285205646578,
+      "total_pnl": 167449.31578571384,
+      "daily_mean": 2392.1330826530548,
+      "daily_std": 940.7283748853016,
+      "positive_days": 70,
+      "total_days": 70,
+      "positive_rate": 1.0
+    },
+    "per_signal": {
+      "painx_rsi": {
+        "n_trades": 2073,
+        "total_pnl": 276253.13607142813,
+        "mean_trade": 133.26248725105071,
+        "std_trade": 144.11759715454264,
+        "trade_sharpe": 0.9246788031586175,
+        "win_rate": 0.8359864930053064
+      },
+      "switchx_rsi": {
+        "n_trades": 2493,
+        "total_pnl": 5114.991428570446,
+        "mean_trade": 2.0517414474811257,
+        "std_trade": 12.222233371682737,
+        "trade_sharpe": 0.1678696016570872,
+        "win_rate": 0.6157240272763739
+      },
+      "breakx_adx": {
+        "n_trades": 1205,
+        "total_pnl": 3372.179285714403,
+        "mean_trade": 2.7984890337878863,
+        "std_trade": 13.044053482475604,
+        "trade_sharpe": 0.21454136457859055,
+        "win_rate": 0.5925311203319502
+      }
+    }
+  }
+}

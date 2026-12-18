@@ -1,0 +1,44 @@
+{
+  "MT5_TERMINAL_PATH": null,
+  "DRY_RUN": false,
+  "MAGIC_NUMBER": 20261007,
+  "SYMBOL_SUFFIX": "",
+  "RISK_PER_TRADE_PCT": 5.0,
+  "MAX_POSITIONS": 7,
+  "MAX_POSITIONS_PER_SYMBOL": 4,
+  "MAX_DAILY_TRADES": 10,
+  "SIGNALS": [
+    {
+      "name": "painx_rsi",
+      "symbol": "MAX PainX 2000",
+      "timeframe": "M1",
+      "strategy": "ScalpingStrategyRSI_VWMA",
+      "spread": 7.36,
+      "weight": 0.60
+    },
+    {
+      "name": "switchx_rsi",
+      "symbol": "SwitchX 600",
+      "timeframe": "M1",
+      "strategy": "ScalpingStrategyRSI_VWMA",
+      "spread": 5.00,
+      "weight": 0.20
+    },
+    {
+      "name": "breakx_adx",
+      "symbol": "BreakX 600",
+      "timeframe": "M1",
+      "strategy": "TrendFollowingADX",
+      "spread": 5.00,
+      "weight": 0.20
+    }
+  ],
+  "CHECK_INTERVAL_SECONDS": 5,
+  "HISTORY_BARS": 300,
+  "SL_ATR_MULT": 1.5,
+  "TP_ATR_MULT": 2.0,
+  "MAX_SLIPPAGE_POINTS": 100,
+  "SIGNAL_LOG": "signal_bot_signals.jsonl",
+  "TRADE_LOG": "signal_bot_trades.jsonl",
+  "SKIP_LOG": "signal_bot_skipped.jsonl"
+} 

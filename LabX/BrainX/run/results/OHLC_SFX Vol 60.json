@@ -1,0 +1,16 @@
+{
+  "symbol": "OHLC_SFX Vol 60",
+  "csv": "C:\\Users\\PC\\GenomeX\\genX-feature-dashboard-enhancement\\genX-feature-dashboard-enhancement\\data\\clean\\OHLC_SFX Vol 60_M1.csv",
+  "elapsed_s": 247.65,
+  "signals": 0,
+  "rejects": 4,
+  "skips": 0,
+  "orders_ok": 0,
+  "orders_err": 0,
+  "positions_opened": 8,
+  "positions_closed": 8,
+  "sl_moves": 2,
+  "partial_closes": 1,
+  "realized_pnl": -6325.449999999988,
+  "final_equity": 10000.0
+}

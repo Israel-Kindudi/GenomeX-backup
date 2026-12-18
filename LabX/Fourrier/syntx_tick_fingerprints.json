@@ -1,0 +1,5417 @@
+{
+  "generated_at": "2026-10-04T23:44:53.118187Z",
+  "data_dir": "C:\\Users\\PC\\GenomeX\\LabX\\Fourrier\\data",
+  "file_count": 29,
+  "fingerprints": [
+    {
+      "file": "Ticks_BreakX 1200_2026.01.01_to_2026.01.02.csv",
+      "status": "ok",
+      "metadata": {
+        "raw": "BreakX 1200_2026.01.01_to",
+        "family": "BreakX",
+        "param": "1200_2026.01.01_to",
+        "date_range": "2026.01.02",
+        "is_max": false
+      },
+      "n_ticks": 86281,
+      "time_start": "2026-01-01 00:01:00.209000",
+      "time_end": "2026-01-01 23:58:59.959000",
+      "price_first": 106179.34,
+      "price_last": 106197.73999999999,
+      "price_min": 106107.44,
+      "price_max": 106319.39,
+      "inter_tick": {
+        "median_gap_ms": 1000.0,
+        "mean_gap_ms": 999.9971024571164,
+        "std_gap_ms": 1.7122011483860557,
+        "p5_gap_ms": 998.0,
+        "p95_gap_ms": 1002.0,
+        "ticks_per_second": 1.0,
+        "is_uniform_1s": true
+      },
+      "increments": {
+        "n_ticks": 86281,
+        "n_nonzero_moves": 86280,
+        "frac_nonzero": 1.0,
+        "mean_abs_move": 0.03831293463143237,
+        "median_abs_move": 0.020000000004074536,
+        "std_abs_move": 0.6980545207505306,
+        "unique_abs_moves": 65,
+        "direction_bias": 0.5596314325452016
+      },
+      "step_histogram": {
+        "top_steps": [
+          {
+            "step": 0.02,
+            "count": 48254,
+            "fraction": 0.5592721372276309
+          },
+          {
+            "step": -0.02,
+            "count": 37961,
+            "fraction": 0.439974501622624
+          },
+          {
+            "step": -41.79,
+            "count": 1,
+            "fraction": 1.1590171534538712e-05
+          },
+          {
+            "step": -39.19,
+            "count": 1,
+            "fraction": 1.1590171534538712e-05
+          },
+          {
+            "step": -35.86,
+            "count": 1,
+            "fraction": 1.1590171534538712e-05
+          },
+          {
+            "step": -35.1,
+            "count": 1,
+            "fraction": 1.1590171534538712e-05
+          },
+          {
+            "step": -37.42,
+            "count": 1,
+            "fraction": 1.1590171534538712e-05
+          },
+          {
+            "step": -36.63,
+            "count": 1,
+            "fraction": 1.1590171534538712e-05
+          },
+          {
+            "step": -32.22,
+            "count": 1,
+            "fraction": 1.1590171534538712e-05
+          },
+          {
+            "step": -31.89,
+            "count": 1,
+            "fraction": 1.1590171534538712e-05
+          },
+          {
+            "step": -31.1,
+            "count": 1,
+            "fraction": 1.1590171534538712e-05
+          },
+          {
+            "step": -29.82,
+            "count": 1,
+            "fraction": 1.1590171534538712e-05
+          },
+          {
+            "step": -29.6,
+            "count": 1,
+            "fraction": 1.1590171534538712e-05
+          },
+          {
+            "step": -29.44,
+            "count": 1,
+            "fraction": 1.1590171534538712e-05
+          },
+          {
+            "step": -33.32,
+            "count": 1,
+            "fraction": 1.1590171534538712e-05
+          },
+          {
+            "step": -33.17,
+            "count": 1,
+            "fraction": 1.1590171534538712e-05
+          },
+          {
+            "step": -26.56,
+            "count": 1,
+            "fraction": 1.1590171534538712e-05
+          },
+          {
+            "step": -24.75,
+            "count": 1,
+            "fraction": 1.1590171534538712e-05
+          },
+          {
+            "step": -24.41,
+            "count": 1,
+            "fraction": 1.1590171534538712e-05
+          },
+          {
+            "step": -24.25,
+            "count": 1,
+            "fraction": 1.1590171534538712e-05
+          },
+          {
+            "step": -22.86,
+            "count": 1,
+            "fraction": 1.1590171534538712e-05
+          },
+          {
+            "step": -22.61,
+            "count": 1,
+            "fraction": 1.1590171534538712e-05
+          },
+          {
+            "step": -21.5,
+            "count": 1,
+            "fraction": 1.1590171534538712e-05
+          },
+          {
+            "step": -21.39,
+            "count": 1,
+            "fraction": 1.1590171534538712e-05
+          },
+          {
+            "step": -21.21,
+            "count": 1,
+            "fraction": 1.1590171534538712e-05
+          },
+          {
+            "step": -20.0,
+            "count": 1,
+            "fraction": 1.1590171534538712e-05
+          },
+          {
+            "step": -17.72,
+            "count": 1,
+            "fraction": 1.1590171534538712e-05
+          },
+          {
+            "step": -17.6,
+            "count": 1,
+            "fraction": 1.1590171534538712e-05
+          },
+          {
+            "step": -17.46,
+            "count": 1,
+            "fraction": 1.1590171534538712e-05
+          },
+          {
+            "step": -16.38,
+            "count": 1,
+            "fraction": 1.1590171534538712e-05
+          }
+        ],
+        "total_nonzero_moves": 86280
+      },
+      "jumps_up": {
+        "count": 31,
+        "interval_mean": 2632.2,
+        "interval_median": 1911.5,
+        "interval_std": 2443.2609411740423,
+        "interval_p5": 320.25,
+        "interval_p95": 6375.199999999999,
+        "magnitude_mean": 22.48193548387339,
+        "magnitude_p95": 33.96499999998923,
+        "z_threshold": 8.0,
+        "sigma_used": 4.3149339035153387e-11
+      },
+      "jumps_down": {
+        "count": 33,
+        "interval_mean": 2447.4375,
+        "interval_median": 1618.5,
+        "interval_std": 2447.71522211914,
+        "interval_p5": 102.5,
+        "interval_p95": 8012.0,
+        "magnitude_mean": 0.043258849848664176,
+        "magnitude_p95": 0.02000000001862645,
+        "z_threshold": 8.0,
+        "sigma_used": 4.3149339035153387e-11
+      }
+    },
+    {
+      "file": "Ticks_BreakX 1200_2026.01.01_to_2026.03.02.csv",
+      "status": "ok",
+      "metadata": {
+        "raw": "BreakX 1200_2026.01.01_to",
+        "family": "BreakX",
+        "param": "1200_2026.01.01_to",
+        "date_range": "2026.03.02",
+        "is_max": false
+      },
+      "n_ticks": 5000000,
+      "time_start": "2026-01-01 00:01:00.209000",
+      "time_end": "2026-02-27 22:04:05.093000",
+      "price_first": 106179.34,
+      "price_last": 105358.07,
+      "price_min": 104969.36,
+      "price_max": 107382.65,
+      "inter_tick": {
+        "median_gap_ms": 1000.0,
+        "mean_gap_ms": 1000.8371769674354,
+        "std_gap_ms": 601.8243622155703,
+        "p5_gap_ms": 997.0,
+        "p95_gap_ms": 1003.0,
+        "ticks_per_second": 1.0,
+        "is_uniform_1s": false
+      },
+      "increments": {
+        "n_ticks": 5000000,
+        "n_nonzero_moves": 4999991,
+        "frac_nonzero": 0.99999839999968,
+        "mean_abs_move": 0.04006970612547125,
+        "median_abs_move": 0.020000000004074536,
+        "std_abs_move": 0.7330125050735982,
+        "unique_abs_moves": 2181,
+        "direction_bias": 0.4958392925107265
+      },
+      "step_histogram": {
+        "top_steps": [
+          {
+            "step": -0.02,
+            "count": 2518707,
+            "fraction": 0.5037423067361522
+          },
+          {
+            "step": 0.02,
+            "count": 2477087,
+            "fraction": 0.4954182917529252
+          },
+          {
+            "step": -15.86,
+            "count": 6,
+            "fraction": 1.200002160003888e-06
+          },
+          {
+            "step": -21.29,
+            "count": 5,
+            "fraction": 1.00000180000324e-06
+          },
+          {
+            "step": -15.71,
+            "count": 5,
+            "fraction": 1.00000180000324e-06
+          },
+          {
+            "step": 19.47,
+            "count": 5,
+            "fraction": 1.00000180000324e-06
+          },
+          {
+            "step": 14.64,
+            "count": 5,
+            "fraction": 1.00000180000324e-06
+          },
+          {
+            "step": 14.48,
+            "count": 5,
+            "fraction": 1.00000180000324e-06
+          },
+          {
+            "step": -22.52,
+            "count": 4,
+            "fraction": 8.00001440002592e-07
+          },
+          {
+            "step": -23.05,
+            "count": 4,
+            "fraction": 8.00001440002592e-07
+          },
+          {
+            "step": -15.18,
+            "count": 4,
+            "fraction": 8.00001440002592e-07
+          },
+          {
+            "step": -14.99,
+            "count": 4,
+            "fraction": 8.00001440002592e-07
+          },
+          {
+            "step": -22.2,
+            "count": 4,
+            "fraction": 8.00001440002592e-07
+          },
+          {
+            "step": -21.21,
+            "count": 4,
+            "fraction": 8.00001440002592e-07
+          },
+          {
+            "step": -17.14,
+            "count": 4,
+            "fraction": 8.00001440002592e-07
+          },
+          {
+            "step": -20.54,
+            "count": 4,
+            "fraction": 8.00001440002592e-07
+          },
+          {
+            "step": 14.39,
+            "count": 4,
+            "fraction": 8.00001440002592e-07
+          },
+          {
+            "step": 13.51,
+            "count": 4,
+            "fraction": 8.00001440002592e-07
+          },
+          {
+            "step": -25.5,
+            "count": 4,
+            "fraction": 8.00001440002592e-07
+          },
+          {
+            "step": -25.85,
+            "count": 4,
+            "fraction": 8.00001440002592e-07
+          },
+          {
+            "step": -24.82,
+            "count": 4,
+            "fraction": 8.00001440002592e-07
+          },
+          {
+            "step": 29.56,
+            "count": 4,
+            "fraction": 8.00001440002592e-07
+          },
+          {
+            "step": 26.68,
+            "count": 4,
+            "fraction": 8.00001440002592e-07
+          },
+          {
+            "step": 12.01,
+            "count": 4,
+            "fraction": 8.00001440002592e-07
+          },
+          {
+            "step": -23.82,
+            "count": 4,
+            "fraction": 8.00001440002592e-07
+          },
+          {
+            "step": -23.5,
+            "count": 4,
+            "fraction": 8.00001440002592e-07
+          },
+          {
+            "step": -29.21,
+            "count": 4,
+            "fraction": 8.00001440002592e-07
+          },
+          {
+            "step": 17.45,
+            "count": 4,
+            "fraction": 8.00001440002592e-07
+          },
+          {
+            "step": 14.5,
+            "count": 4,
+            "fraction": 8.00001440002592e-07
+          },
+          {
+            "step": -16.71,
+            "count": 4,
+            "fraction": 8.00001440002592e-07
+          }
+        ],
+        "total_nonzero_moves": 4999991
+      },
+      "jumps_up": {
+        "count": 2086,
+        "interval_mean": 2397.964988009592,
+        "interval_median": 1533.0,
+        "interval_std": 2570.534830038921,
+        "interval_p5": 113.80000000000001,
+        "interval_p95": 7648.999999999999,
+        "magnitude_mean": 0.0402403081326499,
+        "magnitude_p95": 0.02000000001862645,
+        "z_threshold": 8.0,
+        "sigma_used": 4.3149339035153387e-11
+      },
+      "jumps_down": {
+        "count": 2086,
+        "interval_mean": 2396.348681055156,
+        "interval_median": 1579.0,
+        "interval_std": 2567.4255651096014,
+        "interval_p5": 112.2,
+        "interval_p95": 7321.799999999999,
+        "magnitude_mean": 24.001233269598597,
+        "magnitude_p95": 38.94349999999248,
+        "z_threshold": 8.0,
+        "sigma_used": 4.3149339035153387e-11
+      }
+    },
+    {
+      "file": "Ticks_BreakX 1200_2026.01.11_to_2026.02.02.csv",
+      "status": "ok",
+      "metadata": {
+        "raw": "BreakX 1200_2026.01.11_to",
+        "family": "BreakX",
+        "param": "1200_2026.01.11_to",
+        "date_range": "2026.02.02",
+        "is_max": false
+      },
+      "n_ticks": 1900270,
+      "time_start": "2026-01-11 00:00:00.853000",
+      "time_end": "2026-02-01 23:59:59.426000",
+      "price_first": 106575.79999999999,
+      "price_last": 105788.26000000001,
+      "price_min": 105659.69,
+      "price_max": 107382.65,
+      "inter_tick": {
+        "median_gap_ms": 1000.0,
+        "mean_gap_ms": 1000.2786831759082,
+        "std_gap_ms": 151.37966613230222,
+        "p5_gap_ms": 998.0,
+        "p95_gap_ms": 1002.0,
+        "ticks_per_second": 1.0,
+        "is_uniform_1s": false
+      },
+      "increments": {
+        "n_ticks": 1900270,
+        "n_nonzero_moves": 1900267,
+        "frac_nonzero": 0.9999989475174305,
+        "mean_abs_move": 0.04019898256402978,
+        "median_abs_move": 0.020000000004074536,
+        "std_abs_move": 0.7348417712900934,
+        "unique_abs_moves": 1237,
+        "direction_bias": 0.48486607408327353
+      },
+      "step_histogram": {
+        "top_steps": [
+          {
+            "step": -0.02,
+            "count": 978098,
+            "fraction": 0.5147160898968408
+          },
+          {
+            "step": 0.02,
+            "count": 920555,
+            "fraction": 0.48443455577558314
+          },
+          {
+            "step": -24.82,
+            "count": 4,
+            "fraction": 2.1049673545875394e-06
+          },
+          {
+            "step": 28.41,
+            "count": 3,
+            "fraction": 1.5787255159406546e-06
+          },
+          {
+            "step": 18.55,
+            "count": 3,
+            "fraction": 1.5787255159406546e-06
+          },
+          {
+            "step": 14.64,
+            "count": 3,
+            "fraction": 1.5787255159406546e-06
+          },
+          {
+            "step": 27.77,
+            "count": 3,
+            "fraction": 1.5787255159406546e-06
+          },
+          {
+            "step": 29.48,
+            "count": 3,
+            "fraction": 1.5787255159406546e-06
+          },
+          {
+            "step": 14.48,
+            "count": 3,
+            "fraction": 1.5787255159406546e-06
+          },
+          {
+            "step": 14.08,
+            "count": 3,
+            "fraction": 1.5787255159406546e-06
+          },
+          {
+            "step": -13.92,
+            "count": 3,
+            "fraction": 1.5787255159406546e-06
+          },
+          {
+            "step": -12.37,
+            "count": 3,
+            "fraction": 1.5787255159406546e-06
+          },
+          {
+            "step": -22.44,
+            "count": 3,
+            "fraction": 1.5787255159406546e-06
+          },
+          {
+            "step": -19.94,
+            "count": 3,
+            "fraction": 1.5787255159406546e-06
+          },
+          {
+            "step": -15.71,
+            "count": 3,
+            "fraction": 1.5787255159406546e-06
+          },
+          {
+            "step": 19.28,
+            "count": 3,
+            "fraction": 1.5787255159406546e-06
+          },
+          {
+            "step": -21.59,
+            "count": 3,
+            "fraction": 1.5787255159406546e-06
+          },
+          {
+            "step": 29.76,
+            "count": 2,
+            "fraction": 1.0524836772937697e-06
+          },
+          {
+            "step": 27.85,
+            "count": 2,
+            "fraction": 1.0524836772937697e-06
+          },
+          {
+            "step": 28.7,
+            "count": 2,
+            "fraction": 1.0524836772937697e-06
+          },
+          {
+            "step": 27.32,
+            "count": 2,
+            "fraction": 1.0524836772937697e-06
+          },
+          {
+            "step": 26.23,
+            "count": 2,
+            "fraction": 1.0524836772937697e-06
+          },
+          {
+            "step": 26.61,
+            "count": 2,
+            "fraction": 1.0524836772937697e-06
+          },
+          {
+            "step": 25.97,
+            "count": 2,
+            "fraction": 1.0524836772937697e-06
+          },
+          {
+            "step": 26.05,
+            "count": 2,
+            "fraction": 1.0524836772937697e-06
+          },
+          {
+            "step": 32.3,
+            "count": 2,
+            "fraction": 1.0524836772937697e-06
+          },
+          {
+            "step": 32.44,
+            "count": 2,
+            "fraction": 1.0524836772937697e-06
+          },
+          {
+            "step": 27.01,
+            "count": 2,
+            "fraction": 1.0524836772937697e-06
+          },
+          {
+            "step": 32.43,
+            "count": 2,
+            "fraction": 1.0524836772937697e-06
+          },
+          {
+            "step": 32.71,
+            "count": 2,
+            "fraction": 1.0524836772937697e-06
+          }
+        ],
+        "total_nonzero_moves": 1900267
+      },
+      "jumps_up": {
+        "count": 813,
+        "interval_mean": 2335.53078817734,
+        "interval_median": 1553.5,
+        "interval_std": 2524.33205432262,
+        "interval_p5": 111.0,
+        "interval_p95": 7252.199999999997,
+        "magnitude_mean": 0.04102632478632544,
+        "magnitude_p95": 0.02000000001862645,
+        "z_threshold": 8.0,
+        "sigma_used": 4.3149339035153387e-11
+      },
+      "jumps_down": {
+        "count": 793,
+        "interval_mean": 2396.3093434343436,
+        "interval_median": 1535.0,
+        "interval_std": 2541.8611254997472,
+        "interval_p5": 115.0,
+        "interval_p95": 7430.899999999994,
+        "magnitude_mean": 23.96248110831246,
+        "magnitude_p95": 39.57349999999569,
+        "z_threshold": 8.0,
+        "sigma_used": 4.3149339035153387e-11
+      }
+    },
+    {
+      "file": "Ticks_BreakX 1200_2026.02.11_to_2026.04.02.csv",
+      "status": "ok",
+      "metadata": {
+        "raw": "BreakX 1200_2026.02.11_to",
+        "family": "BreakX",
+        "param": "1200_2026.02.11_to",
+        "date_range": "2026.04.02",
+        "is_max": false
+      },
+      "n_ticks": 4299351,
+      "time_start": "2026-02-11 00:00:00.091000",
+      "time_end": "2026-04-01 23:59:59.619000",
+      "price_first": 105292.43,
+      "price_last": 105651.6,
+      "price_min": 104500.45000000001,
+      "price_max": 105937.56,
+      "inter_tick": {
+        "median_gap_ms": 1000.0,
+        "mean_gap_ms": 1004.8029418400456,
+        "std_gap_ms": 4689.9923652226935,
+        "p5_gap_ms": 995.0,
+        "p95_gap_ms": 1005.0,
+        "ticks_per_second": 1.0,
+        "is_uniform_1s": false
+      },
+      "increments": {
+        "n_ticks": 4299351,
+        "n_nonzero_moves": 4299340,
+        "frac_nonzero": 0.9999976740670101,
+        "mean_abs_move": 0.03988309135820865,
+        "median_abs_move": 0.020000000004074536,
+        "std_abs_move": 0.7312155881076887,
+        "unique_abs_moves": 2015,
+        "direction_bias": 0.4981390166862821
+      },
+      "step_histogram": {
+        "top_steps": [
+          {
+            "step": -0.02,
+            "count": 2155910,
+            "fraction": 0.5014513855615048
+          },
+          {
+            "step": 0.02,
+            "count": 2139860,
+            "fraction": 0.4977182544297497
+          },
+          {
+            "step": -15.86,
+            "count": 6,
+            "fraction": 1.395563039908451e-06
+          },
+          {
+            "step": -19.82,
+            "count": 5,
+            "fraction": 1.1629691999237092e-06
+          },
+          {
+            "step": -14.44,
+            "count": 5,
+            "fraction": 1.1629691999237092e-06
+          },
+          {
+            "step": -13.82,
+            "count": 5,
+            "fraction": 1.1629691999237092e-06
+          },
+          {
+            "step": -24.79,
+            "count": 5,
+            "fraction": 1.1629691999237092e-06
+          },
+          {
+            "step": 30.17,
+            "count": 5,
+            "fraction": 1.1629691999237092e-06
+          },
+          {
+            "step": 16.68,
+            "count": 5,
+            "fraction": 1.1629691999237092e-06
+          },
+          {
+            "step": 14.31,
+            "count": 5,
+            "fraction": 1.1629691999237092e-06
+          },
+          {
+            "step": 23.41,
+            "count": 5,
+            "fraction": 1.1629691999237092e-06
+          },
+          {
+            "step": -12.73,
+            "count": 4,
+            "fraction": 9.303753599389674e-07
+          },
+          {
+            "step": 30.73,
+            "count": 4,
+            "fraction": 9.303753599389674e-07
+          },
+          {
+            "step": -17.59,
+            "count": 4,
+            "fraction": 9.303753599389674e-07
+          },
+          {
+            "step": -20.27,
+            "count": 4,
+            "fraction": 9.303753599389674e-07
+          },
+          {
+            "step": -15.17,
+            "count": 4,
+            "fraction": 9.303753599389674e-07
+          },
+          {
+            "step": 14.85,
+            "count": 4,
+            "fraction": 9.303753599389674e-07
+          },
+          {
+            "step": 17.63,
+            "count": 4,
+            "fraction": 9.303753599389674e-07
+          },
+          {
+            "step": 15.8,
+            "count": 4,
+            "fraction": 9.303753599389674e-07
+          },
+          {
+            "step": 16.0,
+            "count": 4,
+            "fraction": 9.303753599389674e-07
+          },
+          {
+            "step": -18.11,
+            "count": 4,
+            "fraction": 9.303753599389674e-07
+          },
+          {
+            "step": 18.65,
+            "count": 4,
+            "fraction": 9.303753599389674e-07
+          },
+          {
+            "step": 17.79,
+            "count": 4,
+            "fraction": 9.303753599389674e-07
+          },
+          {
+            "step": 25.44,
+            "count": 4,
+            "fraction": 9.303753599389674e-07
+          },
+          {
+            "step": 20.6,
+            "count": 4,
+            "fraction": 9.303753599389674e-07
+          },
+          {
+            "step": -21.58,
+            "count": 4,
+            "fraction": 9.303753599389674e-07
+          },
+          {
+            "step": -22.2,
+            "count": 4,
+            "fraction": 9.303753599389674e-07
+          },
+          {
+            "step": 23.27,
+            "count": 4,
+            "fraction": 9.303753599389674e-07
+          },
+          {
+            "step": 19.53,
+            "count": 4,
+            "fraction": 9.303753599389674e-07
+          },
+          {
+            "step": 23.23,
+            "count": 4,
+            "fraction": 9.303753599389674e-07
+          }
+        ],
+        "total_nonzero_moves": 4299340
+      },
+      "jumps_up": {
+        "count": 1793,
+        "interval_mean": 2392.5686383928573,
+        "interval_median": 1513.0,
+        "interval_std": 2615.087666000727,
+        "interval_p5": 101.55000000000001,
+        "interval_p95": 7830.399999999976,
+        "magnitude_mean": 0.040115942286133105,
+        "magnitude_p95": 0.02000000001862645,
+        "z_threshold": 8.0,
+        "sigma_used": 4.3149339035153387e-11
+      },
+      "jumps_down": {
+        "count": 1757,
+        "interval_mean": 2443.4555808656037,
+        "interval_median": 1650.0,
+        "interval_std": 2544.236467035041,
+        "interval_p5": 117.0,
+        "interval_p95": 7533.0,
+        "magnitude_mean": 24.09863713798987,
+        "magnitude_p95": 39.58999999999651,
+        "z_threshold": 8.0,
+        "sigma_used": 4.3149339035153387e-11
+      }
+    },
+    {
+      "file": "Ticks_BreakX 1800_2026.01.11_to_2026.02.02.csv",
+      "status": "ok",
+      "metadata": {
+        "raw": "BreakX 1800_2026.01.11_to",
+        "family": "BreakX",
+        "param": "1800_2026.01.11_to",
+        "date_range": "2026.02.02",
+        "is_max": false
+      },
+      "n_ticks": 1900246,
+      "time_start": "2026-01-11 00:00:00.853000",
+      "time_end": "2026-02-01 23:59:59.426000",
+      "price_first": 99870.01,
+      "price_last": 100808.55,
+      "price_min": 99706.32,
+      "price_max": 100961.19,
+      "inter_tick": {
+        "median_gap_ms": 1000.0,
+        "mean_gap_ms": 1000.2913166460114,
+        "std_gap_ms": 157.0081421230668,
+        "p5_gap_ms": 998.0,
+        "p95_gap_ms": 1002.0,
+        "ticks_per_second": 1.0,
+        "is_uniform_1s": false
+      },
+      "increments": {
+        "n_ticks": 1900246,
+        "n_nonzero_moves": 1900243,
+        "frac_nonzero": 0.9999989475041376,
+        "mean_abs_move": 0.020156832573518125,
+        "median_abs_move": 0.00999999999476131,
+        "std_abs_move": 0.45369729488918553,
+        "unique_abs_moves": 860,
+        "direction_bias": 0.530940516554988
+      },
+      "step_histogram": {
+        "top_steps": [
+          {
+            "step": 0.01,
+            "count": 1008396,
+            "fraction": 0.5306668673427556
+          },
+          {
+            "step": -0.01,
+            "count": 890776,
+            "fraction": 0.4687695205297428
+          },
+          {
+            "step": 16.39,
+            "count": 3,
+            "fraction": 1.578745455186521e-06
+          },
+          {
+            "step": 19.39,
+            "count": 3,
+            "fraction": 1.578745455186521e-06
+          },
+          {
+            "step": -9.58,
+            "count": 3,
+            "fraction": 1.578745455186521e-06
+          },
+          {
+            "step": 11.96,
+            "count": 3,
+            "fraction": 1.578745455186521e-06
+          },
+          {
+            "step": -10.04,
+            "count": 3,
+            "fraction": 1.578745455186521e-06
+          },
+          {
+            "step": -10.2,
+            "count": 3,
+            "fraction": 1.578745455186521e-06
+          },
+          {
+            "step": -10.54,
+            "count": 3,
+            "fraction": 1.578745455186521e-06
+          },
+          {
+            "step": -21.68,
+            "count": 3,
+            "fraction": 1.578745455186521e-06
+          },
+          {
+            "step": 28.01,
+            "count": 2,
+            "fraction": 1.0524969701243473e-06
+          },
+          {
+            "step": 22.81,
+            "count": 2,
+            "fraction": 1.0524969701243473e-06
+          },
+          {
+            "step": 24.27,
+            "count": 2,
+            "fraction": 1.0524969701243473e-06
+          },
+          {
+            "step": 23.27,
+            "count": 2,
+            "fraction": 1.0524969701243473e-06
+          },
+          {
+            "step": 25.78,
+            "count": 2,
+            "fraction": 1.0524969701243473e-06
+          },
+          {
+            "step": 24.84,
+            "count": 2,
+            "fraction": 1.0524969701243473e-06
+          },
+          {
+            "step": 19.78,
+            "count": 2,
+            "fraction": 1.0524969701243473e-06
+          },
+          {
+            "step": 19.48,
+            "count": 2,
+            "fraction": 1.0524969701243473e-06
+          },
+          {
+            "step": 18.88,
+            "count": 2,
+            "fraction": 1.0524969701243473e-06
+          },
+          {
+            "step": -27.9,
+            "count": 2,
+            "fraction": 1.0524969701243473e-06
+          },
+          {
+            "step": 17.63,
+            "count": 2,
+            "fraction": 1.0524969701243473e-06
+          },
+          {
+            "step": 17.02,
+            "count": 2,
+            "fraction": 1.0524969701243473e-06
+          },
+          {
+            "step": 17.04,
+            "count": 2,
+            "fraction": 1.0524969701243473e-06
+          },
+          {
+            "step": 18.89,
+            "count": 2,
+            "fraction": 1.0524969701243473e-06
+          },
+          {
+            "step": 17.29,
+            "count": 2,
+            "fraction": 1.0524969701243473e-06
+          },
+          {
+            "step": 23.02,
+            "count": 2,
+            "fraction": 1.0524969701243473e-06
+          },
+          {
+            "step": 21.68,
+            "count": 2,
+            "fraction": 1.0524969701243473e-06
+          },
+          {
+            "step": 22.28,
+            "count": 2,
+            "fraction": 1.0524969701243473e-06
+          },
+          {
+            "step": 21.07,
+            "count": 2,
+            "fraction": 1.0524969701243473e-06
+          },
+          {
+            "step": 19.43,
+            "count": 2,
+            "fraction": 1.0524969701243473e-06
+          }
+        ],
+        "total_nonzero_moves": 1900243
+      },
+      "jumps_up": {
+        "count": 520,
+        "interval_mean": 3645.33140655106,
+        "interval_median": 2365.0,
+        "interval_std": 3936.8415792891865,
+        "interval_p5": 148.70000000000002,
+        "interval_p95": 11287.499999999996,
+        "magnitude_mean": 18.33990384615368,
+        "magnitude_p95": 29.69099999998941,
+        "z_threshold": 8.0,
+        "sigma_used": 2.1574669517576693e-11
+      },
+      "jumps_down": {
+        "count": 544,
+        "interval_mean": 3492.355432780847,
+        "interval_median": 2254.0,
+        "interval_std": 3569.075296515085,
+        "interval_p5": 173.2,
+        "interval_p95": 10552.699999999999,
+        "magnitude_mean": 0.020959950725154625,
+        "magnitude_p95": 0.010000000009313226,
+        "z_threshold": 8.0,
+        "sigma_used": 2.1574669517576693e-11
+      }
+    },
+    {
+      "file": "Ticks_BreakX 1800_2026.02.11_to_2026.04.02.csv",
+      "status": "ok",
+      "metadata": {
+        "raw": "BreakX 1800_2026.02.11_to",
+        "family": "BreakX",
+        "param": "1800_2026.02.11_to",
+        "date_range": "2026.04.02",
+        "is_max": false
+      },
+      "n_ticks": 4299305,
+      "time_start": "2026-02-11 00:00:00.078000",
+      "time_end": "2026-04-01 23:59:59.621000",
+      "price_first": 100678.35,
+      "price_last": 100016.74,
+      "price_min": 99865.34,
+      "price_max": 101532.95,
+      "inter_tick": {
+        "median_gap_ms": 1000.0,
+        "mean_gap_ms": 1004.8136961238378,
+        "std_gap_ms": 4690.026980993826,
+        "p5_gap_ms": 995.0,
+        "p95_gap_ms": 1005.0,
+        "ticks_per_second": 1.0,
+        "is_uniform_1s": false
+      },
+      "increments": {
+        "n_ticks": 4299305,
+        "n_nonzero_moves": 4299294,
+        "frac_nonzero": 0.999997674042124,
+        "mean_abs_move": 0.020088849471564498,
+        "median_abs_move": 0.00999999999476131,
+        "std_abs_move": 0.44836468700299115,
+        "unique_abs_moves": 1472,
+        "direction_bias": 0.4954592544729437
+      },
+      "step_histogram": {
+        "top_steps": [
+          {
+            "step": -0.01,
+            "count": 2167944,
+            "fraction": 0.5042558150245133
+          },
+          {
+            "step": 0.01,
+            "count": 2128908,
+            "fraction": 0.4951761847410296
+          },
+          {
+            "step": -16.62,
+            "count": 4,
+            "fraction": 9.30385314426043e-07
+          },
+          {
+            "step": -14.82,
+            "count": 4,
+            "fraction": 9.30385314426043e-07
+          },
+          {
+            "step": -11.8,
+            "count": 4,
+            "fraction": 9.30385314426043e-07
+          },
+          {
+            "step": -12.56,
+            "count": 4,
+            "fraction": 9.30385314426043e-07
+          },
+          {
+            "step": -15.05,
+            "count": 4,
+            "fraction": 9.30385314426043e-07
+          },
+          {
+            "step": -12.36,
+            "count": 4,
+            "fraction": 9.30385314426043e-07
+          },
+          {
+            "step": -20.44,
+            "count": 4,
+            "fraction": 9.30385314426043e-07
+          },
+          {
+            "step": -10.74,
+            "count": 4,
+            "fraction": 9.30385314426043e-07
+          },
+          {
+            "step": -10.16,
+            "count": 4,
+            "fraction": 9.30385314426043e-07
+          },
+          {
+            "step": -9.59,
+            "count": 4,
+            "fraction": 9.30385314426043e-07
+          },
+          {
+            "step": 9.31,
+            "count": 4,
+            "fraction": 9.30385314426043e-07
+          },
+          {
+            "step": -9.77,
+            "count": 4,
+            "fraction": 9.30385314426043e-07
+          },
+          {
+            "step": -21.32,
+            "count": 4,
+            "fraction": 9.30385314426043e-07
+          },
+          {
+            "step": -21.38,
+            "count": 4,
+            "fraction": 9.30385314426043e-07
+          },
+          {
+            "step": 20.58,
+            "count": 4,
+            "fraction": 9.30385314426043e-07
+          },
+          {
+            "step": 10.69,
+            "count": 4,
+            "fraction": 9.30385314426043e-07
+          },
+          {
+            "step": 16.32,
+            "count": 4,
+            "fraction": 9.30385314426043e-07
+          },
+          {
+            "step": 16.7,
+            "count": 4,
+            "fraction": 9.30385314426043e-07
+          },
+          {
+            "step": 19.05,
+            "count": 4,
+            "fraction": 9.30385314426043e-07
+          },
+          {
+            "step": 18.14,
+            "count": 4,
+            "fraction": 9.30385314426043e-07
+          },
+          {
+            "step": -17.51,
+            "count": 4,
+            "fraction": 9.30385314426043e-07
+          },
+          {
+            "step": 23.18,
+            "count": 3,
+            "fraction": 6.977889858195322e-07
+          },
+          {
+            "step": 24.26,
+            "count": 3,
+            "fraction": 6.977889858195322e-07
+          },
+          {
+            "step": 24.18,
+            "count": 3,
+            "fraction": 6.977889858195322e-07
+          },
+          {
+            "step": 24.14,
+            "count": 3,
+            "fraction": 6.977889858195322e-07
+          },
+          {
+            "step": -17.47,
+            "count": 3,
+            "fraction": 6.977889858195322e-07
+          },
+          {
+            "step": -15.56,
+            "count": 3,
+            "fraction": 6.977889858195322e-07
+          },
+          {
+            "step": -18.25,
+            "count": 3,
+            "fraction": 6.977889858195322e-07
+          }
+        ],
+        "total_nonzero_moves": 4299294
+      },
+      "jumps_up": {
+        "count": 1206,
+        "interval_mean": 3567.2008298755186,
+        "interval_median": 2280.0,
+        "interval_std": 3983.5562840734474,
+        "interval_p5": 136.8,
+        "interval_p95": 11482.199999999999,
+        "magnitude_mean": 0.02011765976175117,
+        "magnitude_p95": 0.010000000009313226,
+        "z_threshold": 8.0,
+        "sigma_used": 2.1574669517576693e-11
+      },
+      "jumps_down": {
+        "count": 1223,
+        "interval_mean": 3510.211129296236,
+        "interval_median": 2183.0,
+        "interval_std": 3827.9972531539743,
+        "interval_p5": 160.05,
+        "interval_p95": 11391.1,
+        "magnitude_mean": 17.824734693877623,
+        "magnitude_p95": 29.147999999995225,
+        "z_threshold": 8.0,
+        "sigma_used": 2.1574669517576693e-11
+      }
+    },
+    {
+      "file": "Ticks_BreakX 600_2026.01.01_to_2026.01.02.csv",
+      "status": "ok",
+      "metadata": {
+        "raw": "BreakX 600_2026.01.01_to",
+        "family": "BreakX",
+        "param": "600_2026.01.01_to",
+        "date_range": "2026.01.02",
+        "is_max": false
+      },
+      "n_ticks": 86281,
+      "time_start": "2026-01-01 00:01:00.207000",
+      "time_end": "2026-01-01 23:58:59.957000",
+      "price_first": 100168.70000000001,
+      "price_last": 100082.04999999999,
+      "price_min": 99890.66,
+      "price_max": 100415.93,
+      "inter_tick": {
+        "median_gap_ms": 1000.0,
+        "mean_gap_ms": 999.9971024571164,
+        "std_gap_ms": 1.8302602334604834,
+        "p5_gap_ms": 998.0,
+        "p95_gap_ms": 1002.0,
+        "ticks_per_second": 1.0,
+        "is_uniform_1s": true
+      },
+      "increments": {
+        "n_ticks": 86281,
+        "n_nonzero_moves": 86280,
+        "frac_nonzero": 1.0,
+        "mean_abs_move": 0.10412505795085737,
+        "median_abs_move": 0.04999999998835847,
+        "std_abs_move": 1.3242001458680397,
+        "unique_abs_moves": 157,
+        "direction_bias": 0.4787668057487251
+      },
+      "step_histogram": {
+        "top_steps": [
+          {
+            "step": -0.05,
+            "count": 44895,
+            "fraction": 0.5203407510431154
+          },
+          {
+            "step": 0.05,
+            "count": 41227,
+            "fraction": 0.4778280018544274
+          },
+          {
+            "step": 40.02,
+            "count": 2,
+            "fraction": 2.3180343069077424e-05
+          },
+          {
+            "step": -50.17,
+            "count": 1,
+            "fraction": 1.1590171534538712e-05
+          },
+          {
+            "step": -43.27,
+            "count": 1,
+            "fraction": 1.1590171534538712e-05
+          },
+          {
+            "step": -42.38,
+            "count": 1,
+            "fraction": 1.1590171534538712e-05
+          },
+          {
+            "step": -45.42,
+            "count": 1,
+            "fraction": 1.1590171534538712e-05
+          },
+          {
+            "step": -47.62,
+            "count": 1,
+            "fraction": 1.1590171534538712e-05
+          },
+          {
+            "step": -39.93,
+            "count": 1,
+            "fraction": 1.1590171534538712e-05
+          },
+          {
+            "step": -39.9,
+            "count": 1,
+            "fraction": 1.1590171534538712e-05
+          },
+          {
+            "step": -39.77,
+            "count": 1,
+            "fraction": 1.1590171534538712e-05
+          },
+          {
+            "step": -39.19,
+            "count": 1,
+            "fraction": 1.1590171534538712e-05
+          },
+          {
+            "step": -38.81,
+            "count": 1,
+            "fraction": 1.1590171534538712e-05
+          },
+          {
+            "step": -38.47,
+            "count": 1,
+            "fraction": 1.1590171534538712e-05
+          },
+          {
+            "step": -41.24,
+            "count": 1,
+            "fraction": 1.1590171534538712e-05
+          },
+          {
+            "step": -43.94,
+            "count": 1,
+            "fraction": 1.1590171534538712e-05
+          },
+          {
+            "step": -37.05,
+            "count": 1,
+            "fraction": 1.1590171534538712e-05
+          },
+          {
+            "step": -36.9,
+            "count": 1,
+            "fraction": 1.1590171534538712e-05
+          },
+          {
+            "step": -36.63,
+            "count": 1,
+            "fraction": 1.1590171534538712e-05
+          },
+          {
+            "step": -36.24,
+            "count": 1,
+            "fraction": 1.1590171534538712e-05
+          },
+          {
+            "step": -35.97,
+            "count": 1,
+            "fraction": 1.1590171534538712e-05
+          },
+          {
+            "step": -35.95,
+            "count": 1,
+            "fraction": 1.1590171534538712e-05
+          },
+          {
+            "step": -35.92,
+            "count": 1,
+            "fraction": 1.1590171534538712e-05
+          },
+          {
+            "step": -34.86,
+            "count": 1,
+            "fraction": 1.1590171534538712e-05
+          },
+          {
+            "step": -34.65,
+            "count": 1,
+            "fraction": 1.1590171534538712e-05
+          },
+          {
+            "step": -34.2,
+            "count": 1,
+            "fraction": 1.1590171534538712e-05
+          },
+          {
+            "step": -33.93,
+            "count": 1,
+            "fraction": 1.1590171534538712e-05
+          },
+          {
+            "step": -33.74,
+            "count": 1,
+            "fraction": 1.1590171534538712e-05
+          },
+          {
+            "step": -33.7,
+            "count": 1,
+            "fraction": 1.1590171534538712e-05
+          },
+          {
+            "step": -33.44,
+            "count": 1,
+            "fraction": 1.1590171534538712e-05
+          }
+        ],
+        "total_nonzero_moves": 86280
+      },
+      "jumps_up": {
+        "count": 81,
+        "interval_mean": 1067.0875,
+        "interval_median": 755.0,
+        "interval_std": 1118.9150570279005,
+        "interval_p5": 105.65,
+        "interval_p95": 3180.049999999998,
+        "magnitude_mean": 0.10769415125399379,
+        "magnitude_p95": 0.0500000000174623,
+        "z_threshold": 8.0,
+        "sigma_used": 4.3149339035153387e-11
+      },
+      "jumps_down": {
+        "count": 77,
+        "interval_mean": 1117.5526315789473,
+        "interval_median": 609.5,
+        "interval_std": 1161.092378059477,
+        "interval_p5": 44.0,
+        "interval_p95": 3110.75,
+        "magnitude_mean": 29.747142857143977,
+        "magnitude_p95": 43.40399999999209,
+        "z_threshold": 8.0,
+        "sigma_used": 4.3149339035153387e-11
+      }
+    },
+    {
+      "file": "Ticks_BreakX 600_2026.01.01_to_2026.03.02.csv",
+      "status": "ok",
+      "metadata": {
+        "raw": "BreakX 600_2026.01.01_to",
+        "family": "BreakX",
+        "param": "600_2026.01.01_to",
+        "date_range": "2026.03.02",
+        "is_max": false
+      },
+      "n_ticks": 5000000,
+      "time_start": "2026-01-01 00:01:00.207000",
+      "time_end": "2026-02-27 22:04:48.092000",
+      "price_first": 100168.70000000001,
+      "price_last": 94433.36,
+      "price_min": 93489.65,
+      "price_max": 100415.93,
+      "inter_tick": {
+        "median_gap_ms": 1000.0,
+        "mean_gap_ms": 1000.8457771691554,
+        "std_gap_ms": 602.5661474461668,
+        "p5_gap_ms": 997.0,
+        "p95_gap_ms": 1003.0,
+        "ticks_per_second": 1.0,
+        "is_uniform_1s": false
+      },
+      "increments": {
+        "n_ticks": 5000000,
+        "n_nonzero_moves": 4999991,
+        "frac_nonzero": 0.99999839999968,
+        "mean_abs_move": 0.10011399620519293,
+        "median_abs_move": 0.04999999998835847,
+        "std_abs_move": 1.2923950066746666,
+        "unique_abs_moves": 3291,
+        "direction_bias": 0.47896846214323185
+      },
+      "step_histogram": {
+        "top_steps": [
+          {
+            "step": -0.05,
+            "count": 2601025,
+            "fraction": 0.5202059363706855
+          },
+          {
+            "step": 0.05,
+            "count": 2390560,
+            "fraction": 0.47811286060314906
+          },
+          {
+            "step": 28.46,
+            "count": 8,
+            "fraction": 1.600002880005184e-06
+          },
+          {
+            "step": 25.61,
+            "count": 8,
+            "fraction": 1.600002880005184e-06
+          },
+          {
+            "step": 16.45,
+            "count": 7,
+            "fraction": 1.400002520004536e-06
+          },
+          {
+            "step": -19.49,
+            "count": 7,
+            "fraction": 1.400002520004536e-06
+          },
+          {
+            "step": -22.63,
+            "count": 7,
+            "fraction": 1.400002520004536e-06
+          },
+          {
+            "step": -23.8,
+            "count": 6,
+            "fraction": 1.200002160003888e-06
+          },
+          {
+            "step": -19.16,
+            "count": 6,
+            "fraction": 1.200002160003888e-06
+          },
+          {
+            "step": -28.05,
+            "count": 6,
+            "fraction": 1.200002160003888e-06
+          },
+          {
+            "step": -21.3,
+            "count": 6,
+            "fraction": 1.200002160003888e-06
+          },
+          {
+            "step": -21.4,
+            "count": 6,
+            "fraction": 1.200002160003888e-06
+          },
+          {
+            "step": -24.75,
+            "count": 6,
+            "fraction": 1.200002160003888e-06
+          },
+          {
+            "step": -33.44,
+            "count": 6,
+            "fraction": 1.200002160003888e-06
+          },
+          {
+            "step": -26.54,
+            "count": 6,
+            "fraction": 1.200002160003888e-06
+          },
+          {
+            "step": -26.75,
+            "count": 6,
+            "fraction": 1.200002160003888e-06
+          },
+          {
+            "step": -30.21,
+            "count": 6,
+            "fraction": 1.200002160003888e-06
+          },
+          {
+            "step": -19.82,
+            "count": 6,
+            "fraction": 1.200002160003888e-06
+          },
+          {
+            "step": 23.31,
+            "count": 6,
+            "fraction": 1.200002160003888e-06
+          },
+          {
+            "step": 22.51,
+            "count": 6,
+            "fraction": 1.200002160003888e-06
+          },
+          {
+            "step": 26.29,
+            "count": 6,
+            "fraction": 1.200002160003888e-06
+          },
+          {
+            "step": -15.92,
+            "count": 6,
+            "fraction": 1.200002160003888e-06
+          },
+          {
+            "step": -16.79,
+            "count": 6,
+            "fraction": 1.200002160003888e-06
+          },
+          {
+            "step": -25.19,
+            "count": 5,
+            "fraction": 1.00000180000324e-06
+          },
+          {
+            "step": 17.88,
+            "count": 5,
+            "fraction": 1.00000180000324e-06
+          },
+          {
+            "step": 17.8,
+            "count": 5,
+            "fraction": 1.00000180000324e-06
+          },
+          {
+            "step": 27.32,
+            "count": 5,
+            "fraction": 1.00000180000324e-06
+          },
+          {
+            "step": 26.97,
+            "count": 5,
+            "fraction": 1.00000180000324e-06
+          },
+          {
+            "step": 18.23,
+            "count": 5,
+            "fraction": 1.00000180000324e-06
+          },
+          {
+            "step": -46.22,
+            "count": 5,
+            "fraction": 1.00000180000324e-06
+          }
+        ],
+        "total_nonzero_moves": 4999991
+      },
+      "jumps_up": {
+        "count": 4235,
+        "interval_mean": 1180.7517713745867,
+        "interval_median": 774.5,
+        "interval_std": 1260.5601890059386,
+        "interval_p5": 62.650000000000006,
+        "interval_p95": 3747.9499999999985,
+        "magnitude_mean": 0.10331257062064297,
+        "magnitude_p95": 0.0500000000174623,
+        "z_threshold": 8.0,
+        "sigma_used": 4.3149339035153387e-11
+      },
+      "jumps_down": {
+        "count": 4114,
+        "interval_mean": 1214.9440797471432,
+        "interval_median": 762.0,
+        "interval_std": 1335.8398481706913,
+        "interval_p5": 55.0,
+        "interval_p95": 3949.1999999999953,
+        "magnitude_mean": 29.820968992248,
+        "magnitude_p95": 48.85000000000582,
+        "z_threshold": 8.0,
+        "sigma_used": 4.3149339035153387e-11
+      }
+    },
+    {
+      "file": "Ticks_BreakX 600_2026.01.11_to_2026.02.02.csv",
+      "status": "ok",
+      "metadata": {
+        "raw": "BreakX 600_2026.01.11_to",
+        "family": "BreakX",
+        "param": "600_2026.01.11_to",
+        "date_range": "2026.02.02",
+        "is_max": false
+      },
+      "n_ticks": 1900247,
+      "time_start": "2026-01-11 00:00:00.854000",
+      "time_end": "2026-02-01 23:59:59.427000",
+      "price_first": 99350.75,
+      "price_last": 95675.76000000001,
+      "price_min": 95276.07999999999,
+      "price_max": 99949.03,
+      "inter_tick": {
+        "median_gap_ms": 1000.0,
+        "mean_gap_ms": 1000.2907902450524,
+        "std_gap_ms": 156.93083312773066,
+        "p5_gap_ms": 997.0,
+        "p95_gap_ms": 1003.0,
+        "ticks_per_second": 1.0,
+        "is_uniform_1s": false
+      },
+      "increments": {
+        "n_ticks": 1900247,
+        "n_nonzero_moves": 1900244,
+        "frac_nonzero": 0.9999989475046915,
+        "mean_abs_move": 0.0999781554368797,
+        "median_abs_move": 0.04999999998835847,
+        "std_abs_move": 1.2949917372861546,
+        "unique_abs_moves": 2087,
+        "direction_bias": 0.4684203712786358
+      },
+      "step_histogram": {
+        "top_steps": [
+          {
+            "step": -0.05,
+            "count": 1008590,
+            "fraction": 0.5307686802326438
+          },
+          {
+            "step": 0.05,
+            "count": 888488,
+            "fraction": 0.46756521794043293
+          },
+          {
+            "step": -19.16,
+            "count": 5,
+            "fraction": 2.6312410406242566e-06
+          },
+          {
+            "step": 25.61,
+            "count": 5,
+            "fraction": 2.6312410406242566e-06
+          },
+          {
+            "step": 35.92,
+            "count": 4,
+            "fraction": 2.1049928324994056e-06
+          },
+          {
+            "step": -25.92,
+            "count": 4,
+            "fraction": 2.1049928324994056e-06
+          },
+          {
+            "step": -24.75,
+            "count": 4,
+            "fraction": 2.1049928324994056e-06
+          },
+          {
+            "step": -26.54,
+            "count": 4,
+            "fraction": 2.1049928324994056e-06
+          },
+          {
+            "step": 16.26,
+            "count": 4,
+            "fraction": 2.1049928324994056e-06
+          },
+          {
+            "step": 17.8,
+            "count": 4,
+            "fraction": 2.1049928324994056e-06
+          },
+          {
+            "step": 34.32,
+            "count": 4,
+            "fraction": 2.1049928324994056e-06
+          },
+          {
+            "step": 35.31,
+            "count": 4,
+            "fraction": 2.1049928324994056e-06
+          },
+          {
+            "step": 25.72,
+            "count": 4,
+            "fraction": 2.1049928324994056e-06
+          },
+          {
+            "step": 23.85,
+            "count": 4,
+            "fraction": 2.1049928324994056e-06
+          },
+          {
+            "step": 31.24,
+            "count": 4,
+            "fraction": 2.1049928324994056e-06
+          },
+          {
+            "step": -21.24,
+            "count": 4,
+            "fraction": 2.1049928324994056e-06
+          },
+          {
+            "step": 28.46,
+            "count": 4,
+            "fraction": 2.1049928324994056e-06
+          },
+          {
+            "step": -34.28,
+            "count": 3,
+            "fraction": 1.578744624374554e-06
+          },
+          {
+            "step": -23.29,
+            "count": 3,
+            "fraction": 1.578744624374554e-06
+          },
+          {
+            "step": -34.17,
+            "count": 3,
+            "fraction": 1.578744624374554e-06
+          },
+          {
+            "step": 37.32,
+            "count": 3,
+            "fraction": 1.578744624374554e-06
+          },
+          {
+            "step": -34.76,
+            "count": 3,
+            "fraction": 1.578744624374554e-06
+          },
+          {
+            "step": -22.25,
+            "count": 3,
+            "fraction": 1.578744624374554e-06
+          },
+          {
+            "step": -21.3,
+            "count": 3,
+            "fraction": 1.578744624374554e-06
+          },
+          {
+            "step": -25.51,
+            "count": 3,
+            "fraction": 1.578744624374554e-06
+          },
+          {
+            "step": -27.25,
+            "count": 3,
+            "fraction": 1.578744624374554e-06
+          },
+          {
+            "step": -25.81,
+            "count": 3,
+            "fraction": 1.578744624374554e-06
+          },
+          {
+            "step": -23.3,
+            "count": 3,
+            "fraction": 1.578744624374554e-06
+          },
+          {
+            "step": -32.39,
+            "count": 3,
+            "fraction": 1.578744624374554e-06
+          },
+          {
+            "step": -28.28,
+            "count": 3,
+            "fraction": 1.578744624374554e-06
+          }
+        ],
+        "total_nonzero_moves": 1900244
+      },
+      "jumps_up": {
+        "count": 1609,
+        "interval_mean": 1180.31592039801,
+        "interval_median": 782.5,
+        "interval_std": 1258.6103639348646,
+        "interval_p5": 62.0,
+        "interval_p95": 3654.099999999998,
+        "magnitude_mean": 0.10465407201108064,
+        "magnitude_p95": 0.0500000000174623,
+        "z_threshold": 8.0,
+        "sigma_used": 4.3149339035153387e-11
+      },
+      "jumps_down": {
+        "count": 1539,
+        "interval_mean": 1230.425877763329,
+        "interval_median": 762.5,
+        "interval_std": 1337.47329811832,
+        "interval_p5": 53.70000000000002,
+        "interval_p95": 4022.199999999999,
+        "magnitude_mean": 30.109954574951143,
+        "magnitude_p95": 49.6699999999837,
+        "z_threshold": 8.0,
+        "sigma_used": 4.3149339035153387e-11
+      }
+    },
+    {
+      "file": "Ticks_FX Vol 20_2026.01.11_to_2026.02.02.csv",
+      "status": "ok",
+      "metadata": {
+        "raw": "FX Vol 20_2026.01.11_to",
+        "family": "FX Vol",
+        "param": "20_2026.01.11_to",
+        "date_range": "2026.02.02",
+        "is_max": false
+      },
+      "n_ticks": 1898993,
+      "time_start": "2026-01-11 00:00:00.846000",
+      "time_end": "2026-02-01 23:59:59.421000",
+      "price_first": 111071.33,
+      "price_last": 116694.0,
+      "price_min": 109861.62,
+      "price_max": 120837.45999999999,
+      "inter_tick": {
+        "median_gap_ms": 1000.0,
+        "mean_gap_ms": 1000.9513336549074,
+        "std_gap_ms": 158.98692780980866,
+        "p5_gap_ms": 998.0,
+        "p95_gap_ms": 1002.0,
+        "ticks_per_second": 1.0,
+        "is_uniform_1s": false
+      },
+      "increments": {
+        "n_ticks": 1898993,
+        "n_nonzero_moves": 1898973,
+        "frac_nonzero": 0.9999899946919207,
+        "mean_abs_move": 3.2885944981840183,
+        "median_abs_move": 2.779999999998836,
+        "std_abs_move": 2.4854776715465556,
+        "unique_abs_moves": 3322,
+        "direction_bias": 0.500141918816118
+      },
+      "step_histogram": {
+        "top_steps": [
+          {
+            "step": -0.61,
+            "count": 1314,
+            "fraction": 0.0006919529661559169
+          },
+          {
+            "step": 0.6,
+            "count": 1295,
+            "fraction": 0.0006819475579694919
+          },
+          {
+            "step": -0.65,
+            "count": 1285,
+            "fraction": 0.0006766815536608473
+          },
+          {
+            "step": 0.83,
+            "count": 1285,
+            "fraction": 0.0006766815536608473
+          },
+          {
+            "step": -0.2,
+            "count": 1283,
+            "fraction": 0.0006756283527991182
+          },
+          {
+            "step": 0.05,
+            "count": 1280,
+            "fraction": 0.0006740485515065248
+          },
+          {
+            "step": 0.37,
+            "count": 1277,
+            "fraction": 0.0006724687502139314
+          },
+          {
+            "step": 0.74,
+            "count": 1275,
+            "fraction": 0.0006714155493522025
+          },
+          {
+            "step": 0.38,
+            "count": 1273,
+            "fraction": 0.0006703623484904735
+          },
+          {
+            "step": 0.8,
+            "count": 1273,
+            "fraction": 0.0006703623484904735
+          },
+          {
+            "step": -0.02,
+            "count": 1270,
+            "fraction": 0.0006687825471978801
+          },
+          {
+            "step": -0.58,
+            "count": 1270,
+            "fraction": 0.0006687825471978801
+          },
+          {
+            "step": -0.53,
+            "count": 1269,
+            "fraction": 0.0006682559467670157
+          },
+          {
+            "step": 0.36,
+            "count": 1264,
+            "fraction": 0.0006656229446126932
+          },
+          {
+            "step": -0.23,
+            "count": 1264,
+            "fraction": 0.0006656229446126932
+          },
+          {
+            "step": -0.08,
+            "count": 1262,
+            "fraction": 0.0006645697437509643
+          },
+          {
+            "step": -0.54,
+            "count": 1260,
+            "fraction": 0.0006635165428892354
+          },
+          {
+            "step": -0.1,
+            "count": 1259,
+            "fraction": 0.0006629899424583709
+          },
+          {
+            "step": 0.27,
+            "count": 1259,
+            "fraction": 0.0006629899424583709
+          },
+          {
+            "step": -0.22,
+            "count": 1259,
+            "fraction": 0.0006629899424583709
+          },
+          {
+            "step": -0.27,
+            "count": 1258,
+            "fraction": 0.0006624633420275064
+          },
+          {
+            "step": -0.26,
+            "count": 1258,
+            "fraction": 0.0006624633420275064
+          },
+          {
+            "step": -0.18,
+            "count": 1258,
+            "fraction": 0.0006624633420275064
+          },
+          {
+            "step": -0.03,
+            "count": 1253,
+            "fraction": 0.0006598303398731841
+          },
+          {
+            "step": 0.22,
+            "count": 1253,
+            "fraction": 0.0006598303398731841
+          },
+          {
+            "step": 0.5,
+            "count": 1252,
+            "fraction": 0.0006593037394423196
+          },
+          {
+            "step": -0.56,
+            "count": 1252,
+            "fraction": 0.0006593037394423196
+          },
+          {
+            "step": 0.84,
+            "count": 1252,
+            "fraction": 0.0006593037394423196
+          },
+          {
+            "step": 0.19,
+            "count": 1252,
+            "fraction": 0.0006593037394423196
+          },
+          {
+            "step": 0.33,
+            "count": 1251,
+            "fraction": 0.0006587771390114552
+          }
+        ],
+        "total_nonzero_moves": 1898973
+      },
+      "news_cycle": {
+        "n_peaks": 4825,
+        "period_seconds_mean": 393.30203150912104,
+        "period_seconds_median": 271.0,
+        "period_seconds_std": 395.23471334892344,
+        "period_minutes_median": 4.516666666666667
+      }
+    },
+    {
+      "file": "Ticks_FX Vol 40_2026.01.11_to_2026.02.02.csv",
+      "status": "ok",
+      "metadata": {
+        "raw": "FX Vol 40_2026.01.11_to",
+        "family": "FX Vol",
+        "param": "40_2026.01.11_to",
+        "date_range": "2026.02.02",
+        "is_max": false
+      },
+      "n_ticks": 1899546,
+      "time_start": "2026-01-11 00:00:00.851000",
+      "time_end": "2026-02-01 23:59:59.421000",
+      "price_first": 99703.77,
+      "price_last": 95421.57999999999,
+      "price_min": 91766.435,
+      "price_max": 105134.725,
+      "inter_tick": {
+        "median_gap_ms": 1000.0,
+        "mean_gap_ms": 1000.6599317204909,
+        "std_gap_ms": 151.13882715012824,
+        "p5_gap_ms": 998.0,
+        "p95_gap_ms": 1002.0,
+        "ticks_per_second": 1.0,
+        "is_uniform_1s": false
+      },
+      "increments": {
+        "n_ticks": 1899546,
+        "n_nonzero_moves": 1899535,
+        "frac_nonzero": 0.9999947355814155,
+        "mean_abs_move": 5.640043352715264,
+        "median_abs_move": 4.769999999989523,
+        "std_abs_move": 4.265600690149667,
+        "unique_abs_moves": 5500,
+        "direction_bias": 0.5000097392256526
+      },
+      "step_histogram": {
+        "top_steps": [
+          {
+            "step": 0.94,
+            "count": 797,
+            "fraction": 0.00041957637000634366
+          },
+          {
+            "step": 0.21,
+            "count": 779,
+            "fraction": 0.0004101003666686847
+          },
+          {
+            "step": 1.15,
+            "count": 776,
+            "fraction": 0.0004085210327790749
+          },
+          {
+            "step": -0.15,
+            "count": 772,
+            "fraction": 0.0004064152542595951
+          },
+          {
+            "step": -0.85,
+            "count": 770,
+            "fraction": 0.00040536236499985525
+          },
+          {
+            "step": -0.27,
+            "count": 770,
+            "fraction": 0.00040536236499985525
+          },
+          {
+            "step": -0.5,
+            "count": 766,
+            "fraction": 0.00040325658648037544
+          },
+          {
+            "step": 0.13,
+            "count": 762,
+            "fraction": 0.0004011508079608957
+          },
+          {
+            "step": -0.93,
+            "count": 761,
+            "fraction": 0.0004006243633310257
+          },
+          {
+            "step": -0.18,
+            "count": 760,
+            "fraction": 0.0004000979187011558
+          },
+          {
+            "step": 0.29,
+            "count": 759,
+            "fraction": 0.00039957147407128585
+          },
+          {
+            "step": 0.28,
+            "count": 758,
+            "fraction": 0.00039904502944141594
+          },
+          {
+            "step": -0.25,
+            "count": 757,
+            "fraction": 0.00039851858481154597
+          },
+          {
+            "step": 1.22,
+            "count": 757,
+            "fraction": 0.00039851858481154597
+          },
+          {
+            "step": 1.43,
+            "count": 756,
+            "fraction": 0.00039799214018167606
+          },
+          {
+            "step": -2.18,
+            "count": 755,
+            "fraction": 0.0003974656955518061
+          },
+          {
+            "step": 0.55,
+            "count": 755,
+            "fraction": 0.0003974656955518061
+          },
+          {
+            "step": 0.57,
+            "count": 755,
+            "fraction": 0.0003974656955518061
+          },
+          {
+            "step": 1.54,
+            "count": 755,
+            "fraction": 0.0003974656955518061
+          },
+          {
+            "step": 0.44,
+            "count": 754,
+            "fraction": 0.00039693925092193613
+          },
+          {
+            "step": 0.9,
+            "count": 754,
+            "fraction": 0.00039693925092193613
+          },
+          {
+            "step": -2.28,
+            "count": 753,
+            "fraction": 0.0003964128062920662
+          },
+          {
+            "step": 1.79,
+            "count": 752,
+            "fraction": 0.00039588636166219625
+          },
+          {
+            "step": -0.12,
+            "count": 752,
+            "fraction": 0.00039588636166219625
+          },
+          {
+            "step": -0.66,
+            "count": 751,
+            "fraction": 0.00039535991703232634
+          },
+          {
+            "step": -1.24,
+            "count": 751,
+            "fraction": 0.00039535991703232634
+          },
+          {
+            "step": 0.11,
+            "count": 751,
+            "fraction": 0.00039535991703232634
+          },
+          {
+            "step": 0.54,
+            "count": 751,
+            "fraction": 0.00039535991703232634
+          },
+          {
+            "step": -0.88,
+            "count": 750,
+            "fraction": 0.0003948334724024564
+          },
+          {
+            "step": -0.16,
+            "count": 750,
+            "fraction": 0.0003948334724024564
+          }
+        ],
+        "total_nonzero_moves": 1899535
+      },
+      "news_cycle": {
+        "n_peaks": 4614,
+        "period_seconds_mean": 411.3028398005636,
+        "period_seconds_median": 260.0,
+        "period_seconds_std": 511.67474264152673,
+        "period_minutes_median": 4.333333333333333
+      }
+    },
+    {
+      "file": "Ticks_FX Vol 60_2026.01.11_to_2026.02.02.csv",
+      "status": "ok",
+      "metadata": {
+        "raw": "FX Vol 60_2026.01.11_to",
+        "family": "FX Vol",
+        "param": "60_2026.01.11_to",
+        "date_range": "2026.02.02",
+        "is_max": false
+      },
+      "n_ticks": 1899090,
+      "time_start": "2026-01-11 00:00:00.848000",
+      "time_end": "2026-02-01 23:59:59.421000",
+      "price_first": 37886.28,
+      "price_last": 41928.42,
+      "price_min": 36679.12,
+      "price_max": 42151.8,
+      "inter_tick": {
+        "median_gap_ms": 1000.0,
+        "mean_gap_ms": 1000.9002068886714,
+        "std_gap_ms": 158.87539893042253,
+        "p5_gap_ms": 998.0,
+        "p95_gap_ms": 1002.0,
+        "ticks_per_second": 1.0,
+        "is_uniform_1s": false
+      },
+      "increments": {
+        "n_ticks": 1899090,
+        "n_nonzero_moves": 1899072,
+        "frac_nonzero": 0.9999910483394933,
+        "mean_abs_move": 3.344461099947765,
+        "median_abs_move": 2.8299999999944703,
+        "std_abs_move": 2.527544168980985,
+        "unique_abs_moves": 3366,
+        "direction_bias": 0.5000100048865972
+      },
+      "step_histogram": {
+        "top_steps": [
+          {
+            "step": 0.58,
+            "count": 1316,
+            "fraction": 0.0006929700401037981
+          },
+          {
+            "step": 0.55,
+            "count": 1279,
+            "fraction": 0.0006734868398881138
+          },
+          {
+            "step": -0.27,
+            "count": 1276,
+            "fraction": 0.0006719071209517069
+          },
+          {
+            "step": -0.76,
+            "count": 1269,
+            "fraction": 0.000668221110100091
+          },
+          {
+            "step": -0.13,
+            "count": 1267,
+            "fraction": 0.0006671679641424864
+          },
+          {
+            "step": 0.25,
+            "count": 1266,
+            "fraction": 0.0006666413911636842
+          },
+          {
+            "step": 0.44,
+            "count": 1264,
+            "fraction": 0.0006655882452060796
+          },
+          {
+            "step": 0.14,
+            "count": 1263,
+            "fraction": 0.0006650616722272773
+          },
+          {
+            "step": 0.42,
+            "count": 1260,
+            "fraction": 0.0006634819532908704
+          },
+          {
+            "step": -0.57,
+            "count": 1259,
+            "fraction": 0.0006629553803120682
+          },
+          {
+            "step": 0.02,
+            "count": 1259,
+            "fraction": 0.0006629553803120682
+          },
+          {
+            "step": 0.26,
+            "count": 1256,
+            "fraction": 0.0006613756613756613
+          },
+          {
+            "step": -0.31,
+            "count": 1253,
+            "fraction": 0.0006597959424392546
+          },
+          {
+            "step": 0.03,
+            "count": 1251,
+            "fraction": 0.00065874279648165
+          },
+          {
+            "step": 0.82,
+            "count": 1250,
+            "fraction": 0.0006582162235028477
+          },
+          {
+            "step": -0.05,
+            "count": 1249,
+            "fraction": 0.0006576896505240455
+          },
+          {
+            "step": 1.09,
+            "count": 1247,
+            "fraction": 0.0006566365045664409
+          },
+          {
+            "step": 0.54,
+            "count": 1246,
+            "fraction": 0.0006561099315876386
+          },
+          {
+            "step": 0.59,
+            "count": 1245,
+            "fraction": 0.0006555833586088364
+          },
+          {
+            "step": -0.03,
+            "count": 1244,
+            "fraction": 0.000655056785630034
+          },
+          {
+            "step": -0.47,
+            "count": 1244,
+            "fraction": 0.000655056785630034
+          },
+          {
+            "step": -0.68,
+            "count": 1241,
+            "fraction": 0.0006534770666936273
+          },
+          {
+            "step": -0.3,
+            "count": 1240,
+            "fraction": 0.0006529504937148249
+          },
+          {
+            "step": 0.71,
+            "count": 1239,
+            "fraction": 0.0006524239207360226
+          },
+          {
+            "step": -0.28,
+            "count": 1237,
+            "fraction": 0.000651370774778418
+          },
+          {
+            "step": 0.69,
+            "count": 1237,
+            "fraction": 0.000651370774778418
+          },
+          {
+            "step": 1.3,
+            "count": 1236,
+            "fraction": 0.0006508442017996158
+          },
+          {
+            "step": -0.45,
+            "count": 1235,
+            "fraction": 0.0006503176288208135
+          },
+          {
+            "step": -0.5,
+            "count": 1233,
+            "fraction": 0.0006492644828632089
+          },
+          {
+            "step": -0.91,
+            "count": 1232,
+            "fraction": 0.0006487379098844067
+          }
+        ],
+        "total_nonzero_moves": 1899072
+      },
+      "news_cycle": {
+        "n_peaks": 4604,
+        "period_seconds_mean": 412.23354334129914,
+        "period_seconds_median": 260.0,
+        "period_seconds_std": 485.4066840411004,
+        "period_minutes_median": 4.333333333333333
+      }
+    },
+    {
+      "file": "Ticks_FX Vol 80_2026.01.11_to_2026.02.02.csv",
+      "status": "ok",
+      "metadata": {
+        "raw": "FX Vol 80_2026.01.11_to",
+        "family": "FX Vol",
+        "param": "80_2026.01.11_to",
+        "date_range": "2026.02.02",
+        "is_max": false
+      },
+      "n_ticks": 1900044,
+      "time_start": "2026-01-11 00:00:00.850000",
+      "time_end": "2026-02-01 23:59:59.422000",
+      "price_first": 183735.79,
+      "price_last": 153903.33000000002,
+      "price_min": 133916.38,
+      "price_max": 189762.75,
+      "inter_tick": {
+        "median_gap_ms": 1000.0,
+        "mean_gap_ms": 1000.3976604739998,
+        "std_gap_ms": 151.63634994154086,
+        "p5_gap_ms": 998.0,
+        "p95_gap_ms": 1002.0,
+        "ticks_per_second": 1.0,
+        "is_uniform_1s": false
+      },
+      "increments": {
+        "n_ticks": 1900044,
+        "n_nonzero_moves": 1900038,
+        "frac_nonzero": 0.999997368480608,
+        "mean_abs_move": 18.36048905337684,
+        "median_abs_move": 15.415000000008149,
+        "std_abs_move": 14.035281341227245,
+        "unique_abs_moves": 16795,
+        "direction_bias": 0.4997373736735792
+      },
+      "step_histogram": {
+        "top_steps": [
+          {
+            "step": -1.37,
+            "count": 272,
+            "fraction": 0.0001431550316362094
+          },
+          {
+            "step": 1.37,
+            "count": 270,
+            "fraction": 0.00014210242110947256
+          },
+          {
+            "step": 5.45,
+            "count": 266,
+            "fraction": 0.0001399972000559989
+          },
+          {
+            "step": 2.89,
+            "count": 264,
+            "fraction": 0.00013894458952926205
+          },
+          {
+            "step": -1.2,
+            "count": 264,
+            "fraction": 0.00013894458952926205
+          },
+          {
+            "step": 1.08,
+            "count": 263,
+            "fraction": 0.00013841828426589364
+          },
+          {
+            "step": 3.48,
+            "count": 260,
+            "fraction": 0.00013683936847578838
+          },
+          {
+            "step": -5.64,
+            "count": 259,
+            "fraction": 0.00013631306321241997
+          },
+          {
+            "step": 0.38,
+            "count": 259,
+            "fraction": 0.00013631306321241997
+          },
+          {
+            "step": 3.29,
+            "count": 258,
+            "fraction": 0.00013578675794905155
+          },
+          {
+            "step": 1.4,
+            "count": 258,
+            "fraction": 0.00013578675794905155
+          },
+          {
+            "step": 0.6,
+            "count": 258,
+            "fraction": 0.00013578675794905155
+          },
+          {
+            "step": 3.71,
+            "count": 256,
+            "fraction": 0.0001347341474223147
+          },
+          {
+            "step": -4.02,
+            "count": 256,
+            "fraction": 0.0001347341474223147
+          },
+          {
+            "step": -1.77,
+            "count": 256,
+            "fraction": 0.0001347341474223147
+          },
+          {
+            "step": -1.89,
+            "count": 255,
+            "fraction": 0.0001342078421589463
+          },
+          {
+            "step": 2.0,
+            "count": 253,
+            "fraction": 0.00013315523163220946
+          },
+          {
+            "step": 2.01,
+            "count": 252,
+            "fraction": 0.00013262892636884104
+          },
+          {
+            "step": 1.91,
+            "count": 252,
+            "fraction": 0.00013262892636884104
+          },
+          {
+            "step": -3.47,
+            "count": 252,
+            "fraction": 0.00013262892636884104
+          },
+          {
+            "step": 1.0,
+            "count": 252,
+            "fraction": 0.00013262892636884104
+          },
+          {
+            "step": 4.39,
+            "count": 251,
+            "fraction": 0.00013210262110547263
+          },
+          {
+            "step": 3.3,
+            "count": 251,
+            "fraction": 0.00013210262110547263
+          },
+          {
+            "step": 1.74,
+            "count": 251,
+            "fraction": 0.00013210262110547263
+          },
+          {
+            "step": -1.4,
+            "count": 250,
+            "fraction": 0.0001315763158421042
+          },
+          {
+            "step": -0.75,
+            "count": 250,
+            "fraction": 0.0001315763158421042
+          },
+          {
+            "step": 6.5,
+            "count": 250,
+            "fraction": 0.0001315763158421042
+          },
+          {
+            "step": -3.15,
+            "count": 250,
+            "fraction": 0.0001315763158421042
+          },
+          {
+            "step": -1.02,
+            "count": 249,
+            "fraction": 0.0001310500105787358
+          },
+          {
+            "step": 1.34,
+            "count": 249,
+            "fraction": 0.0001310500105787358
+          }
+        ],
+        "total_nonzero_moves": 1900038
+      },
+      "news_cycle": {
+        "n_peaks": 3566,
+        "period_seconds_mean": 531.680224403927,
+        "period_seconds_median": 183.0,
+        "period_seconds_std": 4705.287853811351,
+        "period_minutes_median": 3.05
+      }
+    },
+    {
+      "file": "Ticks_FX Vol 99_2026.01.11_to_2026.02.02.csv",
+      "status": "ok",
+      "metadata": {
+        "raw": "FX Vol 99_2026.01.11_to",
+        "family": "FX Vol",
+        "param": "99_2026.01.11_to",
+        "date_range": "2026.02.02",
+        "is_max": false
+      },
+      "n_ticks": 1899493,
+      "time_start": "2026-01-11 00:00:00.848000",
+      "time_end": "2026-02-01 23:59:59.422000",
+      "price_first": 47632.425,
+      "price_last": 36861.99,
+      "price_min": 31931.145,
+      "price_max": 47917.545,
+      "inter_tick": {
+        "median_gap_ms": 1000.0,
+        "mean_gap_ms": 1000.6878544368705,
+        "std_gap_ms": 158.19245125696776,
+        "p5_gap_ms": 998.0,
+        "p95_gap_ms": 1002.0,
+        "ticks_per_second": 1.0,
+        "is_uniform_1s": false
+      },
+      "increments": {
+        "n_ticks": 1899493,
+        "n_nonzero_moves": 1899482,
+        "frac_nonzero": 0.9999947354345267,
+        "mean_abs_move": 5.38907770908068,
+        "median_abs_move": 4.5200000000040745,
+        "std_abs_move": 4.119491999002678,
+        "unique_abs_moves": 5456,
+        "direction_bias": 0.49945564106424806
+      },
+      "step_histogram": {
+        "top_steps": [
+          {
+            "step": -0.15,
+            "count": 845,
+            "fraction": 0.0004448581244781472
+          },
+          {
+            "step": -0.6,
+            "count": 822,
+            "fraction": 0.00043274956014323904
+          },
+          {
+            "step": -0.81,
+            "count": 816,
+            "fraction": 0.00042959080422978475
+          },
+          {
+            "step": -0.28,
+            "count": 816,
+            "fraction": 0.00042959080422978475
+          },
+          {
+            "step": 0.33,
+            "count": 814,
+            "fraction": 0.00042853788559196667
+          },
+          {
+            "step": -0.41,
+            "count": 811,
+            "fraction": 0.0004269585076352395
+          },
+          {
+            "step": 0.58,
+            "count": 811,
+            "fraction": 0.0004269585076352395
+          },
+          {
+            "step": -0.52,
+            "count": 809,
+            "fraction": 0.0004259055889974214
+          },
+          {
+            "step": -0.09,
+            "count": 808,
+            "fraction": 0.0004253791296785124
+          },
+          {
+            "step": 0.02,
+            "count": 803,
+            "fraction": 0.0004227468330839671
+          },
+          {
+            "step": -0.51,
+            "count": 801,
+            "fraction": 0.000421693914446149
+          },
+          {
+            "step": -0.64,
+            "count": 800,
+            "fraction": 0.00042116745512723995
+          },
+          {
+            "step": 1.32,
+            "count": 800,
+            "fraction": 0.00042116745512723995
+          },
+          {
+            "step": -0.61,
+            "count": 799,
+            "fraction": 0.0004206409958083309
+          },
+          {
+            "step": -0.79,
+            "count": 799,
+            "fraction": 0.0004206409958083309
+          },
+          {
+            "step": 0.76,
+            "count": 796,
+            "fraction": 0.00041906161785160373
+          },
+          {
+            "step": 0.19,
+            "count": 794,
+            "fraction": 0.00041800869921378565
+          },
+          {
+            "step": -0.63,
+            "count": 793,
+            "fraction": 0.0004174822398948766
+          },
+          {
+            "step": 0.27,
+            "count": 792,
+            "fraction": 0.0004169557805759676
+          },
+          {
+            "step": -0.43,
+            "count": 792,
+            "fraction": 0.0004169557805759676
+          },
+          {
+            "step": -0.72,
+            "count": 792,
+            "fraction": 0.0004169557805759676
+          },
+          {
+            "step": 0.97,
+            "count": 790,
+            "fraction": 0.00041590286193814944
+          },
+          {
+            "step": 0.07,
+            "count": 790,
+            "fraction": 0.00041590286193814944
+          },
+          {
+            "step": -0.57,
+            "count": 788,
+            "fraction": 0.00041484994330033136
+          },
+          {
+            "step": -0.21,
+            "count": 787,
+            "fraction": 0.0004143234839814223
+          },
+          {
+            "step": -0.33,
+            "count": 786,
+            "fraction": 0.0004137970246625133
+          },
+          {
+            "step": -0.18,
+            "count": 786,
+            "fraction": 0.0004137970246625133
+          },
+          {
+            "step": -1.08,
+            "count": 786,
+            "fraction": 0.0004137970246625133
+          },
+          {
+            "step": 1.38,
+            "count": 786,
+            "fraction": 0.0004137970246625133
+          },
+          {
+            "step": 0.35,
+            "count": 785,
+            "fraction": 0.0004132705653436042
+          }
+        ],
+        "total_nonzero_moves": 1899482
+      },
+      "news_cycle": {
+        "n_peaks": 3369,
+        "period_seconds_mean": 562.6027315914489,
+        "period_seconds_median": 185.0,
+        "period_seconds_std": 3463.558518429616,
+        "period_minutes_median": 3.0833333333333335
+      }
+    },
+    {
+      "file": "Ticks_FiboX_2026.02.11_to_2026.04.02.csv",
+      "status": "ok",
+      "metadata": {
+        "raw": "FiboX_2026.02.11_to",
+        "family": "FiboX_2026.02.11_to",
+        "param": null,
+        "date_range": "2026.04.02",
+        "is_max": false
+      },
+      "n_ticks": 4299314,
+      "time_start": "2026-02-11 00:00:00.080000",
+      "time_end": "2026-04-01 23:59:59.621000",
+      "price_first": 98595.0,
+      "price_last": 97935.0,
+      "price_min": 97107.0,
+      "price_max": 100415.0,
+      "inter_tick": {
+        "median_gap_ms": 1000.0,
+        "mean_gap_ms": 1004.8115922241531,
+        "std_gap_ms": 4690.4945830353245,
+        "p5_gap_ms": 994.0,
+        "p95_gap_ms": 1006.0,
+        "ticks_per_second": 1.0,
+        "is_uniform_1s": false
+      },
+      "increments": {
+        "n_ticks": 4299314,
+        "n_nonzero_moves": 4299301,
+        "frac_nonzero": 0.9999972088563918,
+        "mean_abs_move": 1.1647953934837314,
+        "median_abs_move": 1.0,
+        "std_abs_move": 0.5084873538371062,
+        "unique_abs_moves": 15,
+        "direction_bias": 0.5000571023057004
+      },
+      "step_histogram": {
+        "top_steps": [
+          {
+            "step": 1.0,
+            "count": 1880357,
+            "fraction": 0.43736342256566824
+          },
+          {
+            "step": -1.0,
+            "count": 1879474,
+            "fraction": 0.43715804034190675
+          },
+          {
+            "step": -2.0,
+            "count": 208147,
+            "fraction": 0.04841414918378592
+          },
+          {
+            "step": 2.0,
+            "count": 208072,
+            "fraction": 0.04839670448754344
+          },
+          {
+            "step": -3.0,
+            "count": 52073,
+            "fraction": 0.012111968899130347
+          },
+          {
+            "step": 3.0,
+            "count": 51849,
+            "fraction": 0.0120598674063528
+          },
+          {
+            "step": -5.0,
+            "count": 8638,
+            "fraction": 0.002009163815234151
+          },
+          {
+            "step": 5.0,
+            "count": 8599,
+            "fraction": 0.00200009257318806
+          },
+          {
+            "step": -8.0,
+            "count": 992,
+            "fraction": 0.00023073518230056468
+          },
+          {
+            "step": 8.0,
+            "count": 945,
+            "fraction": 0.00021980317265527581
+          },
+          {
+            "step": 13.0,
+            "count": 70,
+            "fraction": 1.6281716492983395e-05
+          },
+          {
+            "step": -13.0,
+            "count": 67,
+            "fraction": 1.5583928643284107e-05
+          },
+          {
+            "step": -21.0,
+            "count": 6,
+            "fraction": 1.3955756993985767e-06
+          },
+          {
+            "step": 21.0,
+            "count": 2,
+            "fraction": 4.651918997995256e-07
+          },
+          {
+            "step": -34.0,
+            "count": 2,
+            "fraction": 4.651918997995256e-07
+          },
+          {
+            "step": -4.0,
+            "count": 2,
+            "fraction": 4.651918997995256e-07
+          },
+          {
+            "step": -14.0,
+            "count": 1,
+            "fraction": 2.325959498997628e-07
+          },
+          {
+            "step": -15.0,
+            "count": 1,
+            "fraction": 2.325959498997628e-07
+          },
+          {
+            "step": -12.0,
+            "count": 1,
+            "fraction": 2.325959498997628e-07
+          },
+          {
+            "step": -6.0,
+            "count": 1,
+            "fraction": 2.325959498997628e-07
+          },
+          {
+            "step": 11.0,
+            "count": 1,
+            "fraction": 2.325959498997628e-07
+          },
+          {
+            "step": 7.0,
+            "count": 1,
+            "fraction": 2.325959498997628e-07
+          }
+        ],
+        "total_nonzero_moves": 4299301
+      }
+    },
+    {
+      "file": "Ticks_FlipX 1_2026.01.01_to_2026.01.02.csv",
+      "status": "ok",
+      "metadata": {
+        "raw": "FlipX 1_2026.01.01_to",
+        "family": "FlipX",
+        "param": "1_2026.01.01_to",
+        "date_range": "2026.01.02",
+        "is_max": false
+      },
+      "n_ticks": 86281,
+      "time_start": "2026-01-01 00:01:00.200000",
+      "time_end": "2026-01-01 23:58:59.956000",
+      "price_first": 106894.5,
+      "price_last": 106492.5,
+      "price_min": 106470.5,
+      "price_max": 107028.5,
+      "inter_tick": {
+        "median_gap_ms": 1000.0,
+        "mean_gap_ms": 999.9971719981455,
+        "std_gap_ms": 1.5011404641737343,
+        "p5_gap_ms": 998.0,
+        "p95_gap_ms": 1002.0,
+        "ticks_per_second": 1.0,
+        "is_uniform_1s": true
+      },
+      "increments": {
+        "n_ticks": 86281,
+        "n_nonzero_moves": 86280,
+        "frac_nonzero": 1.0,
+        "mean_abs_move": 1.0,
+        "median_abs_move": 1.0,
+        "std_abs_move": 0.0,
+        "unique_abs_moves": 1,
+        "direction_bias": 0.49767037552155774
+      },
+      "step_histogram": {
+        "top_steps": [
+          {
+            "step": -1.0,
+            "count": 43341,
+            "fraction": 0.5023296244784423
+          },
+          {
+            "step": 1.0,
+            "count": 42939,
+            "fraction": 0.49767037552155774
+          }
+        ],
+        "total_nonzero_moves": 86280
+      }
+    },
+    {
+      "file": "Ticks_FlipX 1_2026.01.11_to_2026.02.02.csv",
+      "status": "ok",
+      "metadata": {
+        "raw": "FlipX 1_2026.01.11_to",
+        "family": "FlipX",
+        "param": "1_2026.01.11_to",
+        "date_range": "2026.02.02",
+        "is_max": false
+      },
+      "n_ticks": 1900247,
+      "time_start": "2026-01-11 00:00:00.851000",
+      "time_end": "2026-02-01 23:59:59.423000",
+      "price_first": 107457.5,
+      "price_last": 108728.5,
+      "price_min": 107199.5,
+      "price_max": 109491.5,
+      "inter_tick": {
+        "median_gap_ms": 1000.0,
+        "mean_gap_ms": 1000.2907897188048,
+        "std_gap_ms": 156.9225433627554,
+        "p5_gap_ms": 998.0,
+        "p95_gap_ms": 1002.0,
+        "ticks_per_second": 1.0,
+        "is_uniform_1s": false
+      },
+      "increments": {
+        "n_ticks": 1900247,
+        "n_nonzero_moves": 1900244,
+        "frac_nonzero": 0.9999989475046915,
+        "mean_abs_move": 1.0000173661908682,
+        "median_abs_move": 1.0,
+        "std_abs_move": 0.011764479467968424,
+        "unique_abs_moves": 5,
+        "direction_bias": 0.5003399563424487
+      },
+      "step_histogram": {
+        "top_steps": [
+          {
+            "step": 1.0,
+            "count": 950767,
+            "fraction": 0.5003394300942405
+          },
+          {
+            "step": -1.0,
+            "count": 949471,
+            "fraction": 0.49965741241651074
+          },
+          {
+            "step": -2.0,
+            "count": 2,
+            "fraction": 1.0524964162497028e-06
+          },
+          {
+            "step": -11.0,
+            "count": 2,
+            "fraction": 1.0524964162497028e-06
+          },
+          {
+            "step": -6.0,
+            "count": 1,
+            "fraction": 5.262482081248514e-07
+          },
+          {
+            "step": 7.0,
+            "count": 1,
+            "fraction": 5.262482081248514e-07
+          }
+        ],
+        "total_nonzero_moves": 1900244
+      }
+    },
+    {
+      "file": "Ticks_FlipX 1_2026.02.11_to_2026.04.02.csv",
+      "status": "ok",
+      "metadata": {
+        "raw": "FlipX 1_2026.02.11_to",
+        "family": "FlipX",
+        "param": "1_2026.02.11_to",
+        "date_range": "2026.04.02",
+        "is_max": false
+      },
+      "n_ticks": 4299327,
+      "time_start": "2026-02-11 00:00:00.080000",
+      "time_end": "2026-04-01 23:59:59.616000",
+      "price_first": 107284.5,
+      "price_last": 112108.5,
+      "price_min": 106736.5,
+      "price_max": 112936.5,
+      "inter_tick": {
+        "median_gap_ms": 1000.0,
+        "mean_gap_ms": 1004.8085527824594,
+        "std_gap_ms": 4690.064542369857,
+        "p5_gap_ms": 996.0,
+        "p95_gap_ms": 1004.0,
+        "ticks_per_second": 1.0,
+        "is_uniform_1s": false
+      },
+      "increments": {
+        "n_ticks": 4299327,
+        "n_nonzero_moves": 4299314,
+        "frac_nonzero": 0.9999972088648313,
+        "mean_abs_move": 1.0000111645718364,
+        "median_abs_move": 1.0,
+        "std_abs_move": 0.008518778802655492,
+        "unique_abs_moves": 6,
+        "direction_bias": 0.5005626479015024
+      },
+      "step_histogram": {
+        "top_steps": [
+          {
+            "step": 1.0,
+            "count": 2152067,
+            "fraction": 0.5005605545442832
+          },
+          {
+            "step": -1.0,
+            "count": 2147231,
+            "fraction": 0.49943572393177144
+          },
+          {
+            "step": 2.0,
+            "count": 4,
+            "fraction": 9.303809863620103e-07
+          },
+          {
+            "step": -4.0,
+            "count": 3,
+            "fraction": 6.977857397715077e-07
+          },
+          {
+            "step": 4.0,
+            "count": 3,
+            "fraction": 6.977857397715077e-07
+          },
+          {
+            "step": 3.0,
+            "count": 2,
+            "fraction": 4.6519049318100516e-07
+          },
+          {
+            "step": -3.0,
+            "count": 1,
+            "fraction": 2.3259524659050258e-07
+          },
+          {
+            "step": -5.0,
+            "count": 1,
+            "fraction": 2.3259524659050258e-07
+          },
+          {
+            "step": -2.0,
+            "count": 1,
+            "fraction": 2.3259524659050258e-07
+          },
+          {
+            "step": -16.0,
+            "count": 1,
+            "fraction": 2.3259524659050258e-07
+          }
+        ],
+        "total_nonzero_moves": 4299314
+      }
+    },
+    {
+      "file": "Ticks_FlipX 2_2026.01.01_to_2026.01.02.csv",
+      "status": "ok",
+      "metadata": {
+        "raw": "FlipX 2_2026.01.01_to",
+        "family": "FlipX",
+        "param": "2_2026.01.01_to",
+        "date_range": "2026.01.02",
+        "is_max": false
+      },
+      "n_ticks": 86281,
+      "time_start": "2026-01-01 00:01:00.200000",
+      "time_end": "2026-01-01 23:58:59.957000",
+      "price_first": 108372.75,
+      "price_last": 108707.75,
+      "price_min": 108123.75,
+      "price_max": 109024.75,
+      "inter_tick": {
+        "median_gap_ms": 1000.0,
+        "mean_gap_ms": 999.9971835883171,
+        "std_gap_ms": 1.4970234553657373,
+        "p5_gap_ms": 998.0,
+        "p95_gap_ms": 1002.0,
+        "ticks_per_second": 1.0,
+        "is_uniform_1s": true
+      },
+      "increments": {
+        "n_ticks": 86281,
+        "n_nonzero_moves": 86280,
+        "frac_nonzero": 1.0,
+        "mean_abs_move": 1.5028164116828928,
+        "median_abs_move": 2.0,
+        "std_abs_move": 0.4999920677623121,
+        "unique_abs_moves": 2,
+        "direction_bias": 0.5009388038942977
+      },
+      "step_histogram": {
+        "top_steps": [
+          {
+            "step": 2.0,
+            "count": 21778,
+            "fraction": 0.25241075567918403
+          },
+          {
+            "step": -2.0,
+            "count": 21605,
+            "fraction": 0.25040565600370884
+          },
+          {
+            "step": -1.0,
+            "count": 21454,
+            "fraction": 0.2486555401019935
+          },
+          {
+            "step": 1.0,
+            "count": 21443,
+            "fraction": 0.2485280482151136
+          }
+        ],
+        "total_nonzero_moves": 86280
+      }
+    },
+    {
+      "file": "Ticks_GainX 400_2026.01.01_to_2026.01.02.csv",
+      "status": "ok",
+      "metadata": {
+        "raw": "GainX 400_2026.01.01_to",
+        "family": "GainX",
+        "param": "400_2026.01.01_to",
+        "date_range": "2026.01.02",
+        "is_max": false
+      },
+      "n_ticks": 86281,
+      "time_start": "2026-01-01 00:01:00.198000",
+      "time_end": "2026-01-01 23:58:59.956000",
+      "price_first": 108035.53,
+      "price_last": 108135.9,
+      "price_min": 107708.66,
+      "price_max": 108282.24,
+      "inter_tick": {
+        "median_gap_ms": 1000.0,
+        "mean_gap_ms": 999.9971951784886,
+        "std_gap_ms": 1.3691130615318938,
+        "p5_gap_ms": 998.0,
+        "p95_gap_ms": 1001.0,
+        "ticks_per_second": 1.0,
+        "is_uniform_1s": true
+      },
+      "increments": {
+        "n_ticks": 86281,
+        "n_nonzero_moves": 86280,
+        "frac_nonzero": 1.0,
+        "mean_abs_move": 0.12086427909132968,
+        "median_abs_move": 0.059999999997671694,
+        "std_abs_move": 1.2943119537408734,
+        "unique_abs_moves": 207,
+        "direction_bias": 0.0024918868799258228
+      },
+      "step_histogram": {
+        "top_steps": [
+          {
+            "step": -0.06,
+            "count": 86065,
+            "fraction": 0.9975081131200741
+          },
+          {
+            "step": 18.04,
+            "count": 3,
+            "fraction": 3.4770514603616136e-05
+          },
+          {
+            "step": 16.76,
+            "count": 2,
+            "fraction": 2.3180343069077424e-05
+          },
+          {
+            "step": 22.52,
+            "count": 2,
+            "fraction": 2.3180343069077424e-05
+          },
+          {
+            "step": 21.7,
+            "count": 2,
+            "fraction": 2.3180343069077424e-05
+          },
+          {
+            "step": 23.3,
+            "count": 2,
+            "fraction": 2.3180343069077424e-05
+          },
+          {
+            "step": 31.16,
+            "count": 2,
+            "fraction": 2.3180343069077424e-05
+          },
+          {
+            "step": 26.82,
+            "count": 2,
+            "fraction": 2.3180343069077424e-05
+          },
+          {
+            "step": 32.62,
+            "count": 2,
+            "fraction": 2.3180343069077424e-05
+          },
+          {
+            "step": 12.55,
+            "count": 1,
+            "fraction": 1.1590171534538712e-05
+          },
+          {
+            "step": 12.77,
+            "count": 1,
+            "fraction": 1.1590171534538712e-05
+          },
+          {
+            "step": 12.81,
+            "count": 1,
+            "fraction": 1.1590171534538712e-05
+          },
+          {
+            "step": 12.91,
+            "count": 1,
+            "fraction": 1.1590171534538712e-05
+          },
+          {
+            "step": 12.67,
+            "count": 1,
+            "fraction": 1.1590171534538712e-05
+          },
+          {
+            "step": 12.15,
+            "count": 1,
+            "fraction": 1.1590171534538712e-05
+          },
+          {
+            "step": 12.05,
+            "count": 1,
+            "fraction": 1.1590171534538712e-05
+          },
+          {
+            "step": 13.34,
+            "count": 1,
+            "fraction": 1.1590171534538712e-05
+          },
+          {
+            "step": 13.4,
+            "count": 1,
+            "fraction": 1.1590171534538712e-05
+          },
+          {
+            "step": 13.41,
+            "count": 1,
+            "fraction": 1.1590171534538712e-05
+          },
+          {
+            "step": 13.52,
+            "count": 1,
+            "fraction": 1.1590171534538712e-05
+          },
+          {
+            "step": 13.65,
+            "count": 1,
+            "fraction": 1.1590171534538712e-05
+          },
+          {
+            "step": 13.68,
+            "count": 1,
+            "fraction": 1.1590171534538712e-05
+          },
+          {
+            "step": 13.76,
+            "count": 1,
+            "fraction": 1.1590171534538712e-05
+          },
+          {
+            "step": 13.79,
+            "count": 1,
+            "fraction": 1.1590171534538712e-05
+          },
+          {
+            "step": 13.81,
+            "count": 1,
+            "fraction": 1.1590171534538712e-05
+          },
+          {
+            "step": 13.83,
+            "count": 1,
+            "fraction": 1.1590171534538712e-05
+          },
+          {
+            "step": 14.08,
+            "count": 1,
+            "fraction": 1.1590171534538712e-05
+          },
+          {
+            "step": 14.21,
+            "count": 1,
+            "fraction": 1.1590171534538712e-05
+          },
+          {
+            "step": 14.23,
+            "count": 1,
+            "fraction": 1.1590171534538712e-05
+          },
+          {
+            "step": 12.16,
+            "count": 1,
+            "fraction": 1.1590171534538712e-05
+          }
+        ],
+        "total_nonzero_moves": 86280
+      },
+      "jumps_z6": {
+        "count": 215,
+        "interval_mean": 401.39719626168227,
+        "interval_median": 306.0,
+        "interval_std": 382.2651941829492,
+        "interval_p5": 24.65,
+        "interval_p95": 1193.7999999999997,
+        "magnitude_mean": 24.48497674418586,
+        "magnitude_p95": 40.44099999999889,
+        "z_threshold": 6.0,
+        "sigma_used": 1.2999424042153012
+      },
+      "jumps_z8": {
+        "count": 215,
+        "interval_mean": 401.39719626168227,
+        "interval_median": 306.0,
+        "interval_std": 382.2651941829492,
+        "interval_p5": 24.65,
+        "interval_p95": 1193.7999999999997,
+        "magnitude_mean": 24.48497674418586,
+        "magnitude_p95": 40.44099999999889,
+        "z_threshold": 8.0,
+        "sigma_used": 1.2999424042153012
+      },
+      "jumps_z10": {
+        "count": 203,
+        "interval_mean": 425.24257425742576,
+        "interval_median": 310.5,
+        "interval_std": 393.9020026508917,
+        "interval_p5": 28.05,
+        "interval_p95": 1210.5999999999997,
+        "magnitude_mean": 25.199162561576177,
+        "magnitude_p95": 40.72299999999085,
+        "z_threshold": 10.0,
+        "sigma_used": 1.2999424042153012
+      }
+    },
+    {
+      "file": "Ticks_GainX 999_2026.01.01_to_2026.01.02.csv",
+      "status": "ok",
+      "metadata": {
+        "raw": "GainX 999_2026.01.01_to",
+        "family": "GainX",
+        "param": "999_2026.01.01_to",
+        "date_range": "2026.01.02",
+        "is_max": false
+      },
+      "n_ticks": 86281,
+      "time_start": "2026-01-01 00:01:00.207000",
+      "time_end": "2026-01-01 23:58:59.957000",
+      "price_first": 93263.86,
+      "price_last": 93023.17,
+      "price_min": 92721.61,
+      "price_max": 93263.86,
+      "inter_tick": {
+        "median_gap_ms": 1000.0,
+        "mean_gap_ms": 999.9971024571164,
+        "std_gap_ms": 1.8403895762771596,
+        "p5_gap_ms": 998.0,
+        "p95_gap_ms": 1002.0,
+        "ticks_per_second": 1.0,
+        "is_uniform_1s": true
+      },
+      "increments": {
+        "n_ticks": 86281,
+        "n_nonzero_moves": 86280,
+        "frac_nonzero": 1.0,
+        "mean_abs_move": 0.0771343300880849,
+        "median_abs_move": 0.03999999999359716,
+        "std_abs_move": 1.2591225271130833,
+        "unique_abs_moves": 83,
+        "direction_bias": 0.0009503940658321744
+      },
+      "step_histogram": {
+        "top_steps": [
+          {
+            "step": -0.04,
+            "count": 86198,
+            "fraction": 0.9990496059341678
+          },
+          {
+            "step": 21.75,
+            "count": 1,
+            "fraction": 1.1590171534538712e-05
+          },
+          {
+            "step": 21.93,
+            "count": 1,
+            "fraction": 1.1590171534538712e-05
+          },
+          {
+            "step": 22.19,
+            "count": 1,
+            "fraction": 1.1590171534538712e-05
+          },
+          {
+            "step": 22.22,
+            "count": 1,
+            "fraction": 1.1590171534538712e-05
+          },
+          {
+            "step": 22.84,
+            "count": 1,
+            "fraction": 1.1590171534538712e-05
+          },
+          {
+            "step": 22.9,
+            "count": 1,
+            "fraction": 1.1590171534538712e-05
+          },
+          {
+            "step": 22.94,
+            "count": 1,
+            "fraction": 1.1590171534538712e-05
+          },
+          {
+            "step": 23.35,
+            "count": 1,
+            "fraction": 1.1590171534538712e-05
+          },
+          {
+            "step": 23.59,
+            "count": 1,
+            "fraction": 1.1590171534538712e-05
+          },
+          {
+            "step": 23.99,
+            "count": 1,
+            "fraction": 1.1590171534538712e-05
+          },
+          {
+            "step": 24.33,
+            "count": 1,
+            "fraction": 1.1590171534538712e-05
+          },
+          {
+            "step": 25.05,
+            "count": 1,
+            "fraction": 1.1590171534538712e-05
+          },
+          {
+            "step": 25.06,
+            "count": 1,
+            "fraction": 1.1590171534538712e-05
+          },
+          {
+            "step": 27.14,
+            "count": 1,
+            "fraction": 1.1590171534538712e-05
+          },
+          {
+            "step": 27.45,
+            "count": 1,
+            "fraction": 1.1590171534538712e-05
+          },
+          {
+            "step": 27.67,
+            "count": 1,
+            "fraction": 1.1590171534538712e-05
+          },
+          {
+            "step": 27.91,
+            "count": 1,
+            "fraction": 1.1590171534538712e-05
+          },
+          {
+            "step": 27.95,
+            "count": 1,
+            "fraction": 1.1590171534538712e-05
+          },
+          {
+            "step": 28.0,
+            "count": 1,
+            "fraction": 1.1590171534538712e-05
+          },
+          {
+            "step": 28.1,
+            "count": 1,
+            "fraction": 1.1590171534538712e-05
+          },
+          {
+            "step": 28.38,
+            "count": 1,
+            "fraction": 1.1590171534538712e-05
+          },
+          {
+            "step": 28.53,
+            "count": 1,
+            "fraction": 1.1590171534538712e-05
+          },
+          {
+            "step": 28.61,
+            "count": 1,
+            "fraction": 1.1590171534538712e-05
+          },
+          {
+            "step": 28.96,
+            "count": 1,
+            "fraction": 1.1590171534538712e-05
+          },
+          {
+            "step": 29.29,
+            "count": 1,
+            "fraction": 1.1590171534538712e-05
+          },
+          {
+            "step": 30.58,
+            "count": 1,
+            "fraction": 1.1590171534538712e-05
+          },
+          {
+            "step": 30.63,
+            "count": 1,
+            "fraction": 1.1590171534538712e-05
+          },
+          {
+            "step": 30.64,
+            "count": 1,
+            "fraction": 1.1590171534538712e-05
+          },
+          {
+            "step": 31.46,
+            "count": 1,
+            "fraction": 1.1590171534538712e-05
+          }
+        ],
+        "total_nonzero_moves": 86280
+      },
+      "jumps_z6": {
+        "count": 82,
+        "interval_mean": 999.4691358024692,
+        "interval_median": 714.0,
+        "interval_std": 901.7837342558297,
+        "interval_p5": 127.0,
+        "interval_p95": 3180.0,
+        "magnitude_mean": 39.112560975609526,
+        "magnitude_p95": 60.17700000000114,
+        "z_threshold": 6.0,
+        "sigma_used": 2.1574669517576693e-11
+      },
+      "jumps_z8": {
+        "count": 82,
+        "interval_mean": 999.4691358024692,
+        "interval_median": 714.0,
+        "interval_std": 901.7837342558297,
+        "interval_p5": 127.0,
+        "interval_p95": 3180.0,
+        "magnitude_mean": 39.112560975609526,
+        "magnitude_p95": 60.17700000000114,
+        "z_threshold": 8.0,
+        "sigma_used": 2.1574669517576693e-11
+      },
+      "jumps_z10": {
+        "count": 82,
+        "interval_mean": 999.4691358024692,
+        "interval_median": 714.0,
+        "interval_std": 901.7837342558297,
+        "interval_p5": 127.0,
+        "interval_p95": 3180.0,
+        "magnitude_mean": 39.112560975609526,
+        "magnitude_p95": 60.17700000000114,
+        "z_threshold": 10.0,
+        "sigma_used": 2.1574669517576693e-11
+      }
+    },
+    {
+      "file": "Ticks_GainX 999_2026.01.01_to_2026.03.02.csv",
+      "status": "ok",
+      "metadata": {
+        "raw": "GainX 999_2026.01.01_to",
+        "family": "GainX",
+        "param": "999_2026.01.01_to",
+        "date_range": "2026.03.02",
+        "is_max": false
+      },
+      "n_ticks": 5000000,
+      "time_start": "2026-01-01 00:01:00.207000",
+      "time_end": "2026-02-27 22:04:30.092000",
+      "price_first": 93263.86,
+      "price_last": 92483.01999999999,
+      "price_min": 90161.83,
+      "price_max": 93576.07,
+      "inter_tick": {
+        "median_gap_ms": 1000.0,
+        "mean_gap_ms": 1000.8421771684355,
+        "std_gap_ms": 602.4402102761736,
+        "p5_gap_ms": 997.0,
+        "p95_gap_ms": 1003.0,
+        "ticks_per_second": 1.0,
+        "is_uniform_1s": false
+      },
+      "increments": {
+        "n_ticks": 5000000,
+        "n_nonzero_moves": 4999991,
+        "frac_nonzero": 0.99999839999968,
+        "mean_abs_move": 0.079773591592465,
+        "median_abs_move": 0.03999999999359716,
+        "std_abs_move": 1.328016028663495,
+        "unique_abs_moves": 3073,
+        "direction_bias": 0.0009986017974832355
+      },
+      "step_histogram": {
+        "top_steps": [
+          {
+            "step": -0.04,
+            "count": 4994974,
+            "fraction": 0.9989965981938768
+          },
+          {
+            "step": 44.68,
+            "count": 7,
+            "fraction": 1.400002520004536e-06
+          },
+          {
+            "step": 20.88,
+            "count": 6,
+            "fraction": 1.200002160003888e-06
+          },
+          {
+            "step": 26.76,
+            "count": 6,
+            "fraction": 1.200002160003888e-06
+          },
+          {
+            "step": 34.38,
+            "count": 6,
+            "fraction": 1.200002160003888e-06
+          },
+          {
+            "step": 42.87,
+            "count": 6,
+            "fraction": 1.200002160003888e-06
+          },
+          {
+            "step": 32.85,
+            "count": 6,
+            "fraction": 1.200002160003888e-06
+          },
+          {
+            "step": 28.92,
+            "count": 6,
+            "fraction": 1.200002160003888e-06
+          },
+          {
+            "step": 36.14,
+            "count": 5,
+            "fraction": 1.00000180000324e-06
+          },
+          {
+            "step": 29.02,
+            "count": 5,
+            "fraction": 1.00000180000324e-06
+          },
+          {
+            "step": 28.87,
+            "count": 5,
+            "fraction": 1.00000180000324e-06
+          },
+          {
+            "step": 38.56,
+            "count": 5,
+            "fraction": 1.00000180000324e-06
+          },
+          {
+            "step": 50.79,
+            "count": 5,
+            "fraction": 1.00000180000324e-06
+          },
+          {
+            "step": 20.8,
+            "count": 5,
+            "fraction": 1.00000180000324e-06
+          },
+          {
+            "step": 25.34,
+            "count": 5,
+            "fraction": 1.00000180000324e-06
+          },
+          {
+            "step": 25.55,
+            "count": 5,
+            "fraction": 1.00000180000324e-06
+          },
+          {
+            "step": 39.27,
+            "count": 5,
+            "fraction": 1.00000180000324e-06
+          },
+          {
+            "step": 30.52,
+            "count": 5,
+            "fraction": 1.00000180000324e-06
+          },
+          {
+            "step": 30.83,
+            "count": 5,
+            "fraction": 1.00000180000324e-06
+          },
+          {
+            "step": 30.09,
+            "count": 5,
+            "fraction": 1.00000180000324e-06
+          },
+          {
+            "step": 32.41,
+            "count": 5,
+            "fraction": 1.00000180000324e-06
+          },
+          {
+            "step": 22.62,
+            "count": 5,
+            "fraction": 1.00000180000324e-06
+          },
+          {
+            "step": 30.94,
+            "count": 5,
+            "fraction": 1.00000180000324e-06
+          },
+          {
+            "step": 42.06,
+            "count": 5,
+            "fraction": 1.00000180000324e-06
+          },
+          {
+            "step": 28.25,
+            "count": 5,
+            "fraction": 1.00000180000324e-06
+          },
+          {
+            "step": 44.99,
+            "count": 5,
+            "fraction": 1.00000180000324e-06
+          },
+          {
+            "step": 45.22,
+            "count": 5,
+            "fraction": 1.00000180000324e-06
+          },
+          {
+            "step": 23.36,
+            "count": 5,
+            "fraction": 1.00000180000324e-06
+          },
+          {
+            "step": 28.43,
+            "count": 5,
+            "fraction": 1.00000180000324e-06
+          },
+          {
+            "step": 36.25,
+            "count": 5,
+            "fraction": 1.00000180000324e-06
+          }
+        ],
+        "total_nonzero_moves": 4999991
+      },
+      "jumps_z6": {
+        "count": 4962,
+        "interval_mean": 1007.4994960693408,
+        "interval_median": 696.0,
+        "interval_std": 1006.224495019822,
+        "interval_p5": 62.0,
+        "interval_p95": 3053.0,
+        "magnitude_mean": 39.86445023032252,
+        "magnitude_p95": 64.58399999999092,
+        "z_threshold": 6.0,
+        "sigma_used": 2.1574669517576693e-11
+      },
+      "jumps_z8": {
+        "count": 4962,
+        "interval_mean": 1007.4994960693408,
+        "interval_median": 696.0,
+        "interval_std": 1006.224495019822,
+        "interval_p5": 62.0,
+        "interval_p95": 3053.0,
+        "magnitude_mean": 39.86445023032252,
+        "magnitude_p95": 64.58399999999092,
+        "z_threshold": 8.0,
+        "sigma_used": 2.1574669517576693e-11
+      },
+      "jumps_z10": {
+        "count": 4962,
+        "interval_mean": 1007.4994960693408,
+        "interval_median": 696.0,
+        "interval_std": 1006.224495019822,
+        "interval_p5": 62.0,
+        "interval_p95": 3053.0,
+        "magnitude_mean": 39.86445023032252,
+        "magnitude_p95": 64.58399999999092,
+        "z_threshold": 10.0,
+        "sigma_used": 2.1574669517576693e-11
+      }
+    },
+    {
+      "file": "Ticks_GainX 999_2026.02.11_to_2026.04.02.csv",
+      "status": "ok",
+      "metadata": {
+        "raw": "GainX 999_2026.02.11_to",
+        "family": "GainX",
+        "param": "999_2026.02.11_to",
+        "date_range": "2026.04.02",
+        "is_max": false
+      },
+      "n_ticks": 4299306,
+      "time_start": "2026-02-11 00:00:00.078000",
+      "time_end": "2026-04-01 23:59:59.617000",
+      "price_first": 91900.62,
+      "price_last": 87615.84,
+      "price_min": 87615.84,
+      "price_max": 92943.75,
+      "inter_tick": {
+        "median_gap_ms": 1000.0,
+        "mean_gap_ms": 1004.8134614780761,
+        "std_gap_ms": 4690.023844929432,
+        "p5_gap_ms": 995.0,
+        "p95_gap_ms": 1005.0,
+        "ticks_per_second": 1.0,
+        "is_uniform_1s": false
+      },
+      "increments": {
+        "n_ticks": 4299306,
+        "n_nonzero_moves": 4299295,
+        "frac_nonzero": 0.999997674042665,
+        "mean_abs_move": 0.07893605346923142,
+        "median_abs_move": 0.03999999999359716,
+        "std_abs_move": 1.3074878871153814,
+        "unique_abs_moves": 2755,
+        "direction_bias": 0.0009878363778247363
+      },
+      "step_histogram": {
+        "top_steps": [
+          {
+            "step": -0.04,
+            "count": 4295027,
+            "fraction": 0.9990072791004107
+          },
+          {
+            "step": 20.88,
+            "count": 7,
+            "fraction": 1.6281739215382986e-06
+          },
+          {
+            "step": 37.72,
+            "count": 6,
+            "fraction": 1.3955776470328276e-06
+          },
+          {
+            "step": 38.56,
+            "count": 6,
+            "fraction": 1.3955776470328276e-06
+          },
+          {
+            "step": 24.52,
+            "count": 5,
+            "fraction": 1.1629813725273563e-06
+          },
+          {
+            "step": 44.9,
+            "count": 5,
+            "fraction": 1.1629813725273563e-06
+          },
+          {
+            "step": 36.05,
+            "count": 5,
+            "fraction": 1.1629813725273563e-06
+          },
+          {
+            "step": 34.65,
+            "count": 5,
+            "fraction": 1.1629813725273563e-06
+          },
+          {
+            "step": 41.54,
+            "count": 5,
+            "fraction": 1.1629813725273563e-06
+          },
+          {
+            "step": 29.82,
+            "count": 5,
+            "fraction": 1.1629813725273563e-06
+          },
+          {
+            "step": 32.22,
+            "count": 5,
+            "fraction": 1.1629813725273563e-06
+          },
+          {
+            "step": 31.0,
+            "count": 5,
+            "fraction": 1.1629813725273563e-06
+          },
+          {
+            "step": 32.44,
+            "count": 5,
+            "fraction": 1.1629813725273563e-06
+          },
+          {
+            "step": 32.47,
+            "count": 5,
+            "fraction": 1.1629813725273563e-06
+          },
+          {
+            "step": 32.62,
+            "count": 5,
+            "fraction": 1.1629813725273563e-06
+          },
+          {
+            "step": 48.95,
+            "count": 5,
+            "fraction": 1.1629813725273563e-06
+          },
+          {
+            "step": 37.32,
+            "count": 5,
+            "fraction": 1.1629813725273563e-06
+          },
+          {
+            "step": 33.35,
+            "count": 5,
+            "fraction": 1.1629813725273563e-06
+          },
+          {
+            "step": 25.39,
+            "count": 5,
+            "fraction": 1.1629813725273563e-06
+          },
+          {
+            "step": 35.24,
+            "count": 4,
+            "fraction": 9.30385098021885e-07
+          },
+          {
+            "step": 35.2,
+            "count": 4,
+            "fraction": 9.30385098021885e-07
+          },
+          {
+            "step": 35.29,
+            "count": 4,
+            "fraction": 9.30385098021885e-07
+          },
+          {
+            "step": 20.14,
+            "count": 4,
+            "fraction": 9.30385098021885e-07
+          },
+          {
+            "step": 24.96,
+            "count": 4,
+            "fraction": 9.30385098021885e-07
+          },
+          {
+            "step": 36.81,
+            "count": 4,
+            "fraction": 9.30385098021885e-07
+          },
+          {
+            "step": 26.0,
+            "count": 4,
+            "fraction": 9.30385098021885e-07
+          },
+          {
+            "step": 48.69,
+            "count": 4,
+            "fraction": 9.30385098021885e-07
+          },
+          {
+            "step": 46.31,
+            "count": 4,
+            "fraction": 9.30385098021885e-07
+          },
+          {
+            "step": 36.4,
+            "count": 4,
+            "fraction": 9.30385098021885e-07
+          },
+          {
+            "step": 26.48,
+            "count": 4,
+            "fraction": 9.30385098021885e-07
+          }
+        ],
+        "total_nonzero_moves": 4299295
+      },
+      "jumps_z6": {
+        "count": 4223,
+        "interval_mean": 1017.4519185220274,
+        "interval_median": 689.0,
+        "interval_std": 1031.4547231860538,
+        "interval_p5": 60.05000000000001,
+        "interval_p95": 3107.5999999999985,
+        "magnitude_mean": 39.449564398398785,
+        "magnitude_p95": 64.45200000000185,
+        "z_threshold": 6.0,
+        "sigma_used": 2.1574669517576693e-11
+      },
+      "jumps_z8": {
+        "count": 4223,
+        "interval_mean": 1017.4519185220274,
+        "interval_median": 689.0,
+        "interval_std": 1031.4547231860538,
+        "interval_p5": 60.05000000000001,
+        "interval_p95": 3107.5999999999985,
+        "magnitude_mean": 39.449564398398785,
+        "magnitude_p95": 64.45200000000185,
+        "z_threshold": 8.0,
+        "sigma_used": 2.1574669517576693e-11
+      },
+      "jumps_z10": {
+        "count": 4223,
+        "interval_mean": 1017.4519185220274,
+        "interval_median": 689.0,
+        "interval_std": 1031.4547231860538,
+        "interval_p5": 60.05000000000001,
+        "interval_p95": 3107.5999999999985,
+        "magnitude_mean": 39.449564398398785,
+        "magnitude_p95": 64.45200000000185,
+        "z_threshold": 10.0,
+        "sigma_used": 2.1574669517576693e-11
+      }
+    },
+    {
+      "file": "Ticks_PainX 600_2026.01.01_to_2026.01.02.csv",
+      "status": "ok",
+      "metadata": {
+        "raw": "PainX 600_2026.01.01_to",
+        "family": "PainX",
+        "param": "600_2026.01.01_to",
+        "date_range": "2026.01.02",
+        "is_max": false
+      },
+      "n_ticks": 86281,
+      "time_start": "2026-01-01 00:01:00.205000",
+      "time_end": "2026-01-01 23:58:59.957000",
+      "price_first": 106154.06,
+      "price_last": 105921.70999999999,
+      "price_min": 105661.28,
+      "price_max": 106340.97,
+      "inter_tick": {
+        "median_gap_ms": 1000.0,
+        "mean_gap_ms": 999.9971256374595,
+        "std_gap_ms": 1.7709645212790768,
+        "p5_gap_ms": 998.0,
+        "p95_gap_ms": 1002.0,
+        "ticks_per_second": 1.0,
+        "is_uniform_1s": true
+      },
+      "increments": {
+        "n_ticks": 86281,
+        "n_nonzero_moves": 86280,
+        "frac_nonzero": 1.0,
+        "mean_abs_move": 0.1025156467315661,
+        "median_abs_move": 0.04999999998835847,
+        "std_abs_move": 1.3176044386080261,
+        "unique_abs_moves": 149,
+        "direction_bias": 0.9982267037552156
+      },
+      "step_histogram": {
+        "top_steps": [
+          {
+            "step": 0.05,
+            "count": 86127,
+            "fraction": 0.9982267037552156
+          },
+          {
+            "step": -35.55,
+            "count": 2,
+            "fraction": 2.3180343069077424e-05
+          },
+          {
+            "step": -24.15,
+            "count": 2,
+            "fraction": 2.3180343069077424e-05
+          },
+          {
+            "step": -34.62,
+            "count": 2,
+            "fraction": 2.3180343069077424e-05
+          },
+          {
+            "step": -19.15,
+            "count": 2,
+            "fraction": 2.3180343069077424e-05
+          },
+          {
+            "step": -27.91,
+            "count": 2,
+            "fraction": 2.3180343069077424e-05
+          },
+          {
+            "step": -57.61,
+            "count": 1,
+            "fraction": 1.1590171534538712e-05
+          },
+          {
+            "step": -53.47,
+            "count": 1,
+            "fraction": 1.1590171534538712e-05
+          },
+          {
+            "step": -48.68,
+            "count": 1,
+            "fraction": 1.1590171534538712e-05
+          },
+          {
+            "step": -48.47,
+            "count": 1,
+            "fraction": 1.1590171534538712e-05
+          },
+          {
+            "step": -47.67,
+            "count": 1,
+            "fraction": 1.1590171534538712e-05
+          },
+          {
+            "step": -47.05,
+            "count": 1,
+            "fraction": 1.1590171534538712e-05
+          },
+          {
+            "step": -46.96,
+            "count": 1,
+            "fraction": 1.1590171534538712e-05
+          },
+          {
+            "step": -53.03,
+            "count": 1,
+            "fraction": 1.1590171534538712e-05
+          },
+          {
+            "step": -54.91,
+            "count": 1,
+            "fraction": 1.1590171534538712e-05
+          },
+          {
+            "step": -54.97,
+            "count": 1,
+            "fraction": 1.1590171534538712e-05
+          },
+          {
+            "step": -42.65,
+            "count": 1,
+            "fraction": 1.1590171534538712e-05
+          },
+          {
+            "step": -42.46,
+            "count": 1,
+            "fraction": 1.1590171534538712e-05
+          },
+          {
+            "step": -42.35,
+            "count": 1,
+            "fraction": 1.1590171534538712e-05
+          },
+          {
+            "step": -41.78,
+            "count": 1,
+            "fraction": 1.1590171534538712e-05
+          },
+          {
+            "step": -41.04,
+            "count": 1,
+            "fraction": 1.1590171534538712e-05
+          },
+          {
+            "step": -40.73,
+            "count": 1,
+            "fraction": 1.1590171534538712e-05
+          },
+          {
+            "step": -40.39,
+            "count": 1,
+            "fraction": 1.1590171534538712e-05
+          },
+          {
+            "step": -39.99,
+            "count": 1,
+            "fraction": 1.1590171534538712e-05
+          },
+          {
+            "step": -39.96,
+            "count": 1,
+            "fraction": 1.1590171534538712e-05
+          },
+          {
+            "step": -39.78,
+            "count": 1,
+            "fraction": 1.1590171534538712e-05
+          },
+          {
+            "step": -39.49,
+            "count": 1,
+            "fraction": 1.1590171534538712e-05
+          },
+          {
+            "step": -39.39,
+            "count": 1,
+            "fraction": 1.1590171534538712e-05
+          },
+          {
+            "step": -39.22,
+            "count": 1,
+            "fraction": 1.1590171534538712e-05
+          },
+          {
+            "step": -45.15,
+            "count": 1,
+            "fraction": 1.1590171534538712e-05
+          }
+        ],
+        "total_nonzero_moves": 86280
+      },
+      "jumps_z6": {
+        "count": 152,
+        "interval_mean": 566.2582781456954,
+        "interval_median": 470.0,
+        "interval_std": 475.77946451619084,
+        "interval_p5": 27.0,
+        "interval_p95": 1593.5,
+        "magnitude_mean": 29.6647058823514,
+        "magnitude_p95": 48.8640000000014,
+        "z_threshold": 6.0,
+        "sigma_used": 1.3215837704597875
+      },
+      "jumps_z8": {
+        "count": 152,
+        "interval_mean": 566.2582781456954,
+        "interval_median": 470.0,
+        "interval_std": 475.77946451619084,
+        "interval_p5": 27.0,
+        "interval_p95": 1593.5,
+        "magnitude_mean": 29.6647058823514,
+        "magnitude_p95": 48.8640000000014,
+        "z_threshold": 8.0,
+        "sigma_used": 1.3215837704597875
+      },
+      "jumps_z10": {
+        "count": 152,
+        "interval_mean": 566.2582781456954,
+        "interval_median": 470.0,
+        "interval_std": 475.77946451619084,
+        "interval_p5": 27.0,
+        "interval_p95": 1593.5,
+        "magnitude_mean": 29.6647058823514,
+        "magnitude_p95": 48.8640000000014,
+        "z_threshold": 10.0,
+        "sigma_used": 1.3215837704597875
+      }
+    },
+    {
+      "file": "Ticks_PlusX 1_2026.02.11_to_2026.04.02.csv",
+      "status": "ok",
+      "metadata": {
+        "raw": "PlusX 1_2026.02.11_to",
+        "family": "PlusX",
+        "param": "1_2026.02.11_to",
+        "date_range": "2026.04.02",
+        "is_max": false
+      },
+      "n_ticks": 4299296,
+      "time_start": "2026-02-11 00:00:00.091000",
+      "time_end": "2026-04-01 23:59:59.621000",
+      "price_first": 97531.0,
+      "price_last": 90532.0,
+      "price_min": 90424.0,
+      "price_max": 100026.0,
+      "inter_tick": {
+        "median_gap_ms": 1000.0,
+        "mean_gap_ms": 1004.8157965433868,
+        "std_gap_ms": 4690.466649897444,
+        "p5_gap_ms": 994.0,
+        "p95_gap_ms": 1006.0,
+        "ticks_per_second": 1.0,
+        "is_uniform_1s": false
+      },
+      "increments": {
+        "n_ticks": 4299296,
+        "n_nonzero_moves": 4299282,
+        "frac_nonzero": 0.9999969762484314,
+        "mean_abs_move": 1.3920782586487697,
+        "median_abs_move": 1.0,
+        "std_abs_move": 0.6735936425819374,
+        "unique_abs_moves": 14,
+        "direction_bias": 0.49973739801204015
+      },
+      "step_histogram": {
+        "top_steps": [
+          {
+            "step": -1.0,
+            "count": 1496590,
+            "fraction": 0.34810231103705225
+          },
+          {
+            "step": 1.0,
+            "count": 1496587,
+            "fraction": 0.34810161324611877
+          },
+          {
+            "step": -2.0,
+            "count": 498686,
+            "fraction": 0.11599285648161717
+          },
+          {
+            "step": 2.0,
+            "count": 498279,
+            "fraction": 0.11589818951164403
+          },
+          {
+            "step": -3.0,
+            "count": 125547,
+            "fraction": 0.02920185277448653
+          },
+          {
+            "step": 3.0,
+            "count": 124289,
+            "fraction": 0.028909245776387777
+          },
+          {
+            "step": -4.0,
+            "count": 25129,
+            "fraction": 0.005844929455662597
+          },
+          {
+            "step": 4.0,
+            "count": 24589,
+            "fraction": 0.0057193270876392845
+          },
+          {
+            "step": -5.0,
+            "count": 4162,
+            "fraction": 0.0009680686216907847
+          },
+          {
+            "step": 5.0,
+            "count": 4128,
+            "fraction": 0.0009601603244448724
+          },
+          {
+            "step": -6.0,
+            "count": 577,
+            "fraction": 0.00013420845620268687
+          },
+          {
+            "step": 6.0,
+            "count": 554,
+            "fraction": 0.00012885872571280507
+          },
+          {
+            "step": -7.0,
+            "count": 68,
+            "fraction": 1.581659449182445e-05
+          },
+          {
+            "step": 7.0,
+            "count": 68,
+            "fraction": 1.581659449182445e-05
+          },
+          {
+            "step": 8.0,
+            "count": 12,
+            "fraction": 2.7911637338513733e-06
+          },
+          {
+            "step": -8.0,
+            "count": 9,
+            "fraction": 2.09337280038853e-06
+          },
+          {
+            "step": 9.0,
+            "count": 2,
+            "fraction": 4.6519395564189554e-07
+          },
+          {
+            "step": -10.0,
+            "count": 1,
+            "fraction": 2.3259697782094777e-07
+          },
+          {
+            "step": -19.0,
+            "count": 1,
+            "fraction": 2.3259697782094777e-07
+          },
+          {
+            "step": 10.0,
+            "count": 1,
+            "fraction": 2.3259697782094777e-07
+          },
+          {
+            "step": 11.0,
+            "count": 1,
+            "fraction": 2.3259697782094777e-07
+          },
+          {
+            "step": 12.0,
+            "count": 1,
+            "fraction": 2.3259697782094777e-07
+          },
+          {
+            "step": 14.0,
+            "count": 1,
+            "fraction": 2.3259697782094777e-07
+          }
+        ],
+        "total_nonzero_moves": 4299282
+      }
+    },
+    {
+      "file": "Ticks_QuadX_2026.02.11_to_2026.04.02.csv",
+      "status": "ok",
+      "metadata": {
+        "raw": "QuadX_2026.02.11_to",
+        "family": "QuadX_2026.02.11_to",
+        "param": null,
+        "date_range": "2026.04.02",
+        "is_max": false
+      },
+      "n_ticks": 4299332,
+      "time_start": "2026-02-11 00:00:00.091000",
+      "time_end": "2026-04-01 23:59:59.622000",
+      "price_first": 100232.5,
+      "price_last": 102022.5,
+      "price_min": 97634.5,
+      "price_max": 103434.5,
+      "inter_tick": {
+        "median_gap_ms": 1000.0,
+        "mean_gap_ms": 1004.8073830556428,
+        "std_gap_ms": 4690.464724828058,
+        "p5_gap_ms": 994.0,
+        "p95_gap_ms": 1006.0,
+        "ticks_per_second": 1.0,
+        "is_uniform_1s": false
+      },
+      "increments": {
+        "n_ticks": 4299332,
+        "n_nonzero_moves": 4299319,
+        "frac_nonzero": 0.9999972088680774,
+        "mean_abs_move": 1.6379747583280049,
+        "median_abs_move": 1.0,
+        "std_abs_move": 1.5343036146234232,
+        "unique_abs_moves": 13,
+        "direction_bias": 0.5000726859300275
+      },
+      "step_histogram": {
+        "top_steps": [
+          {
+            "step": 1.0,
+            "count": 1760080,
+            "fraction": 0.40938576551309636
+          },
+          {
+            "step": -1.0,
+            "count": 1760073,
+            "fraction": 0.40938413734826373
+          },
+          {
+            "step": 4.0,
+            "count": 352464,
+            "fraction": 0.08198135565190673
+          },
+          {
+            "step": -4.0,
+            "count": 351905,
+            "fraction": 0.0818513350602735
+          },
+          {
+            "step": 9.0,
+            "count": 35343,
+            "fraction": 0.008220604239880781
+          },
+          {
+            "step": -9.0,
+            "count": 35156,
+            "fraction": 0.008177108979352312
+          },
+          {
+            "step": -16.0,
+            "count": 2127,
+            "fraction": 0.0004947295141393323
+          },
+          {
+            "step": 16.0,
+            "count": 2006,
+            "fraction": 0.0004665855220326754
+          },
+          {
+            "step": -25.0,
+            "count": 78,
+            "fraction": 1.8142408134869732e-05
+          },
+          {
+            "step": 25.0,
+            "count": 71,
+            "fraction": 1.6514243302253217e-05
+          },
+          {
+            "step": -13.0,
+            "count": 3,
+            "fraction": 6.977849282642205e-07
+          },
+          {
+            "step": 3.0,
+            "count": 2,
+            "fraction": 4.6518995217614694e-07
+          },
+          {
+            "step": 5.0,
+            "count": 2,
+            "fraction": 4.6518995217614694e-07
+          },
+          {
+            "step": -5.0,
+            "count": 2,
+            "fraction": 4.6518995217614694e-07
+          },
+          {
+            "step": -8.0,
+            "count": 1,
+            "fraction": 2.3259497608807347e-07
+          },
+          {
+            "step": -21.0,
+            "count": 1,
+            "fraction": 2.3259497608807347e-07
+          },
+          {
+            "step": 8.0,
+            "count": 1,
+            "fraction": 2.3259497608807347e-07
+          },
+          {
+            "step": -36.0,
+            "count": 1,
+            "fraction": 2.3259497608807347e-07
+          },
+          {
+            "step": 11.0,
+            "count": 1,
+            "fraction": 2.3259497608807347e-07
+          },
+          {
+            "step": 18.0,
+            "count": 1,
+            "fraction": 2.3259497608807347e-07
+          },
+          {
+            "step": 36.0,
+            "count": 1,
+            "fraction": 2.3259497608807347e-07
+          }
+        ],
+        "total_nonzero_moves": 4299319
+      }
+    },
+    {
+      "file": "Ticks_SFX Vol 20_2026.01.11_to_2026.02.02.csv",
+      "status": "ok",
+      "metadata": {
+        "raw": "SFX Vol 20_2026.01.11_to",
+        "family": "SFX Vol",
+        "param": "20_2026.01.11_to",
+        "date_range": "2026.02.02",
+        "is_max": false
+      },
+      "n_ticks": 1897648,
+      "time_start": "2026-01-11 00:00:00.849000",
+      "time_end": "2026-02-01 23:59:59.422000",
+      "price_first": 54114.03,
+      "price_last": 50793.65,
+      "price_min": 50201.485,
+      "price_max": 58226.455,
+      "inter_tick": {
+        "median_gap_ms": 1000.0,
+        "mean_gap_ms": 1001.6607793757216,
+        "std_gap_ms": 154.62967288526676,
+        "p5_gap_ms": 998.0,
+        "p95_gap_ms": 1002.0,
+        "ticks_per_second": 1.0,
+        "is_uniform_1s": false
+      },
+      "increments": {
+        "n_ticks": 1897648,
+        "n_nonzero_moves": 1897605,
+        "frac_nonzero": 0.9999778673272742,
+        "mean_abs_move": 1.5864001043420544,
+        "median_abs_move": 1.2950000000055297,
+        "std_abs_move": 2.68681299075082,
+        "unique_abs_moves": 2704,
+        "direction_bias": 0.4995818413210336
+      },
+      "step_histogram": {
+        "top_steps": [
+          {
+            "step": -0.02,
+            "count": 2787,
+            "fraction": 0.001468693431984001
+          },
+          {
+            "step": -0.18,
+            "count": 2709,
+            "fraction": 0.0014275889871706703
+          },
+          {
+            "step": 0.05,
+            "count": 2705,
+            "fraction": 0.001425481066923833
+          },
+          {
+            "step": 0.18,
+            "count": 2705,
+            "fraction": 0.001425481066923833
+          },
+          {
+            "step": -0.11,
+            "count": 2700,
+            "fraction": 0.0014228461666152862
+          },
+          {
+            "step": 0.33,
+            "count": 2698,
+            "fraction": 0.0014217922064918673
+          },
+          {
+            "step": 0.2,
+            "count": 2696,
+            "fraction": 0.0014207382463684486
+          },
+          {
+            "step": -0.03,
+            "count": 2691,
+            "fraction": 0.0014181033460599019
+          },
+          {
+            "step": -0.22,
+            "count": 2683,
+            "fraction": 0.0014138875055662269
+          },
+          {
+            "step": -0.01,
+            "count": 2679,
+            "fraction": 0.0014117795853193895
+          },
+          {
+            "step": 0.04,
+            "count": 2677,
+            "fraction": 0.0014107256251959708
+          },
+          {
+            "step": 0.14,
+            "count": 2669,
+            "fraction": 0.0014065097847022958
+          },
+          {
+            "step": -0.05,
+            "count": 2669,
+            "fraction": 0.0014065097847022958
+          },
+          {
+            "step": -0.19,
+            "count": 2669,
+            "fraction": 0.0014065097847022958
+          },
+          {
+            "step": 0.13,
+            "count": 2668,
+            "fraction": 0.0014059828046405864
+          },
+          {
+            "step": -0.21,
+            "count": 2667,
+            "fraction": 0.001405455824578877
+          },
+          {
+            "step": 0.03,
+            "count": 2661,
+            "fraction": 0.0014022939442086208
+          },
+          {
+            "step": -0.27,
+            "count": 2656,
+            "fraction": 0.001399659043900074
+          },
+          {
+            "step": -0.13,
+            "count": 2652,
+            "fraction": 0.0013975511236532367
+          },
+          {
+            "step": 0.21,
+            "count": 2652,
+            "fraction": 0.0013975511236532367
+          },
+          {
+            "step": -0.4,
+            "count": 2648,
+            "fraction": 0.001395443203406399
+          },
+          {
+            "step": -0.35,
+            "count": 2647,
+            "fraction": 0.0013949162233446897
+          },
+          {
+            "step": 0.43,
+            "count": 2646,
+            "fraction": 0.0013943892432829804
+          },
+          {
+            "step": -0.14,
+            "count": 2643,
+            "fraction": 0.0013928083030978523
+          },
+          {
+            "step": 0.08,
+            "count": 2642,
+            "fraction": 0.001392281323036143
+          },
+          {
+            "step": 0.24,
+            "count": 2642,
+            "fraction": 0.001392281323036143
+          },
+          {
+            "step": 0.27,
+            "count": 2641,
+            "fraction": 0.0013917543429744336
+          },
+          {
+            "step": 0.1,
+            "count": 2640,
+            "fraction": 0.0013912273629127243
+          },
+          {
+            "step": -0.5,
+            "count": 2639,
+            "fraction": 0.001390700382851015
+          },
+          {
+            "step": 0.29,
+            "count": 2638,
+            "fraction": 0.0013901734027893056
+          }
+        ],
+        "total_nonzero_moves": 1897605
+      },
+      "news_cycle": {
+        "n_peaks": 2964,
+        "period_seconds_mean": 640.8133648329396,
+        "period_seconds_median": 404.0,
+        "period_seconds_std": 693.3333658420938,
+        "period_minutes_median": 6.733333333333333
+      }
+    },
+    {
+      "file": "Ticks_SFX Vol 40_2026.01.11_to_2026.02.02.csv",
+      "status": "ok",
+      "metadata": {
+        "raw": "SFX Vol 40_2026.01.11_to",
+        "family": "SFX Vol",
+        "param": "40_2026.01.11_to",
+        "date_range": "2026.02.02",
+        "is_max": false
+      },
+      "n_ticks": 1899454,
+      "time_start": "2026-01-11 00:00:00.849000",
+      "time_end": "2026-02-01 23:59:59.422000",
+      "price_first": 103693.485,
+      "price_last": 87031.355,
+      "price_min": 82764.51000000001,
+      "price_max": 106715.815,
+      "inter_tick": {
+        "median_gap_ms": 1000.0,
+        "mean_gap_ms": 1000.7084002604961,
+        "std_gap_ms": 158.2594020383269,
+        "p5_gap_ms": 998.0,
+        "p95_gap_ms": 1002.0,
+        "ticks_per_second": 1.0,
+        "is_uniform_1s": false
+      },
+      "increments": {
+        "n_ticks": 1899454,
+        "n_nonzero_moves": 1899438,
+        "frac_nonzero": 0.9999921029896501,
+        "mean_abs_move": 5.371158232066532,
+        "median_abs_move": 4.385000000009313,
+        "std_abs_move": 8.937441416240757,
+        "unique_abs_moves": 6203,
+        "direction_bias": 0.49959514340557576
+      },
+      "step_histogram": {
+        "top_steps": [
+          {
+            "step": -0.28,
+            "count": 854,
+            "fraction": 0.00044960667313173684
+          },
+          {
+            "step": -0.83,
+            "count": 843,
+            "fraction": 0.00044381548647547326
+          },
+          {
+            "step": 0.72,
+            "count": 843,
+            "fraction": 0.00044381548647547326
+          },
+          {
+            "step": -0.59,
+            "count": 828,
+            "fraction": 0.00043591841376238653
+          },
+          {
+            "step": -0.29,
+            "count": 827,
+            "fraction": 0.00043539194224818077
+          },
+          {
+            "step": 0.24,
+            "count": 825,
+            "fraction": 0.0004343389992197692
+          },
+          {
+            "step": -0.69,
+            "count": 825,
+            "fraction": 0.0004343389992197692
+          },
+          {
+            "step": 0.8,
+            "count": 825,
+            "fraction": 0.0004343389992197692
+          },
+          {
+            "step": -0.16,
+            "count": 824,
+            "fraction": 0.00043381252770556344
+          },
+          {
+            "step": -0.02,
+            "count": 823,
+            "fraction": 0.0004332860561913577
+          },
+          {
+            "step": -0.4,
+            "count": 821,
+            "fraction": 0.0004322331131629461
+          },
+          {
+            "step": 0.58,
+            "count": 821,
+            "fraction": 0.0004322331131629461
+          },
+          {
+            "step": 0.6,
+            "count": 821,
+            "fraction": 0.0004322331131629461
+          },
+          {
+            "step": 1.73,
+            "count": 820,
+            "fraction": 0.0004317066416487403
+          },
+          {
+            "step": 1.11,
+            "count": 819,
+            "fraction": 0.00043118017013453453
+          },
+          {
+            "step": 0.79,
+            "count": 818,
+            "fraction": 0.00043065369862032877
+          },
+          {
+            "step": -0.72,
+            "count": 817,
+            "fraction": 0.00043012722710612295
+          },
+          {
+            "step": -0.89,
+            "count": 815,
+            "fraction": 0.00042907428407771143
+          },
+          {
+            "step": -2.21,
+            "count": 815,
+            "fraction": 0.00042907428407771143
+          },
+          {
+            "step": 0.85,
+            "count": 812,
+            "fraction": 0.00042749486953509404
+          },
+          {
+            "step": -1.53,
+            "count": 811,
+            "fraction": 0.0004269683980208883
+          },
+          {
+            "step": 0.11,
+            "count": 811,
+            "fraction": 0.0004269683980208883
+          },
+          {
+            "step": 0.18,
+            "count": 810,
+            "fraction": 0.0004264419265066825
+          },
+          {
+            "step": -0.54,
+            "count": 810,
+            "fraction": 0.0004264419265066825
+          },
+          {
+            "step": 0.45,
+            "count": 807,
+            "fraction": 0.00042486251196406514
+          },
+          {
+            "step": -0.36,
+            "count": 807,
+            "fraction": 0.00042486251196406514
+          },
+          {
+            "step": 0.29,
+            "count": 807,
+            "fraction": 0.00042486251196406514
+          },
+          {
+            "step": -1.14,
+            "count": 806,
+            "fraction": 0.0004243360404498594
+          },
+          {
+            "step": 0.15,
+            "count": 806,
+            "fraction": 0.0004243360404498594
+          },
+          {
+            "step": -0.37,
+            "count": 805,
+            "fraction": 0.0004238095689356536
+          }
+        ],
+        "total_nonzero_moves": 1899438
+      },
+      "news_cycle": {
+        "n_peaks": 2711,
+        "period_seconds_mean": 699.6749077490775,
+        "period_seconds_median": 338.5,
+        "period_seconds_std": 942.8100469982978,
+        "period_minutes_median": 5.641666666666667
+      }
+    },
+    {
+      "file": "Ticks_SFX Vol 60_2026.01.11_to_2026.02.02.csv",
+      "status": "ok",
+      "metadata": {
+        "raw": "SFX Vol 60_2026.01.11_to",
+        "family": "SFX Vol",
+        "param": "60_2026.01.11_to",
+        "date_range": "2026.02.02",
+        "is_max": false
+      },
+      "n_ticks": 1899941,
+      "time_start": "2026-01-11 00:00:00.851000",
+      "time_end": "2026-02-01 23:59:59.422000",
+      "price_first": 131003.075,
+      "price_last": 159019.22499999998,
+      "price_min": 109997.28,
+      "price_max": 178095.8,
+      "inter_tick": {
+        "median_gap_ms": 1000.0,
+        "mean_gap_ms": 1000.451893744013,
+        "std_gap_ms": 151.86848683954707,
+        "p5_gap_ms": 998.0,
+        "p95_gap_ms": 1002.0,
+        "ticks_per_second": 1.0,
+        "is_uniform_1s": false
+      },
+      "increments": {
+        "n_ticks": 1899941,
+        "n_nonzero_moves": 1899935,
+        "frac_nonzero": 0.9999973683379475,
+        "mean_abs_move": 12.344747541363242,
+        "median_abs_move": 9.96500000001106,
+        "std_abs_move": 20.747554052448628,
+        "unique_abs_moves": 12800,
+        "direction_bias": 0.49983552068886566
+      },
+      "step_histogram": {
+        "top_steps": [
+          {
+            "step": -0.89,
+            "count": 399,
+            "fraction": 0.00021000718445631034
+          },
+          {
+            "step": -2.63,
+            "count": 396,
+            "fraction": 0.0002084281830694208
+          },
+          {
+            "step": -0.51,
+            "count": 396,
+            "fraction": 0.0002084281830694208
+          },
+          {
+            "step": 2.37,
+            "count": 394,
+            "fraction": 0.0002073755154781611
+          },
+          {
+            "step": -1.14,
+            "count": 392,
+            "fraction": 0.0002063228478869014
+          },
+          {
+            "step": 0.54,
+            "count": 386,
+            "fraction": 0.0002031648451131223
+          },
+          {
+            "step": -0.11,
+            "count": 384,
+            "fraction": 0.00020211217752186259
+          },
+          {
+            "step": 1.47,
+            "count": 383,
+            "fraction": 0.00020158584372623273
+          },
+          {
+            "step": -2.69,
+            "count": 382,
+            "fraction": 0.00020105950993060288
+          },
+          {
+            "step": 2.04,
+            "count": 381,
+            "fraction": 0.00020053317613497303
+          },
+          {
+            "step": 0.58,
+            "count": 380,
+            "fraction": 0.00020000684233934318
+          },
+          {
+            "step": -0.61,
+            "count": 380,
+            "fraction": 0.00020000684233934318
+          },
+          {
+            "step": 0.12,
+            "count": 377,
+            "fraction": 0.00019842784095245363
+          },
+          {
+            "step": -0.06,
+            "count": 377,
+            "fraction": 0.00019842784095245363
+          },
+          {
+            "step": 0.62,
+            "count": 376,
+            "fraction": 0.00019790150715682378
+          },
+          {
+            "step": 0.63,
+            "count": 376,
+            "fraction": 0.00019790150715682378
+          },
+          {
+            "step": -2.65,
+            "count": 375,
+            "fraction": 0.00019737517336119393
+          },
+          {
+            "step": -1.15,
+            "count": 375,
+            "fraction": 0.00019737517336119393
+          },
+          {
+            "step": -1.65,
+            "count": 375,
+            "fraction": 0.00019737517336119393
+          },
+          {
+            "step": -0.22,
+            "count": 375,
+            "fraction": 0.00019737517336119393
+          },
+          {
+            "step": -0.53,
+            "count": 375,
+            "fraction": 0.00019737517336119393
+          },
+          {
+            "step": 0.72,
+            "count": 374,
+            "fraction": 0.00019684883956556408
+          },
+          {
+            "step": 1.6,
+            "count": 374,
+            "fraction": 0.00019684883956556408
+          },
+          {
+            "step": 2.89,
+            "count": 374,
+            "fraction": 0.00019684883956556408
+          },
+          {
+            "step": 2.29,
+            "count": 374,
+            "fraction": 0.00019684883956556408
+          },
+          {
+            "step": 1.26,
+            "count": 374,
+            "fraction": 0.00019684883956556408
+          },
+          {
+            "step": -2.02,
+            "count": 373,
+            "fraction": 0.00019632250576993423
+          },
+          {
+            "step": 2.15,
+            "count": 372,
+            "fraction": 0.00019579617197430438
+          },
+          {
+            "step": -0.6,
+            "count": 372,
+            "fraction": 0.00019579617197430438
+          },
+          {
+            "step": -0.85,
+            "count": 371,
+            "fraction": 0.00019526983817867453
+          }
+        ],
+        "total_nonzero_moves": 1899935
+      },
+      "news_cycle": {
+        "n_peaks": 2539,
+        "period_seconds_mean": 747.3750985027581,
+        "period_seconds_median": 298.0,
+        "period_seconds_std": 1193.055875748528,
+        "period_minutes_median": 4.966666666666667
+      }
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "symbol": "TrendX 1800",
+  "feature_cols": [
+    "entry_price",
+    "lot",
+    "sl",
+    "tp",
+    "exit_price",
+    "holding_minutes",
+    "hour",
+    "pnl_per_lot",
+    "entry_hour",
+    "entry_day",
+    "sl_distance_pct",
+    "tp_distance_pct",
+    "rr_ratio",
+    "is_buy",
+    "log_lot"
+  ],
+  "accuracy": 0.7,
+  "n_samples": 80,
+  "win_rate": 0.7,
+  "trained_at": "2026-10-10T01:18:20.468312",
+  "feature_importance": [
+    {
+      "feature": "sl_distance_pct",
+      "importance": 0.18337502955887616
+    },
+    {
+      "feature": "tp_distance_pct",
+      "importance": 0.16233920372427196
+    },
+    {
+      "feature": "exit_price",
+      "importance": 0.16144912018930896
+    },
+    {
+      "feature": "entry_price",
+      "importance": 0.13098381522064131
+    },
+    {
+      "feature": "tp",
+      "importance": 0.12659756245607912
+    },
+    {
+      "feature": "sl",
+      "importance": 0.0981774857361887
+    },
+    {
+      "feature": "rr_ratio",
+      "importance": 0.08155807523004197
+    },
+    {
+      "feature": "entry_hour",
+      "importance": 0.034849398398891195
+    },
+    {
+      "feature": "entry_day",
+      "importance": 0.018420614952104234
+    },
+    {
+      "feature": "is_buy",
+      "importance": 0.0022496945335963793
+    },
+    {
+      "feature": "lot",
+      "importance": 0.0
+    },
+    {
+      "feature": "hour",
+      "importance": 0.0
+    },
+    {
+      "feature": "holding_minutes",
+      "importance": 0.0
+    },
+    {
+      "feature": "pnl_per_lot",
+      "importance": 0.0
+    },
+    {
+      "feature": "log_lot",
+      "importance": 0.0
+    }
+  ]
+}

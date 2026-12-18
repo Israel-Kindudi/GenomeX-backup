@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "version": "quantx_evolution_20261127_120846_723298",
+  "created_at": "2026-11-27T12:08:50",
+  "algorithms": [
+    "ga",
+    "de"
+  ],
+  "population_size": 12,
+  "generations": 8,
+  "seed": 42,
+  "split": {
+    "train": 0.6,
+    "validation": 0.2,
+    "holdout": 0.2
+  },
+  "context_fallback_order": [
+    [
+      "regime",
+      "session"
+    ],
+    [
+      "regime",
+      "*"
+    ],
+    [
+      "*",
+      "session"
+    ],
+    [
+      "*",
+      "*"
+    ]
+  ],
+  "session_labels": "provided by each input Parquet file in the 'session' column",
+  "parameter_bounds": "numeric strategy defaults bounded to 50%-150% (integers >= 1)",
+  "objective": "minimum train/validation log profit factor - instability, drawdown, and sample penalties",
+  "holdout_use": "evaluated only after selecting the best algorithm and genome by train/validation fitness",
+  "commission_bps": 5.0,
+  "slippage_bps": 2.0
+}

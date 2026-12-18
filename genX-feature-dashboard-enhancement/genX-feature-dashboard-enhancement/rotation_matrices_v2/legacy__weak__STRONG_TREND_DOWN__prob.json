@@ -1,0 +1,39 @@
+{
+  "generated_at": "2026-11-03T03:12:41.831715",
+  "matrix_id": "legacy__weak__STRONG_TREND_DOWN",
+  "engine": "legacy",
+  "description": "Weak edge cells for legacy engine \u2014 3 cells, $2,448 expected PnL",
+  "lookup_order": [
+    "L4_strategy_symbol_regime_session"
+  ],
+  "levels": {
+    "L4_strategy_symbol_regime_session": {
+      "cells": {
+        "Scalping RSI+VWMA (tuned)||GainX 600||STRONG_TREND_DOWN||DEAD_ZONE": {
+          "multiplier": 0.5,
+          "n_historical": 14,
+          "expected_pnl": 1622.66,
+          "win_rate": 0.5,
+          "payoff": 13.645
+        },
+        "Scalping RSI+VWMA (default)||MAX PainX 1000||STRONG_TREND_DOWN||ASIAN": {
+          "multiplier": 0.5,
+          "n_historical": 17,
+          "expected_pnl": 272.97,
+          "win_rate": 0.588,
+          "payoff": 0.763
+        },
+        "Scalping DMI+MACD (default)||TrendX 600||STRONG_TREND_DOWN||ASIAN": {
+          "multiplier": 0.5,
+          "n_historical": 70,
+          "expected_pnl": 552.47,
+          "win_rate": 0.529,
+          "payoff": 0.941
+        }
+      }
+    }
+  },
+  "cell_count": 3,
+  "expected_pnl_11d": 2448.1,
+  "expected_trades_11d": 101
+}

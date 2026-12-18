@@ -1,0 +1,1007 @@
+{
+  "generated_at": "2026-10-06T17:34:11.572024Z",
+  "elapsed": 47.2,
+  "n_runs": 100,
+  "runs": [
+    {
+      "instrument": "BreakX_1200_2026.01.01 \u2192 2026.01.02",
+      "strategy": "rsi_vwma",
+      "total_pnl": -41.04000000003725,
+      "n_trades": 18,
+      "win_rate": 0.4444444444444444,
+      "sharpe": -0.3175168133836883,
+      "max_dd": 83.34000000002561,
+      "avg_bars_held": 4.777777777777778
+    },
+    {
+      "instrument": "BreakX_1200_2026.01.01 \u2192 2026.01.02",
+      "strategy": "dmi_macd",
+      "total_pnl": -133.20000000004075,
+      "n_trades": 31,
+      "win_rate": 0.1935483870967742,
+      "sharpe": -0.5013440704716601,
+      "max_dd": 137.90000000002328,
+      "avg_bars_held": 3.7096774193548385
+    },
+    {
+      "instrument": "BreakX_1200_2026.01.01 \u2192 2026.01.02",
+      "strategy": "bb_macd_tm",
+      "total_pnl": -95.25999999998021,
+      "n_trades": 7,
+      "win_rate": 0.0,
+      "sharpe": -6.714645993299863,
+      "max_dd": 95.25999999998021,
+      "avg_bars_held": 4.428571428571429
+    },
+    {
+      "instrument": "BreakX_1200_2026.01.01 \u2192 2026.01.02",
+      "strategy": "hma_stoch",
+      "total_pnl": -91.88000000000466,
+      "n_trades": 20,
+      "win_rate": 0.3,
+      "sharpe": -0.3981867392681125,
+      "max_dd": 111.34000000001106,
+      "avg_bars_held": 4.6
+    },
+    {
+      "instrument": "BreakX_1200_2026.01.01 \u2192 2026.01.02",
+      "strategy": "vwap_stochrsi",
+      "total_pnl": 0.0,
+      "n_trades": 0,
+      "win_rate": 0.0,
+      "sharpe": 0.0,
+      "max_dd": 0.0,
+      "avg_bars_held": 0.0
+    },
+    {
+      "instrument": "BreakX_1200_2026.01.01 \u2192 2026.01.02",
+      "strategy": "aroon_rsi_sma",
+      "total_pnl": 18.89999999999418,
+      "n_trades": 3,
+      "win_rate": 0.6666666666666666,
+      "sharpe": 0.33587572106258107,
+      "max_dd": 9.700000000011642,
+      "avg_bars_held": 5.666666666666667
+    },
+    {
+      "instrument": "BreakX_1200_2026.01.01 \u2192 2026.01.02",
+      "strategy": "pmax_nsm",
+      "total_pnl": -21.339999999967404,
+      "n_trades": 29,
+      "win_rate": 0.3793103448275862,
+      "sharpe": -0.2520325803415987,
+      "max_dd": 57.44000000000233,
+      "avg_bars_held": 4.275862068965517
+    },
+    {
+      "instrument": "BreakX_1200_2026.01.01 \u2192 2026.01.02",
+      "strategy": "vwma_sott",
+      "total_pnl": -29.24000000000524,
+      "n_trades": 33,
+      "win_rate": 0.3939393939393939,
+      "sharpe": -0.18374873707535702,
+      "max_dd": 155.2800000000134,
+      "avg_bars_held": 4.090909090909091
+    },
+    {
+      "instrument": "BreakX_1200_2026.01.01 \u2192 2026.01.02",
+      "strategy": "trend_following",
+      "total_pnl": -207.32000000005064,
+      "n_trades": 108,
+      "win_rate": 0.19444444444444445,
+      "sharpe": -0.23041827962650055,
+      "max_dd": 255.34000000005472,
+      "avg_bars_held": 2.638888888888889
+    },
+    {
+      "instrument": "BreakX_1200_2026.01.01 \u2192 2026.01.02",
+      "strategy": "trend_adx",
+      "total_pnl": -36.07000000003609,
+      "n_trades": 19,
+      "win_rate": 0.3157894736842105,
+      "sharpe": -0.18451625392350096,
+      "max_dd": 92.95000000004075,
+      "avg_bars_held": 3.6315789473684212
+    },
+    {
+      "instrument": "BreakX_1200_2026.01.01 \u2192 2026.03.02",
+      "strategy": "rsi_vwma",
+      "total_pnl": -2747.2200000002485,
+      "n_trades": 1170,
+      "win_rate": 0.5564102564102564,
+      "sharpe": -0.2026475334391536,
+      "max_dd": 3068.470000000263,
+      "avg_bars_held": 4.584615384615384
+    },
+    {
+      "instrument": "BreakX_1200_2026.01.01 \u2192 2026.03.02",
+      "strategy": "dmi_macd",
+      "total_pnl": -5970.369999999457,
+      "n_trades": 1920,
+      "win_rate": 0.25,
+      "sharpe": -0.26097297579445927,
+      "max_dd": 6122.709999999366,
+      "avg_bars_held": 3.840625
+    },
+    {
+      "instrument": "BreakX_1200_2026.01.01 \u2192 2026.03.02",
+      "strategy": "bb_macd_tm",
+      "total_pnl": -2654.7199999997683,
+      "n_trades": 497,
+      "win_rate": 0.26961770623742454,
+      "sharpe": -0.3160703891943822,
+      "max_dd": 2780.919999999707,
+      "avg_bars_held": 4.422535211267606
+    },
+    {
+      "instrument": "BreakX_1200_2026.01.01 \u2192 2026.03.02",
+      "strategy": "hma_stoch",
+      "total_pnl": -3819.2999999997264,
+      "n_trades": 1186,
+      "win_rate": 0.30354131534569984,
+      "sharpe": -0.2433729635753312,
+      "max_dd": 3918.5799999997107,
+      "avg_bars_held": 4.60370994940978
+    },
+    {
+      "instrument": "BreakX_1200_2026.01.01 \u2192 2026.03.02",
+      "strategy": "vwap_stochrsi",
+      "total_pnl": 74.09999999996217,
+      "n_trades": 11,
+      "win_rate": 0.6363636363636364,
+      "sharpe": 0.15445705807595098,
+      "max_dd": 76.32000000000698,
+      "avg_bars_held": 5.909090909090909
+    },
+    {
+      "instrument": "BreakX_1200_2026.01.01 \u2192 2026.03.02",
+      "strategy": "aroon_rsi_sma",
+      "total_pnl": -528.0200000000623,
+      "n_trades": 160,
+      "win_rate": 0.64375,
+      "sharpe": -0.1954980113234295,
+      "max_dd": 550.5200000000623,
+      "avg_bars_held": 6.35625
+    },
+    {
+      "instrument": "BreakX_1200_2026.01.01 \u2192 2026.03.02",
+      "strategy": "pmax_nsm",
+      "total_pnl": -5110.99999999952,
+      "n_trades": 1715,
+      "win_rate": 0.33644314868804664,
+      "sharpe": -0.24332434915763715,
+      "max_dd": 5313.139999999403,
+      "avg_bars_held": 4.107288629737609
+    },
+    {
+      "instrument": "BreakX_1200_2026.01.01 \u2192 2026.03.02",
+      "strategy": "vwma_sott",
+      "total_pnl": -6247.340000000084,
+      "n_trades": 2083,
+      "win_rate": 0.48055688910225636,
+      "sharpe": -0.22798859164843713,
+      "max_dd": 6431.900000000271,
+      "avg_bars_held": 4.523763802208354
+    },
+    {
+      "instrument": "BreakX_1200_2026.01.01 \u2192 2026.03.02",
+      "strategy": "trend_following",
+      "total_pnl": -16048.51999999951,
+      "n_trades": 5836,
+      "win_rate": 0.16192597669636738,
+      "sharpe": -0.2708932627431516,
+      "max_dd": 16073.459999999497,
+      "avg_bars_held": 2.789239204934887
+    },
+    {
+      "instrument": "BreakX_1200_2026.01.01 \u2192 2026.03.02",
+      "strategy": "trend_adx",
+      "total_pnl": -3884.199999999997,
+      "n_trades": 1194,
+      "win_rate": 0.3685092127303183,
+      "sharpe": -0.2229425422909036,
+      "max_dd": 4024.0400000000664,
+      "avg_bars_held": 4.536013400335008
+    },
+    {
+      "instrument": "BreakX_600_2026.01.01 \u2192 2026.01.02",
+      "strategy": "rsi_vwma",
+      "total_pnl": -28.34000000001106,
+      "n_trades": 8,
+      "win_rate": 0.375,
+      "sharpe": -0.1934348690905045,
+      "max_dd": 102.68000000000757,
+      "avg_bars_held": 3.125
+    },
+    {
+      "instrument": "BreakX_600_2026.01.01 \u2192 2026.01.02",
+      "strategy": "dmi_macd",
+      "total_pnl": 173.83999999998196,
+      "n_trades": 45,
+      "win_rate": 0.5111111111111111,
+      "sharpe": 0.03685910288779735,
+      "max_dd": 192.81999999999243,
+      "avg_bars_held": 4.2
+    },
+    {
+      "instrument": "BreakX_600_2026.01.01 \u2192 2026.01.02",
+      "strategy": "bb_macd_tm",
+      "total_pnl": 102.18000000000757,
+      "n_trades": 6,
+      "win_rate": 0.8333333333333334,
+      "sharpe": 0.6139472852578949,
+      "max_dd": 38.31999999999243,
+      "avg_bars_held": 4.5
+    },
+    {
+      "instrument": "BreakX_600_2026.01.01 \u2192 2026.01.02",
+      "strategy": "hma_stoch",
+      "total_pnl": -201.78000000005704,
+      "n_trades": 37,
+      "win_rate": 0.2702702702702703,
+      "sharpe": -0.2044546997264035,
+      "max_dd": 218.0800000000163,
+      "avg_bars_held": 3.6486486486486487
+    },
+    {
+      "instrument": "BreakX_600_2026.01.01 \u2192 2026.01.02",
+      "strategy": "vwap_stochrsi",
+      "total_pnl": 0.0,
+      "n_trades": 0,
+      "win_rate": 0.0,
+      "sharpe": 0.0,
+      "max_dd": 0.0,
+      "avg_bars_held": 0.0
+    },
+    {
+      "instrument": "BreakX_600_2026.01.01 \u2192 2026.01.02",
+      "strategy": "aroon_rsi_sma",
+      "total_pnl": 129.70000000001164,
+      "n_trades": 12,
+      "win_rate": 0.75,
+      "sharpe": 0.27412452688005234,
+      "max_dd": 53.0,
+      "avg_bars_held": 4.5
+    },
+    {
+      "instrument": "BreakX_600_2026.01.01 \u2192 2026.01.02",
+      "strategy": "pmax_nsm",
+      "total_pnl": -28.44000000001688,
+      "n_trades": 29,
+      "win_rate": 0.4827586206896552,
+      "sharpe": -0.08689371960157884,
+      "max_dd": 195.60000000000582,
+      "avg_bars_held": 3.7586206896551726
+    },
+    {
+      "instrument": "BreakX_600_2026.01.01 \u2192 2026.01.02",
+      "strategy": "vwma_sott",
+      "total_pnl": -112.77999999996973,
+      "n_trades": 47,
+      "win_rate": 0.48936170212765956,
+      "sharpe": -0.1405433347432026,
+      "max_dd": 262.4799999999814,
+      "avg_bars_held": 3.9361702127659575
+    },
+    {
+      "instrument": "BreakX_600_2026.01.01 \u2192 2026.01.02",
+      "strategy": "trend_following",
+      "total_pnl": 101.38000000009197,
+      "n_trades": 89,
+      "win_rate": 0.7752808988764045,
+      "sharpe": -0.0528179510796489,
+      "max_dd": 254.13999999989755,
+      "avg_bars_held": 3.1123595505617976
+    },
+    {
+      "instrument": "BreakX_600_2026.01.01 \u2192 2026.01.02",
+      "strategy": "trend_adx",
+      "total_pnl": -63.49999999998545,
+      "n_trades": 15,
+      "win_rate": 0.6,
+      "sharpe": -0.16704347394191082,
+      "max_dd": 215.56000000001222,
+      "avg_bars_held": 4.4
+    },
+    {
+      "instrument": "BreakX_600_2026.01.01 \u2192 2026.03.02",
+      "strategy": "rsi_vwma",
+      "total_pnl": -4373.519999999786,
+      "n_trades": 1256,
+      "win_rate": 0.5047770700636943,
+      "sharpe": -0.15726995208843317,
+      "max_dd": 4472.1599999998,
+      "avg_bars_held": 3.7070063694267517
+    },
+    {
+      "instrument": "BreakX_600_2026.01.01 \u2192 2026.03.02",
+      "strategy": "dmi_macd",
+      "total_pnl": -8216.409999999974,
+      "n_trades": 2545,
+      "win_rate": 0.46954813359528486,
+      "sharpe": -0.14741555351060512,
+      "max_dd": 8824.589999999967,
+      "avg_bars_held": 3.59803536345776
+    },
+    {
+      "instrument": "BreakX_600_2026.01.01 \u2192 2026.03.02",
+      "strategy": "bb_macd_tm",
+      "total_pnl": -1479.3900000001158,
+      "n_trades": 341,
+      "win_rate": 0.5161290322580645,
+      "sharpe": -0.16755448024305625,
+      "max_dd": 1697.1500000001397,
+      "avg_bars_held": 4.263929618768328
+    },
+    {
+      "instrument": "BreakX_600_2026.01.01 \u2192 2026.03.02",
+      "strategy": "hma_stoch",
+      "total_pnl": -10439.770000000164,
+      "n_trades": 2283,
+      "win_rate": 0.31844064826982044,
+      "sharpe": -0.18397950177515174,
+      "max_dd": 10571.35000000018,
+      "avg_bars_held": 3.594831362242663
+    },
+    {
+      "instrument": "BreakX_600_2026.01.01 \u2192 2026.03.02",
+      "strategy": "vwap_stochrsi",
+      "total_pnl": 99.43999999998778,
+      "n_trades": 4,
+      "win_rate": 1.0,
+      "sharpe": 1.4004672961211901,
+      "max_dd": 17.680000000007567,
+      "avg_bars_held": 4.5
+    },
+    {
+      "instrument": "BreakX_600_2026.01.01 \u2192 2026.03.02",
+      "strategy": "aroon_rsi_sma",
+      "total_pnl": -2419.7500000002037,
+      "n_trades": 657,
+      "win_rate": 0.6012176560121766,
+      "sharpe": -0.14616828895913636,
+      "max_dd": 2981.57000000024,
+      "avg_bars_held": 4.371385083713851
+    },
+    {
+      "instrument": "BreakX_600_2026.01.01 \u2192 2026.03.02",
+      "strategy": "pmax_nsm",
+      "total_pnl": -9350.99000000002,
+      "n_trades": 1978,
+      "win_rate": 0.4929221435793731,
+      "sharpe": -0.17869118306743384,
+      "max_dd": 10018.969999999972,
+      "avg_bars_held": 4.03690596562184
+    },
+    {
+      "instrument": "BreakX_600_2026.01.01 \u2192 2026.03.02",
+      "strategy": "vwma_sott",
+      "total_pnl": -6565.400000000242,
+      "n_trades": 2473,
+      "win_rate": 0.5673271330367974,
+      "sharpe": -0.12352247022317928,
+      "max_dd": 6818.240000000296,
+      "avg_bars_held": 4.436312171451678
+    },
+    {
+      "instrument": "BreakX_600_2026.01.01 \u2192 2026.03.02",
+      "strategy": "trend_following",
+      "total_pnl": -16508.210000000137,
+      "n_trades": 4944,
+      "win_rate": 0.7309870550161812,
+      "sharpe": -0.16626175744934932,
+      "max_dd": 17137.850000000268,
+      "avg_bars_held": 3.027710355987055
+    },
+    {
+      "instrument": "BreakX_600_2026.01.01 \u2192 2026.03.02",
+      "strategy": "trend_adx",
+      "total_pnl": -3890.9600000005157,
+      "n_trades": 962,
+      "win_rate": 0.5873180873180873,
+      "sharpe": -0.1466132153144859,
+      "max_dd": 4040.760000000533,
+      "avg_bars_held": 4.492723492723493
+    },
+    {
+      "instrument": "FlipX_1_2026.01.01 \u2192 2026.01.02",
+      "strategy": "rsi_vwma",
+      "total_pnl": -230.0,
+      "n_trades": 24,
+      "win_rate": 0.20833333333333334,
+      "sharpe": -0.48897552119574644,
+      "max_dd": 293.0,
+      "avg_bars_held": 3.5416666666666665
+    },
+    {
+      "instrument": "FlipX_1_2026.01.01 \u2192 2026.01.02",
+      "strategy": "dmi_macd",
+      "total_pnl": -280.0,
+      "n_trades": 44,
+      "win_rate": 0.3181818181818182,
+      "sharpe": -0.23650182259951788,
+      "max_dd": 563.5,
+      "avg_bars_held": 7.068181818181818
+    },
+    {
+      "instrument": "FlipX_1_2026.01.01 \u2192 2026.01.02",
+      "strategy": "bb_macd_tm",
+      "total_pnl": -58.5,
+      "n_trades": 5,
+      "win_rate": 0.2,
+      "sharpe": -1.140625,
+      "max_dd": 61.5,
+      "avg_bars_held": 5.8
+    },
+    {
+      "instrument": "FlipX_1_2026.01.01 \u2192 2026.01.02",
+      "strategy": "hma_stoch",
+      "total_pnl": -149.5,
+      "n_trades": 27,
+      "win_rate": 0.2222222222222222,
+      "sharpe": -0.25020848115650557,
+      "max_dd": 219.5,
+      "avg_bars_held": 4.592592592592593
+    },
+    {
+      "instrument": "FlipX_1_2026.01.01 \u2192 2026.01.02",
+      "strategy": "vwap_stochrsi",
+      "total_pnl": 0.0,
+      "n_trades": 0,
+      "win_rate": 0.0,
+      "sharpe": 0.0,
+      "max_dd": 0.0,
+      "avg_bars_held": 0.0
+    },
+    {
+      "instrument": "FlipX_1_2026.01.01 \u2192 2026.01.02",
+      "strategy": "aroon_rsi_sma",
+      "total_pnl": -315.5,
+      "n_trades": 15,
+      "win_rate": 0.13333333333333333,
+      "sharpe": -0.9252746919178481,
+      "max_dd": 392.0,
+      "avg_bars_held": 3.4
+    },
+    {
+      "instrument": "FlipX_1_2026.01.01 \u2192 2026.01.02",
+      "strategy": "pmax_nsm",
+      "total_pnl": -274.5,
+      "n_trades": 37,
+      "win_rate": 0.2702702702702703,
+      "sharpe": -0.246384880033914,
+      "max_dd": 575.0,
+      "avg_bars_held": 5.216216216216216
+    },
+    {
+      "instrument": "FlipX_1_2026.01.01 \u2192 2026.01.02",
+      "strategy": "vwma_sott",
+      "total_pnl": -532.5,
+      "n_trades": 49,
+      "win_rate": 0.20408163265306123,
+      "sharpe": -0.4252543496965533,
+      "max_dd": 741.5,
+      "avg_bars_held": 5.183673469387755
+    },
+    {
+      "instrument": "FlipX_1_2026.01.01 \u2192 2026.01.02",
+      "strategy": "trend_following",
+      "total_pnl": -384.0,
+      "n_trades": 36,
+      "win_rate": 0.3055555555555556,
+      "sharpe": -0.3072667108769565,
+      "max_dd": 546.5,
+      "avg_bars_held": 9.38888888888889
+    },
+    {
+      "instrument": "FlipX_1_2026.01.01 \u2192 2026.01.02",
+      "strategy": "trend_adx",
+      "total_pnl": -298.5,
+      "n_trades": 13,
+      "win_rate": 0.23076923076923078,
+      "sharpe": -0.7070830605604363,
+      "max_dd": 333.5,
+      "avg_bars_held": 9.461538461538462
+    },
+    {
+      "instrument": "FlipX_2_2026.01.01 \u2192 2026.01.02",
+      "strategy": "rsi_vwma",
+      "total_pnl": -141.0,
+      "n_trades": 48,
+      "win_rate": 0.2916666666666667,
+      "sharpe": -0.1302863482071846,
+      "max_dd": 255.0,
+      "avg_bars_held": 3.3958333333333335
+    },
+    {
+      "instrument": "FlipX_2_2026.01.01 \u2192 2026.01.02",
+      "strategy": "dmi_macd",
+      "total_pnl": 141.0,
+      "n_trades": 40,
+      "win_rate": 0.425,
+      "sharpe": 0.02100048301666414,
+      "max_dd": 403.0,
+      "avg_bars_held": 7.35
+    },
+    {
+      "instrument": "FlipX_2_2026.01.01 \u2192 2026.01.02",
+      "strategy": "bb_macd_tm",
+      "total_pnl": -147.5,
+      "n_trades": 3,
+      "win_rate": 0.0,
+      "sharpe": -13.700193885489357,
+      "max_dd": 147.5,
+      "avg_bars_held": 3.0
+    },
+    {
+      "instrument": "FlipX_2_2026.01.01 \u2192 2026.01.02",
+      "strategy": "hma_stoch",
+      "total_pnl": -65.5,
+      "n_trades": 29,
+      "win_rate": 0.2413793103448276,
+      "sharpe": -0.08050043963671574,
+      "max_dd": 319.0,
+      "avg_bars_held": 4.758620689655173
+    },
+    {
+      "instrument": "FlipX_2_2026.01.01 \u2192 2026.01.02",
+      "strategy": "vwap_stochrsi",
+      "total_pnl": 0.0,
+      "n_trades": 0,
+      "win_rate": 0.0,
+      "sharpe": 0.0,
+      "max_dd": 0.0,
+      "avg_bars_held": 0.0
+    },
+    {
+      "instrument": "FlipX_2_2026.01.01 \u2192 2026.01.02",
+      "strategy": "aroon_rsi_sma",
+      "total_pnl": -19.5,
+      "n_trades": 19,
+      "win_rate": 0.3157894736842105,
+      "sharpe": -0.05862046973710486,
+      "max_dd": 239.5,
+      "avg_bars_held": 4.2105263157894735
+    },
+    {
+      "instrument": "FlipX_2_2026.01.01 \u2192 2026.01.02",
+      "strategy": "pmax_nsm",
+      "total_pnl": 497.5,
+      "n_trades": 37,
+      "win_rate": 0.4594594594594595,
+      "sharpe": 0.18566923724645232,
+      "max_dd": 372.5,
+      "avg_bars_held": 5.4324324324324325
+    },
+    {
+      "instrument": "FlipX_2_2026.01.01 \u2192 2026.01.02",
+      "strategy": "vwma_sott",
+      "total_pnl": -1052.0,
+      "n_trades": 52,
+      "win_rate": 0.17307692307692307,
+      "sharpe": -0.4016024988674732,
+      "max_dd": 1058.5,
+      "avg_bars_held": 5.153846153846154
+    },
+    {
+      "instrument": "FlipX_2_2026.01.01 \u2192 2026.01.02",
+      "strategy": "trend_following",
+      "total_pnl": 99.5,
+      "n_trades": 49,
+      "win_rate": 0.42857142857142855,
+      "sharpe": -0.00596635645231698,
+      "max_dd": 757.5,
+      "avg_bars_held": 8.571428571428571
+    },
+    {
+      "instrument": "FlipX_2_2026.01.01 \u2192 2026.01.02",
+      "strategy": "trend_adx",
+      "total_pnl": -161.5,
+      "n_trades": 15,
+      "win_rate": 0.4,
+      "sharpe": -0.18813082764450217,
+      "max_dd": 332.5,
+      "avg_bars_held": 5.466666666666667
+    },
+    {
+      "instrument": "GainX_400_2026.01.01 \u2192 2026.01.02",
+      "strategy": "rsi_vwma",
+      "total_pnl": 360.22000000000116,
+      "n_trades": 29,
+      "win_rate": 0.3793103448275862,
+      "sharpe": 0.20728475568365204,
+      "max_dd": 140.1599999999744,
+      "avg_bars_held": 3.1724137931034484
+    },
+    {
+      "instrument": "GainX_400_2026.01.01 \u2192 2026.01.02",
+      "strategy": "dmi_macd",
+      "total_pnl": -222.90000000002328,
+      "n_trades": 54,
+      "win_rate": 0.24074074074074073,
+      "sharpe": -0.15835218718295715,
+      "max_dd": 374.7600000000093,
+      "avg_bars_held": 3.425925925925926
+    },
+    {
+      "instrument": "GainX_400_2026.01.01 \u2192 2026.01.02",
+      "strategy": "bb_macd_tm",
+      "total_pnl": -136.68000000000757,
+      "n_trades": 7,
+      "win_rate": 0.14285714285714285,
+      "sharpe": -0.9932999561774547,
+      "max_dd": 136.68000000000757,
+      "avg_bars_held": 3.857142857142857
+    },
+    {
+      "instrument": "GainX_400_2026.01.01 \u2192 2026.01.02",
+      "strategy": "hma_stoch",
+      "total_pnl": -564.4800000001123,
+      "n_trades": 61,
+      "win_rate": 0.13114754098360656,
+      "sharpe": -0.32294599911488364,
+      "max_dd": 634.3800000000774,
+      "avg_bars_held": 2.7540983606557377
+    },
+    {
+      "instrument": "GainX_400_2026.01.01 \u2192 2026.01.02",
+      "strategy": "vwap_stochrsi",
+      "total_pnl": 0.0,
+      "n_trades": 0,
+      "win_rate": 0.0,
+      "sharpe": 0.0,
+      "max_dd": 0.0,
+      "avg_bars_held": 0.0
+    },
+    {
+      "instrument": "GainX_400_2026.01.01 \u2192 2026.01.02",
+      "strategy": "aroon_rsi_sma",
+      "total_pnl": -236.29999999998836,
+      "n_trades": 18,
+      "win_rate": 0.1111111111111111,
+      "sharpe": -0.552460761162114,
+      "max_dd": 271.91999999996915,
+      "avg_bars_held": 2.9444444444444446
+    },
+    {
+      "instrument": "GainX_400_2026.01.01 \u2192 2026.01.02",
+      "strategy": "pmax_nsm",
+      "total_pnl": 347.09999999996217,
+      "n_trades": 32,
+      "win_rate": 0.34375,
+      "sharpe": 0.1554362619592834,
+      "max_dd": 193.90000000000873,
+      "avg_bars_held": 3.46875
+    },
+    {
+      "instrument": "GainX_400_2026.01.01 \u2192 2026.01.02",
+      "strategy": "vwma_sott",
+      "total_pnl": -19.559999999939464,
+      "n_trades": 37,
+      "win_rate": 0.24324324324324326,
+      "sharpe": -0.07251105516047958,
+      "max_dd": 213.27999999999884,
+      "avg_bars_held": 3.324324324324324
+    },
+    {
+      "instrument": "GainX_400_2026.01.01 \u2192 2026.01.02",
+      "strategy": "trend_following",
+      "total_pnl": 34.18000000000757,
+      "n_trades": 50,
+      "win_rate": 0.36,
+      "sharpe": -0.03805648365324599,
+      "max_dd": 252.50000000001455,
+      "avg_bars_held": 5.68
+    },
+    {
+      "instrument": "GainX_400_2026.01.01 \u2192 2026.01.02",
+      "strategy": "trend_adx",
+      "total_pnl": 151.47999999995227,
+      "n_trades": 13,
+      "win_rate": 0.38461538461538464,
+      "sharpe": 0.16419350707614688,
+      "max_dd": 128.80000000004657,
+      "avg_bars_held": 5.538461538461538
+    },
+    {
+      "instrument": "GainX_999_2026.01.01 \u2192 2026.01.02",
+      "strategy": "rsi_vwma",
+      "total_pnl": -344.7800000000134,
+      "n_trades": 28,
+      "win_rate": 0.14285714285714285,
+      "sharpe": -0.4632601957586233,
+      "max_dd": 344.7800000000134,
+      "avg_bars_held": 4.392857142857143
+    },
+    {
+      "instrument": "GainX_999_2026.01.01 \u2192 2026.01.02",
+      "strategy": "dmi_macd",
+      "total_pnl": -162.60000000004948,
+      "n_trades": 34,
+      "win_rate": 0.14705882352941177,
+      "sharpe": -0.18375853196940156,
+      "max_dd": 279.1400000000431,
+      "avg_bars_held": 3.588235294117647
+    },
+    {
+      "instrument": "GainX_999_2026.01.01 \u2192 2026.01.02",
+      "strategy": "bb_macd_tm",
+      "total_pnl": -78.67999999997846,
+      "n_trades": 7,
+      "win_rate": 0.14285714285714285,
+      "sharpe": -0.4889091885297026,
+      "max_dd": 134.99999999998545,
+      "avg_bars_held": 4.0
+    },
+    {
+      "instrument": "GainX_999_2026.01.01 \u2192 2026.01.02",
+      "strategy": "hma_stoch",
+      "total_pnl": -261.68000000000757,
+      "n_trades": 40,
+      "win_rate": 0.15,
+      "sharpe": -0.26771320065085263,
+      "max_dd": 318.40000000003783,
+      "avg_bars_held": 3.5
+    },
+    {
+      "instrument": "GainX_999_2026.01.01 \u2192 2026.01.02",
+      "strategy": "vwap_stochrsi",
+      "total_pnl": 0.0,
+      "n_trades": 0,
+      "win_rate": 0.0,
+      "sharpe": 0.0,
+      "max_dd": 0.0,
+      "avg_bars_held": 0.0
+    },
+    {
+      "instrument": "GainX_999_2026.01.01 \u2192 2026.01.02",
+      "strategy": "aroon_rsi_sma",
+      "total_pnl": -168.99999999995634,
+      "n_trades": 10,
+      "win_rate": 0.0,
+      "sharpe": -802466724208.9698,
+      "max_dd": 168.99999999995634,
+      "avg_bars_held": 3.0
+    },
+    {
+      "instrument": "GainX_999_2026.01.01 \u2192 2026.01.02",
+      "strategy": "pmax_nsm",
+      "total_pnl": -648.4200000000128,
+      "n_trades": 49,
+      "win_rate": 0.10204081632653061,
+      "sharpe": -0.5418528161113867,
+      "max_dd": 687.8400000000256,
+      "avg_bars_held": 3.938775510204082
+    },
+    {
+      "instrument": "GainX_999_2026.01.01 \u2192 2026.01.02",
+      "strategy": "vwma_sott",
+      "total_pnl": -567.3199999999342,
+      "n_trades": 43,
+      "win_rate": 0.11627906976744186,
+      "sharpe": -0.6495415352635903,
+      "max_dd": 567.3199999999342,
+      "avg_bars_held": 3.813953488372093
+    },
+    {
+      "instrument": "GainX_999_2026.01.01 \u2192 2026.01.02",
+      "strategy": "trend_following",
+      "total_pnl": -299.3399999999965,
+      "n_trades": 47,
+      "win_rate": 0.23404255319148937,
+      "sharpe": -0.20953791988043113,
+      "max_dd": 511.8000000000029,
+      "avg_bars_held": 5.0
+    },
+    {
+      "instrument": "GainX_999_2026.01.01 \u2192 2026.01.02",
+      "strategy": "trend_adx",
+      "total_pnl": -117.37999999997555,
+      "n_trades": 23,
+      "win_rate": 0.21739130434782608,
+      "sharpe": -0.20029726582045657,
+      "max_dd": 269.8999999999651,
+      "avg_bars_held": 4.173913043478261
+    },
+    {
+      "instrument": "GainX_999_2026.01.01 \u2192 2026.03.02",
+      "strategy": "rsi_vwma",
+      "total_pnl": -6261.029999999504,
+      "n_trades": 1676,
+      "win_rate": 0.20047732696897375,
+      "sharpe": -0.1588344424523734,
+      "max_dd": 6865.529999999751,
+      "avg_bars_held": 3.785202863961814
+    },
+    {
+      "instrument": "GainX_999_2026.01.01 \u2192 2026.03.02",
+      "strategy": "dmi_macd",
+      "total_pnl": -3776.970000000103,
+      "n_trades": 2032,
+      "win_rate": 0.22440944881889763,
+      "sharpe": -0.1023338778150804,
+      "max_dd": 4936.400000000387,
+      "avg_bars_held": 3.8961614173228347
+    },
+    {
+      "instrument": "GainX_999_2026.01.01 \u2192 2026.03.02",
+      "strategy": "bb_macd_tm",
+      "total_pnl": -588.910000000149,
+      "n_trades": 396,
+      "win_rate": 0.23232323232323232,
+      "sharpe": -0.0888890173140603,
+      "max_dd": 946.2400000000198,
+      "avg_bars_held": 4.143939393939394
+    },
+    {
+      "instrument": "GainX_999_2026.01.01 \u2192 2026.03.02",
+      "strategy": "hma_stoch",
+      "total_pnl": -7212.849999999875,
+      "n_trades": 2374,
+      "win_rate": 0.19250210614995789,
+      "sharpe": -0.14148668866120337,
+      "max_dd": 7416.300000000134,
+      "avg_bars_held": 3.4827295703454086
+    },
+    {
+      "instrument": "GainX_999_2026.01.01 \u2192 2026.03.02",
+      "strategy": "vwap_stochrsi",
+      "total_pnl": -314.0399999999354,
+      "n_trades": 22,
+      "win_rate": 0.09090909090909091,
+      "sharpe": -0.5319735194512166,
+      "max_dd": 424.6199999999226,
+      "avg_bars_held": 4.5
+    },
+    {
+      "instrument": "GainX_999_2026.01.01 \u2192 2026.03.02",
+      "strategy": "aroon_rsi_sma",
+      "total_pnl": -2162.0899999997346,
+      "n_trades": 509,
+      "win_rate": 0.14145383104125736,
+      "sharpe": -0.19880080628305805,
+      "max_dd": 2358.58999999972,
+      "avg_bars_held": 2.8408644400785854
+    },
+    {
+      "instrument": "GainX_999_2026.01.01 \u2192 2026.03.02",
+      "strategy": "pmax_nsm",
+      "total_pnl": -6696.270000000426,
+      "n_trades": 2394,
+      "win_rate": 0.2096908939014202,
+      "sharpe": -0.13142333805331197,
+      "max_dd": 7462.820000000487,
+      "avg_bars_held": 3.730576441102757
+    },
+    {
+      "instrument": "GainX_999_2026.01.01 \u2192 2026.03.02",
+      "strategy": "vwma_sott",
+      "total_pnl": -6869.890000000072,
+      "n_trades": 2478,
+      "win_rate": 0.2062146892655367,
+      "sharpe": -0.12800403229451826,
+      "max_dd": 7200.090000000084,
+      "avg_bars_held": 3.824858757062147
+    },
+    {
+      "instrument": "GainX_999_2026.01.01 \u2192 2026.03.02",
+      "strategy": "trend_following",
+      "total_pnl": -6106.05999999959,
+      "n_trades": 2532,
+      "win_rate": 0.2725118483412322,
+      "sharpe": -0.0985529614292202,
+      "max_dd": 6968.0799999996525,
+      "avg_bars_held": 5.503159557661927
+    },
+    {
+      "instrument": "GainX_999_2026.01.01 \u2192 2026.03.02",
+      "strategy": "trend_adx",
+      "total_pnl": -1505.2599999989907,
+      "n_trades": 1345,
+      "win_rate": 0.2483271375464684,
+      "sharpe": -0.07983254806797159,
+      "max_dd": 2850.2299999996612,
+      "avg_bars_held": 4.327881040892193
+    },
+    {
+      "instrument": "PainX_600_2026.01.01 \u2192 2026.01.02",
+      "strategy": "rsi_vwma",
+      "total_pnl": -103.77999999999884,
+      "n_trades": 14,
+      "win_rate": 0.5714285714285714,
+      "sharpe": -0.307027239806431,
+      "max_dd": 242.7599999999802,
+      "avg_bars_held": 3.2142857142857144
+    },
+    {
+      "instrument": "PainX_600_2026.01.01 \u2192 2026.01.02",
+      "strategy": "dmi_macd",
+      "total_pnl": -690.2599999999948,
+      "n_trades": 51,
+      "win_rate": 0.6274509803921569,
+      "sharpe": -0.34023509775504346,
+      "max_dd": 779.1999999999971,
+      "avg_bars_held": 3.843137254901961
+    },
+    {
+      "instrument": "PainX_600_2026.01.01 \u2192 2026.01.02",
+      "strategy": "bb_macd_tm",
+      "total_pnl": -67.38000000000466,
+      "n_trades": 2,
+      "win_rate": 0.5,
+      "sharpe": -0.6557347345533756,
+      "max_dd": 91.88000000000466,
+      "avg_bars_held": 3.0
+    },
+    {
+      "instrument": "PainX_600_2026.01.01 \u2192 2026.01.02",
+      "strategy": "hma_stoch",
+      "total_pnl": -7.399999999979627,
+      "n_trades": 7,
+      "win_rate": 0.5714285714285714,
+      "sharpe": -0.09434458781168056,
+      "max_dd": 99.97999999999593,
+      "avg_bars_held": 4.428571428571429
+    },
+    {
+      "instrument": "PainX_600_2026.01.01 \u2192 2026.01.02",
+      "strategy": "vwap_stochrsi",
+      "total_pnl": 0.0,
+      "n_trades": 0,
+      "win_rate": 0.0,
+      "sharpe": 0.0,
+      "max_dd": 0.0,
+      "avg_bars_held": 0.0
+    },
+    {
+      "instrument": "PainX_600_2026.01.01 \u2192 2026.01.02",
+      "strategy": "aroon_rsi_sma",
+      "total_pnl": 0.0,
+      "n_trades": 0,
+      "win_rate": 0.0,
+      "sharpe": 0.0,
+      "max_dd": 0.0,
+      "avg_bars_held": 0.0
+    },
+    {
+      "instrument": "PainX_600_2026.01.01 \u2192 2026.01.02",
+      "strategy": "pmax_nsm",
+      "total_pnl": -235.9500000000844,
+      "n_trades": 30,
+      "win_rate": 0.6333333333333333,
+      "sharpe": -0.2382315715670459,
+      "max_dd": 426.90000000006694,
+      "avg_bars_held": 3.5
+    },
+    {
+      "instrument": "PainX_600_2026.01.01 \u2192 2026.01.02",
+      "strategy": "vwma_sott",
+      "total_pnl": -68.11999999995169,
+      "n_trades": 49,
+      "win_rate": 0.6938775510204082,
+      "sharpe": -0.10904680419216668,
+      "max_dd": 288.63999999995576,
+      "avg_bars_held": 3.2857142857142856
+    },
+    {
+      "instrument": "PainX_600_2026.01.01 \u2192 2026.01.02",
+      "strategy": "trend_following",
+      "total_pnl": -513.7500000000873,
+      "n_trades": 102,
+      "win_rate": 0.7450980392156863,
+      "sharpe": -0.23426764000023723,
+      "max_dd": 557.3400000000838,
+      "avg_bars_held": 2.2549019607843137
+    },
+    {
+      "instrument": "PainX_600_2026.01.01 \u2192 2026.01.02",
+      "strategy": "trend_adx",
+      "total_pnl": -46.739999999976135,
+      "n_trades": 13,
+      "win_rate": 0.6923076923076923,
+      "sharpe": -0.21888835236956206,
+      "max_dd": 99.75999999999476,
+      "avg_bars_held": 2.230769230769231
+    }
+  ]
+}

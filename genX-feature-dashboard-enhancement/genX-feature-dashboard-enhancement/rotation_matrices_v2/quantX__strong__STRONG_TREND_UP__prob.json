@@ -1,0 +1,53 @@
+{
+  "generated_at": "2026-11-03T03:12:41.855293",
+  "matrix_id": "quantX__strong__STRONG_TREND_UP",
+  "engine": "quantX",
+  "description": "Strong edge cells for quantX engine \u2014 5 cells, $5,716 expected PnL",
+  "lookup_order": [
+    "L4_strategy_symbol_regime_session"
+  ],
+  "levels": {
+    "L4_strategy_symbol_regime_session": {
+      "cells": {
+        "quantX: keltner_reversion||BreakX 600||STRONG_TREND_UP||NY_AFTERNOON": {
+          "multiplier": 0.5,
+          "n_historical": 9,
+          "expected_pnl": 2183.77,
+          "win_rate": 0.667,
+          "payoff": 10.293
+        },
+        "quantX: obv_divergence||BreakX 600||STRONG_TREND_UP||NY_AFTERNOON": {
+          "multiplier": 0.5,
+          "n_historical": 10,
+          "expected_pnl": 923.28,
+          "win_rate": 0.6,
+          "payoff": 21.746
+        },
+        "quantX: bollinger_squeeze_breakout||MAX GainX 2000||STRONG_TREND_UP||ASIAN": {
+          "multiplier": 0.5,
+          "n_historical": 7,
+          "expected_pnl": 1672.64,
+          "win_rate": 0.571,
+          "payoff": 38.604
+        },
+        "quantX: kalman_trend||SFX Vol 20||STRONG_TREND_UP||LONDON": {
+          "multiplier": 0.5,
+          "n_historical": 5,
+          "expected_pnl": 279.23,
+          "win_rate": 0.6,
+          "payoff": 19.282
+        },
+        "quantX: triple_confirmation||SFX Vol 20||STRONG_TREND_UP||NY_AFTERNOON": {
+          "multiplier": 0.5,
+          "n_historical": 5,
+          "expected_pnl": 657.2,
+          "win_rate": 0.6,
+          "payoff": 654.597
+        }
+      }
+    }
+  },
+  "cell_count": 5,
+  "expected_pnl_11d": 5716.12,
+  "expected_trades_11d": 36
+}

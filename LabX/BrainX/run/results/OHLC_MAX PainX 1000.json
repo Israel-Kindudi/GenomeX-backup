@@ -1,0 +1,16 @@
+{
+  "symbol": "OHLC_MAX PainX 1000",
+  "csv": "C:\\Users\\PC\\GenomeX\\genX-feature-dashboard-enhancement\\genX-feature-dashboard-enhancement\\data\\clean\\OHLC_MAX PainX 1000_M1.csv",
+  "elapsed_s": 247.3,
+  "signals": 0,
+  "rejects": 7,
+  "skips": 0,
+  "orders_ok": 0,
+  "orders_err": 0,
+  "positions_opened": 5,
+  "positions_closed": 5,
+  "sl_moves": 0,
+  "partial_closes": 0,
+  "realized_pnl": 12947.420699999995,
+  "final_equity": 10000.0
+}

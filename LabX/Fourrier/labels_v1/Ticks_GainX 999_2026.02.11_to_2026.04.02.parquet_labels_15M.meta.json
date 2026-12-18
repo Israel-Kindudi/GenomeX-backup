@@ -1,0 +1,24 @@
+{
+  "source": "C:\\Users\\PC\\GenomeX\\LabX\\Fourrier\\ohlc_clean\\Ticks_GainX 999_2026.02.11_to_2026.04.02_15M.parquet",
+  "timeframe": "15M",
+  "rows": 4787,
+  "dna_found": false,
+  "dna_params": {
+    "hurst": 0.5,
+    "jump_intensity": 0.01,
+    "found": false
+  },
+  "label_params": {
+    "hurst": 0.5,
+    "jump_intensity": 0.01,
+    "scale": 1.0,
+    "fast_window": 21,
+    "slow_window": 55,
+    "event_z": 5.0
+  },
+  "stats": {
+    "regime_changes": 272,
+    "drops": 0,
+    "jumps": 1
+  }
+}

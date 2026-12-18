@@ -1,0 +1,13 @@
+@echo off
+REM GenX — Copy this to setup_env.bat, edit the values, then run setup_env.bat
+REM once per session (or add these to System Environment Variables).
+
+set GENX_ENGINE_TOKEN=CHANGE_ME_TO_A_LONG_RANDOM_STRING
+set GENX_ENGINE_SERVER=wss://genx.vortech.markets/ws/engine
+
+REM Optional: point at specific MT5 terminal if multiple installed
+REM set GENX_MT5_TERMINAL=C:\Program Files\MetaTrader 5\terminal64.exe
+
+echo Env set:
+echo   GENX_ENGINE_TOKEN=%GENX_ENGINE_TOKEN:~0,8%... (truncated)
+echo   GENX_ENGINE_SERVER=%GENX_ENGINE_SERVER%

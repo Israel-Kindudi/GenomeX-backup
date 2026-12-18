@@ -1,0 +1,71 @@
+{
+  "version": "2026-11-03.v2",
+  "generated_at": "2026-11-03T14:23:45",
+  "description": "Multi-matrix rotation: primary + secondary matrices can run in parallel per (engine, regime).",
+
+  "weekend_trading": {
+    "enabled": true,
+    "activation": "Set enabled=true, add Saturday/Sunday phases, and add concrete prob_file/allow_file matrix entries."
+  },
+
+  "routing": {
+    "legacy": {
+      "WEAK_TREND":        ["legacy__strong__WEAK_TREND", "legacy__weak__WEAK_TREND"],
+      "RANGING":           ["legacy__weak__RANGING"],
+      "STRONG_TREND_UP":   ["legacy__weak__STRONG_TREND_UP"],
+      "STRONG_TREND_DOWN": ["legacy__weak__STRONG_TREND_DOWN"]
+      
+    },
+    "quantX": {
+      "WEAK_TREND":        ["quantX__strong__WEAK_TREND", "quantX__weak__WEAK_TREND"],
+      "RANGING":           ["quantX__strong__RANGING", "quantX__weak__RANGING"],
+      "STRONG_TREND_UP":   ["quantX__strong__STRONG_TREND_UP"],
+      "STRONG_TREND_DOWN": ["quantX__strong__STRONG_TREND_DOWN", "quantX__weak__STRONG_TREND_DOWN"]
+       }
+  },
+
+  "day_rotation": {
+    "Monday":    ["strong", "weak"],
+    "Tuesday":   ["strong", "weak"],
+    "Wednesdayb": ["strong", "weak"],
+    "Thursday":  ["strong", "weak"],
+    "Friday":    ["strong"],
+    "Saturday":  ["strong", "weak","any"],
+    "Sunday":    ["strong", "weak"]
+  },
+
+  "matrices": {
+    "legacy__strong__WEAK_TREND": {
+      "role":         "primary",
+      "prob_file":    "legacy__strong__WEAK_TREND__prob.json",
+      "allow_file":   "legacy__strong__WEAK_TREND__allow.json",
+      "cells":        20,
+      "trades":       1024,
+      "expected_pnl": 45081.64
+    },
+    "legacy__weak__WEAK_TREND": {
+      "role":         "secondary",
+      "prob_file":    "legacy__weak__WEAK_TREND__prob.json",
+      "allow_file":   "legacy__weak__WEAK_TREND__allow.json",
+      "cells":        33,
+      "trades":       919,
+      "expected_pnl": 27875.66
+    },
+    "quantX__strong__WEAK_TREND": {
+      "role":         "primary",
+      "prob_file":    "quantX__strong__WEAK_TREND__prob.json",
+      "allow_file":   "quantX__strong__WEAK_TREND__allow.json",
+      "cells":        18,
+      "trades":       117,
+      "expected_pnl": 12480.98
+    },
+    "quantX__weak__WEAK_TREND": {
+      "role":         "secondary",
+      "prob_file":    "quantX__weak__WEAK_TREND__prob.json",
+      "allow_file":   "quantX__weak__WEAK_TREND__allow.json",
+      "cells":        29,
+      "trades":       229,
+      "expected_pnl": 12366.59
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "default_symbols": [
+    "GainX 400", "GainX 600", "GainX 800", "GainX 1200", "GainX 1800",
+    "PainX 400", "PainX 600", "PainX 800", "PainX 1200", "PainX 1800",
+    "BreakX 600", "BreakX 1200", "BreakX 1800",
+    "SwitchX 600", "SwitchX 1200", "SwitchX 1800",
+    "TrendX 600", "TrendX 1200", "TrendX 1800",
+    "FlipX 10", "FlipX 20", "FlipX 50",
+    "FX Vol 20", "FX Vol 50", "FX Vol 75", "FX Vol 99",
+    "SFX Vol 20", "SFX Vol 50", "SFX Vol 75", "SFX Vol 99",
+    "MAX GainX 1000", "MAX PainX 1000",
+    "MAX GainX 2000", "MAX PainX 2000",
+    "PlusX 1",
+    "EURUSD", "GBPUSD", "USDJPY", "AUDUSD",
+    "USDCAD", "NZDUSD", "USDCHF",
+    "EURGBP", "EURJPY", "GBPJPY",
+    "XAUUSD", "XAGUSD"
+  ],
+
+  "tiers": {
+    "default": {
+      "min_equity": 0,
+      "max_equity": 0,
+      "engine_balance": 0.0,
+      "symbols_allowed": [],
+      "max_positions": 7,
+      "description": "Single-tier mode — one engine serves all clients"
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "config": {
+    "signals": [
+      {
+        "label": "painx_rsi",
+        "weight": 0.6
+      },
+      {
+        "label": "switchx_rsi",
+        "weight": 0.2
+      },
+      {
+        "label": "breakx_adx",
+        "weight": 0.2
+      }
+    ]
+  },
+  "portfolio_sharpe": 2.7486679854560947,
+  "correlation": {
+    "painx_rsi": {
+      "painx_rsi": 1.0,
+      "switchx_rsi": -0.3151845605300111,
+      "breakx_adx": -0.18438495028155524
+    },
+    "switchx_rsi": {
+      "painx_rsi": -0.3151845605300111,
+      "switchx_rsi": 1.0,
+      "breakx_adx": -0.16159992441824417
+    },
+    "breakx_adx": {
+      "painx_rsi": -0.18438495028155524,
+      "switchx_rsi": -0.16159992441824417,
+      "breakx_adx": 1.0
+    }
+  },
+  "per_signal": {
+    "painx_rsi": {
+      "trades": 2073,
+      "total_pnl": 226583.18464285595
+    },
+    "switchx_rsi": {
+      "trades": 2546,
+      "total_pnl": 5261.464642857512
+    },
+    "breakx_adx": {
+      "trades": 1209,
+      "total_pnl": 3518.954642857096
+    }
+  }
+}

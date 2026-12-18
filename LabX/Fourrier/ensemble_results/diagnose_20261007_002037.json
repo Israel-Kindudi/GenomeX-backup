@@ -1,0 +1,18 @@
+{
+  "generated_at": "2026-10-06T23:20:37.990501+00:00",
+  "portfolio_sharpe": 2.5482026138694605,
+  "skew": 0.4640981839306365,
+  "excess_kurtosis": -0.3622453039933293,
+  "max_dd": 0.0,
+  "max_dd_pct": 0.0,
+  "checks": {
+    "Sharpe > 1.0": true,
+    "|Skew| < 1.0": true,
+    "Excess Kurtosis < 5": true,
+    "Max DD% < 25": true,
+    "Autocorr lag-1 |ac| < 0.3": true,
+    "OOS Sharpe > 0.8 \u00d7 Train": true
+  },
+  "passed": 6,
+  "total": 6
+}

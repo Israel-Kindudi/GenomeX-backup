@@ -1,0 +1,86 @@
+{
+  "symbol": "SFX Vol 60",
+  "feature_cols": [
+    "entry_price",
+    "lot",
+    "sl",
+    "tp",
+    "exit_price",
+    "holding_minutes",
+    "hour",
+    "pnl_per_lot",
+    "entry_hour",
+    "entry_day",
+    "sl_distance_pct",
+    "tp_distance_pct",
+    "rr_ratio",
+    "is_buy",
+    "log_lot"
+  ],
+  "accuracy": 0.7333333333333333,
+  "n_samples": 58,
+  "win_rate": 0.13793103448275862,
+  "trained_at": "2026-10-10T01:18:08.662193",
+  "feature_importance": [
+    {
+      "feature": "entry_price",
+      "importance": 0.24585384726370715
+    },
+    {
+      "feature": "tp",
+      "importance": 0.18446812995117773
+    },
+    {
+      "feature": "sl",
+      "importance": 0.1338318883857763
+    },
+    {
+      "feature": "exit_price",
+      "importance": 0.12938411467129113
+    },
+    {
+      "feature": "entry_day",
+      "importance": 0.11959374303244846
+    },
+    {
+      "feature": "tp_distance_pct",
+      "importance": 0.07729074857678205
+    },
+    {
+      "feature": "sl_distance_pct",
+      "importance": 0.050894950594953005
+    },
+    {
+      "feature": "entry_hour",
+      "importance": 0.032395053806482534
+    },
+    {
+      "feature": "rr_ratio",
+      "importance": 0.026287523717381547
+    },
+    {
+      "feature": "lot",
+      "importance": 0.0
+    },
+    {
+      "feature": "holding_minutes",
+      "importance": 0.0
+    },
+    {
+      "feature": "hour",
+      "importance": 0.0
+    },
+    {
+      "feature": "pnl_per_lot",
+      "importance": 0.0
+    },
+    {
+      "feature": "is_buy",
+      "importance": 0.0
+    },
+    {
+      "feature": "log_lot",
+      "importance": 0.0
+    }
+  ]
+}

@@ -1,0 +1,1325 @@
+{
+  "generated_at": "2026-10-04T16:21:33.397598Z",
+  "n_simulations": 30,
+  "file_count": 22,
+  "results": [
+    {
+      "file": "Ticks_BreakX 1200_2026.01.01_to_2026.01.02.csv",
+      "status": "ok",
+      "metadata": {
+        "raw": "BreakX 1200_2026.01.01_to",
+        "family": "BreakX",
+        "param": "1200_2026.01.01_to",
+        "is_max": false
+      },
+      "n_ticks": 86281,
+      "generator": {
+        "family": "BREAKX",
+        "param": "1200_2026.01.01_to",
+        "step_mean": 0.00021325915623544481,
+        "step_std": 0.6991051061327315,
+        "direction_bias": 0.5596314325452016
+      },
+      "real": {
+        "step_median": 0.020000000004074536,
+        "step_mean": 0.03831293463143237,
+        "step_std": 0.6980545207505306,
+        "direction_bias": 0.5596314325452016,
+        "n_nonzero": 86280
+      },
+      "simulated": {
+        "step_median": {
+          "mean": 0.47120295256939915,
+          "std": 0.0017258188858398345
+        },
+        "step_mean": {
+          "mean": 0.5574564588963944,
+          "std": 0.00118428076135372
+        },
+        "step_std": {
+          "mean": 0.4211598926632758,
+          "std": 0.0010493755676740215
+        },
+        "direction_bias": {
+          "mean": 0.5002526657394529,
+          "std": 0.00139410509507802
+        },
+        "n_nonzero": {
+          "mean": 86280.0,
+          "std": 0.0
+        }
+      },
+      "p_values": {
+        "step_median": 0.0,
+        "step_mean": 0.0,
+        "step_std": 0.0,
+        "direction_bias": 0.0,
+        "n_nonzero": 1.0
+      },
+      "ks_test": {
+        "statistic": 0.5089333333333333,
+        "p_value": 0.0
+      },
+      "verdict": "INCOMPLETE"
+    },
+    {
+      "file": "Ticks_BreakX 1200_2026.01.01_to_2026.03.02.csv",
+      "status": "ok",
+      "metadata": {
+        "raw": "BreakX 1200_2026.01.01_to",
+        "family": "BreakX",
+        "param": "1200_2026.01.01_to",
+        "is_max": false
+      },
+      "n_ticks": 200000,
+      "generator": {
+        "family": "BREAKX",
+        "param": "1200_2026.01.01_to",
+        "step_mean": 0.0003033015165076,
+        "step_std": 0.7198044634489169,
+        "direction_bias": 0.5371276856384282
+      },
+      "real": {
+        "step_median": 0.020000000004074536,
+        "step_mean": 0.03937809689048468,
+        "step_std": 0.7187265982820426,
+        "direction_bias": 0.5371276856384282,
+        "n_nonzero": 199999
+      },
+      "simulated": {
+        "step_median": {
+          "mean": 0.4854891774942395,
+          "std": 0.0011542641889741125
+        },
+        "step_mean": {
+          "mean": 0.5742590570669539,
+          "std": 0.0008211242412069845
+        },
+        "step_std": {
+          "mean": 0.4339990961308507,
+          "std": 0.0007576415508649861
+        },
+        "direction_bias": {
+          "mean": 0.5004501689175114,
+          "std": 0.0008658447045558024
+        },
+        "n_nonzero": {
+          "mean": 199999.0,
+          "std": 0.0
+        }
+      },
+      "p_values": {
+        "step_median": 0.0,
+        "step_mean": 0.0,
+        "step_std": 0.0,
+        "direction_bias": 0.0,
+        "n_nonzero": 1.0
+      },
+      "ks_test": {
+        "statistic": 0.5085533333333334,
+        "p_value": 0.0
+      },
+      "verdict": "INCOMPLETE"
+    },
+    {
+      "file": "Ticks_BreakX 1200_2026.01.11_to_2026.02.02.csv",
+      "status": "ok",
+      "metadata": {
+        "raw": "BreakX 1200_2026.01.11_to",
+        "family": "BreakX",
+        "param": "1200_2026.01.11_to",
+        "is_max": false
+      },
+      "n_ticks": 200000,
+      "generator": {
+        "family": "BREAKX",
+        "param": "1200_2026.01.11_to",
+        "step_mean": 0.002113060565302902,
+        "step_std": 0.7425876417497349,
+        "direction_bias": 0.555442777213886
+      },
+      "real": {
+        "step_median": 0.020000000004074536,
+        "step_mean": 0.04061225306126663,
+        "step_std": 0.7414792752367884,
+        "direction_bias": 0.555442777213886,
+        "n_nonzero": 199999
+      },
+      "simulated": {
+        "step_median": {
+          "mean": 0.5008535970836752,
+          "std": 0.0011990509738762885
+        },
+        "step_mean": {
+          "mean": 0.5924388353102442,
+          "std": 0.0008477314248018385
+        },
+        "step_std": {
+          "mean": 0.44773748396503943,
+          "std": 0.0007815028131418284
+        },
+        "direction_bias": {
+          "mean": 0.5014276738050357,
+          "std": 0.0008683864422902415
+        },
+        "n_nonzero": {
+          "mean": 199999.0,
+          "std": 0.0
+        }
+      },
+      "p_values": {
+        "step_median": 0.0,
+        "step_mean": 0.0,
+        "step_std": 0.0,
+        "direction_bias": 0.0,
+        "n_nonzero": 1.0
+      },
+      "ks_test": {
+        "statistic": 0.49228000000000005,
+        "p_value": 0.0
+      },
+      "verdict": "INCOMPLETE"
+    },
+    {
+      "file": "Ticks_BreakX 1800_2026.01.11_to_2026.02.02.csv",
+      "status": "ok",
+      "metadata": {
+        "raw": "BreakX 1800_2026.01.11_to",
+        "family": "BreakX",
+        "param": "1800_2026.01.11_to",
+        "is_max": false
+      },
+      "n_ticks": 200000,
+      "generator": {
+        "family": "BREAKX",
+        "param": "1800_2026.01.11_to",
+        "step_mean": 0.0005337026685133687,
+        "step_std": 0.493261349283193,
+        "direction_bias": 0.4927524637623188
+      },
+      "real": {
+        "step_median": 0.00999999999476131,
+        "step_mean": 0.02141710708553518,
+        "step_std": 0.49279646007180405,
+        "direction_bias": 0.4927524637623188,
+        "n_nonzero": 199999
+      },
+      "simulated": {
+        "step_median": {
+          "mean": 0.3326917340841346,
+          "std": 0.0007880874187534037
+        },
+        "step_mean": {
+          "mean": 0.39352363423582293,
+          "std": 0.0005628072472353381
+        },
+        "step_std": {
+          "mean": 0.2974072370194778,
+          "std": 0.0005191661358044756
+        },
+        "direction_bias": {
+          "mean": 0.5007113368900178,
+          "std": 0.0008676954157364714
+        },
+        "n_nonzero": {
+          "mean": 199999.0,
+          "std": 0.0
+        }
+      },
+      "p_values": {
+        "step_median": 0.0,
+        "step_mean": 0.0,
+        "step_std": 0.0,
+        "direction_bias": 0.0,
+        "n_nonzero": 1.0
+      },
+      "ks_test": {
+        "statistic": 0.5050800000000001,
+        "p_value": 0.0
+      },
+      "verdict": "INCOMPLETE"
+    },
+    {
+      "file": "Ticks_BreakX 600_2026.01.01_to_2026.01.02.csv",
+      "status": "ok",
+      "metadata": {
+        "raw": "BreakX 600_2026.01.01_to",
+        "family": "BreakX",
+        "param": "600_2026.01.01_to",
+        "is_max": false
+      },
+      "n_ticks": 86281,
+      "generator": {
+        "family": "BREAKX",
+        "param": "600_2026.01.01_to",
+        "step_mean": -0.0010042883634680492,
+        "step_std": 1.3282872601267732,
+        "direction_bias": 0.4787668057487251
+      },
+      "real": {
+        "step_median": 0.04999999998835847,
+        "step_mean": 0.10412505795085737,
+        "step_std": 1.3242001458680397,
+        "direction_bias": 0.4787668057487251,
+        "n_nonzero": 86280
+      },
+      "simulated": {
+        "step_median": {
+          "mean": 0.8952972625823523,
+          "std": 0.0032303108849189677
+        },
+        "step_mean": {
+          "mean": 1.0591572180912636,
+          "std": 0.002249691280665703
+        },
+        "step_std": {
+          "mean": 0.8001973308303286,
+          "std": 0.0019927419874170515
+        },
+        "direction_bias": {
+          "mean": 0.49983657858136304,
+          "std": 0.0013884114443597272
+        },
+        "n_nonzero": {
+          "mean": 86280.0,
+          "std": 0.0
+        }
+      },
+      "p_values": {
+        "step_median": 0.0,
+        "step_mean": 0.0,
+        "step_std": 0.0,
+        "direction_bias": 0.0,
+        "n_nonzero": 1.0
+      },
+      "ks_test": {
+        "statistic": 0.48572666666666664,
+        "p_value": 0.0
+      },
+      "verdict": "INCOMPLETE"
+    },
+    {
+      "file": "Ticks_BreakX 600_2026.01.01_to_2026.03.02.csv",
+      "status": "ok",
+      "metadata": {
+        "raw": "BreakX 600_2026.01.01_to",
+        "family": "BreakX",
+        "param": "600_2026.01.01_to",
+        "is_max": false
+      },
+      "n_ticks": 200000,
+      "generator": {
+        "family": "BREAKX",
+        "param": "600_2026.01.01_to",
+        "step_mean": -0.0007951039755199707,
+        "step_std": 1.2980302027398587,
+        "direction_bias": 0.4666873334366672
+      },
+      "real": {
+        "step_median": 0.04999999998835847,
+        "step_mean": 0.10066040330201613,
+        "step_std": 1.2941215254458471,
+        "direction_bias": 0.4666873334366672,
+        "n_nonzero": 199999
+      },
+      "simulated": {
+        "step_median": {
+          "mean": 0.8755212903927373,
+          "std": 0.002053186102197417
+        },
+        "step_mean": {
+          "mean": 1.035566157174212,
+          "std": 0.0014802818522408542
+        },
+        "step_std": {
+          "mean": 0.7826349140888513,
+          "std": 0.0013663405297149997
+        },
+        "direction_bias": {
+          "mean": 0.5000276668050007,
+          "std": 0.0008612364500061791
+        },
+        "n_nonzero": {
+          "mean": 199999.0,
+          "std": 0.0
+        }
+      },
+      "p_values": {
+        "step_median": 0.0,
+        "step_mean": 0.0,
+        "step_std": 0.0,
+        "direction_bias": 0.0,
+        "n_nonzero": 1.0
+      },
+      "ks_test": {
+        "statistic": 0.48540000000000005,
+        "p_value": 0.0
+      },
+      "verdict": "INCOMPLETE"
+    },
+    {
+      "file": "Ticks_BreakX 600_2026.01.11_to_2026.02.02.csv",
+      "status": "ok",
+      "metadata": {
+        "raw": "BreakX 600_2026.01.11_to",
+        "family": "BreakX",
+        "param": "600_2026.01.11_to",
+        "is_max": false
+      },
+      "n_ticks": 200000,
+      "generator": {
+        "family": "BREAKX",
+        "param": "600_2026.01.11_to",
+        "step_mean": 0.0020692603463017606,
+        "step_std": 1.2831675538595733,
+        "direction_bias": 0.5306976534882675
+      },
+      "real": {
+        "step_median": 0.04999999998835847,
+        "step_mean": 0.09861574307871679,
+        "step_std": 1.279374139309285,
+        "direction_bias": 0.5306976534882675,
+        "n_nonzero": 199999
+      },
+      "simulated": {
+        "step_median": {
+          "mean": 0.8654797967293069,
+          "std": 0.002076357832434066
+        },
+        "step_mean": {
+          "mean": 1.023711490156605,
+          "std": 0.001464328761746521
+        },
+        "step_std": {
+          "mean": 0.773674123816556,
+          "std": 0.0013505056567490999
+        },
+        "direction_bias": {
+          "mean": 0.5009366713500234,
+          "std": 0.0008759544195701596
+        },
+        "n_nonzero": {
+          "mean": 199999.0,
+          "std": 0.0
+        }
+      },
+      "p_values": {
+        "step_median": 0.0,
+        "step_mean": 0.0,
+        "step_std": 0.0,
+        "direction_bias": 0.0,
+        "n_nonzero": 1.0
+      },
+      "ks_test": {
+        "statistic": 0.48614,
+        "p_value": 0.0
+      },
+      "verdict": "INCOMPLETE"
+    },
+    {
+      "file": "Ticks_FX Vol 20_2026.01.11_to_2026.02.02.csv",
+      "status": "ok",
+      "metadata": {
+        "raw": "FX Vol 20_2026.01.11_to",
+        "family": "FX Vol",
+        "param": "20_2026.01.11_to",
+        "is_max": false
+      },
+      "n_ticks": 200000,
+      "generator": {
+        "family": "FX VOL",
+        "param": "20_2026.01.11_to",
+        "step_mean": 0.008335441677208394,
+        "step_std": 3.971363686463039,
+        "direction_bias": 0.5014825074125371
+      },
+      "real": {
+        "step_median": 2.679999999993015,
+        "step_mean": 3.1696880984405005,
+        "step_std": 2.3926713874558483,
+        "direction_bias": 0.5014825074125371,
+        "n_nonzero": 199999
+      },
+      "simulated": {
+        "step_median": {
+          "mean": 2.6785653623403647,
+          "std": 0.006410067378818702
+        },
+        "step_mean": {
+          "mean": 3.1683592416720914,
+          "std": 0.004532707648006278
+        },
+        "step_std": {
+          "mean": 2.3944991820723303,
+          "std": 0.00417965608010367
+        },
+        "direction_bias": {
+          "mean": 0.5011423390450285,
+          "std": 0.0008770006633433155
+        },
+        "n_nonzero": {
+          "mean": 199999.0,
+          "std": 0.0
+        }
+      },
+      "p_values": {
+        "step_median": 0.8666666666666667,
+        "step_mean": 0.6666666666666666,
+        "step_std": 0.7,
+        "direction_bias": 0.6,
+        "n_nonzero": 1.0
+      },
+      "ks_test": {
+        "statistic": 0.01316000000000006,
+        "p_value": 0.36857940071817286
+      },
+      "verdict": "RECOVERED"
+    },
+    {
+      "file": "Ticks_FX Vol 40_2026.01.11_to_2026.02.02.csv",
+      "status": "ok",
+      "metadata": {
+        "raw": "FX Vol 40_2026.01.11_to",
+        "family": "FX Vol",
+        "param": "40_2026.01.11_to",
+        "is_max": false
+      },
+      "n_ticks": 200000,
+      "generator": {
+        "family": "FX VOL",
+        "param": "40_2026.01.11_to",
+        "step_mean": -0.016278256391281932,
+        "step_std": 6.907386339401367,
+        "direction_bias": 0.49861749308746545
+      },
+      "real": {
+        "step_median": 4.649999999994179,
+        "step_mean": 5.504452147260733,
+        "step_std": 4.172919551332912,
+        "direction_bias": 0.49861749308746545,
+        "n_nonzero": 199999
+      },
+      "simulated": {
+        "step_median": {
+          "mean": 4.659260524229675,
+          "std": 0.010858435148992016
+        },
+        "step_mean": {
+          "mean": 5.510707955326685,
+          "std": 0.007873259583335603
+        },
+        "step_std": {
+          "mean": 4.164754906557958,
+          "std": 0.007271782658019601
+        },
+        "direction_bias": {
+          "mean": 0.4993394966974834,
+          "std": 0.000881309877616789
+        },
+        "n_nonzero": {
+          "mean": 199999.0,
+          "std": 0.0
+        }
+      },
+      "p_values": {
+        "step_median": 0.36666666666666664,
+        "step_mean": 0.4,
+        "step_std": 0.2,
+        "direction_bias": 0.26666666666666666,
+        "n_nonzero": 1.0
+      },
+      "ks_test": {
+        "statistic": 0.016446666666666693,
+        "p_value": 0.14427125525876616
+      },
+      "verdict": "RECOVERED"
+    },
+    {
+      "file": "Ticks_FX Vol 60_2026.01.11_to_2026.02.02.csv",
+      "status": "ok",
+      "metadata": {
+        "raw": "FX Vol 60_2026.01.11_to",
+        "family": "FX Vol",
+        "param": "60_2026.01.11_to",
+        "is_max": false
+      },
+      "n_ticks": 200000,
+      "generator": {
+        "family": "FX VOL",
+        "param": "60_2026.01.11_to",
+        "step_mean": -0.0037007305109576383,
+        "step_std": 4.017823992140339,
+        "direction_bias": 0.4993774906623599
+      },
+      "real": {
+        "step_median": 2.7299999999959255,
+        "step_mean": 3.2094385165777473,
+        "step_std": 2.417111444582576,
+        "direction_bias": 0.4993774906623599,
+        "n_nonzero": 199997
+      },
+      "simulated": {
+        "step_median": {
+          "mean": 2.710113158421613,
+          "std": 0.006328310081615081
+        },
+        "step_mean": {
+          "mean": 3.2054128181845076,
+          "std": 0.0045815305062779825
+        },
+        "step_std": {
+          "mean": 2.4225093237974002,
+          "std": 0.004229352851287534
+        },
+        "direction_bias": {
+          "mean": 0.4999078328724977,
+          "std": 0.0008611420544022099
+        },
+        "n_nonzero": {
+          "mean": 199999.0,
+          "std": 0.0
+        }
+      },
+      "p_values": {
+        "step_median": 0.0,
+        "step_mean": 0.4,
+        "step_std": 0.16666666666666666,
+        "direction_bias": 0.3333333333333333,
+        "n_nonzero": 0.0
+      },
+      "ks_test": {
+        "statistic": 0.017839999999999967,
+        "p_value": 0.09080042382202302
+      },
+      "verdict": "RECOVERED"
+    },
+    {
+      "file": "Ticks_FX Vol 80_2026.01.11_to_2026.02.02.csv",
+      "status": "ok",
+      "metadata": {
+        "raw": "FX Vol 80_2026.01.11_to",
+        "family": "FX Vol",
+        "param": "80_2026.01.11_to",
+        "is_max": false
+      },
+      "n_ticks": 200000,
+      "generator": {
+        "family": "FX VOL",
+        "param": "80_2026.01.11_to",
+        "step_mean": -0.059773471602073955,
+        "step_std": 25.755809569070184,
+        "direction_bias": 0.49833747506212595
+      },
+      "real": {
+        "step_median": 17.369999999995343,
+        "step_mean": 20.538877908168622,
+        "step_std": 15.540907106712199,
+        "direction_bias": 0.49833747506212595,
+        "n_nonzero": 199997
+      },
+      "simulated": {
+        "step_median": {
+          "mean": 17.373067238287394,
+          "std": 0.040577474708706936
+        },
+        "step_mean": {
+          "mean": 20.54796552114486,
+          "std": 0.029357592119381607
+        },
+        "step_std": {
+          "mean": 15.529263775101688,
+          "std": 0.027114468090221007
+        },
+        "direction_bias": {
+          "mean": 0.4993518300924838,
+          "std": 0.0008804841327697194
+        },
+        "n_nonzero": {
+          "mean": 199999.0,
+          "std": 0.0
+        }
+      },
+      "p_values": {
+        "step_median": 0.9666666666666667,
+        "step_mean": 0.6,
+        "step_std": 0.7,
+        "direction_bias": 0.26666666666666666,
+        "n_nonzero": 0.0
+      },
+      "ks_test": {
+        "statistic": 0.011220000000000063,
+        "p_value": 0.5722341267140733
+      },
+      "verdict": "RECOVERED"
+    },
+    {
+      "file": "Ticks_FX Vol 99_2026.01.11_to_2026.02.02.csv",
+      "status": "ok",
+      "metadata": {
+        "raw": "FX Vol 99_2026.01.11_to",
+        "family": "FX Vol",
+        "param": "99_2026.01.11_to",
+        "is_max": false
+      },
+      "n_ticks": 200000,
+      "generator": {
+        "family": "FX VOL",
+        "param": "99_2026.01.11_to",
+        "step_mean": -0.02256760067600679,
+        "step_std": 7.760824912720354,
+        "direction_bias": 0.499849998499985
+      },
+      "real": {
+        "step_median": 5.2150000000037835,
+        "step_mean": 6.184782472824728,
+        "step_std": 4.688216973044356,
+        "direction_bias": 0.499849998499985,
+        "n_nonzero": 199998
+      },
+      "simulated": {
+        "step_median": {
+          "mean": 5.234911784310217,
+          "std": 0.012187896134954633
+        },
+        "step_mean": {
+          "mean": 6.191587193023467,
+          "std": 0.00884466199554438
+        },
+        "step_std": {
+          "mean": 4.6793364657082215,
+          "std": 0.008170632528834147
+        },
+        "direction_bias": {
+          "mean": 0.49913199565997834,
+          "std": 0.0008756444774260087
+        },
+        "n_nonzero": {
+          "mean": 199999.0,
+          "std": 0.0
+        }
+      },
+      "p_values": {
+        "step_median": 0.16666666666666666,
+        "step_mean": 0.4,
+        "step_std": 0.23333333333333334,
+        "direction_bias": 0.26666666666666666,
+        "n_nonzero": 0.0
+      },
+      "ks_test": {
+        "statistic": 0.035606666666666675,
+        "p_value": 9.133154094833678e-06
+      },
+      "verdict": "INCOMPLETE"
+    },
+    {
+      "file": "Ticks_FlipX 1_2026.01.01_to_2026.01.02.csv",
+      "status": "ok",
+      "metadata": {
+        "raw": "FlipX 1_2026.01.01_to",
+        "family": "FlipX",
+        "param": "1_2026.01.01_to",
+        "is_max": false
+      },
+      "n_ticks": 86281,
+      "generator": {
+        "family": "FLIPX",
+        "param": "1_2026.01.01_to",
+        "step_sizes": [
+          1.0
+        ],
+        "step_probs": [
+          1.0
+        ],
+        "up_prob": 0.49767037552155774
+      },
+      "real": {
+        "step_median": 1.0,
+        "step_mean": 1.0,
+        "step_std": 0.0,
+        "direction_bias": 0.49767037552155774,
+        "n_nonzero": 86280
+      },
+      "simulated": {
+        "step_median": {
+          "mean": 1.0,
+          "std": 0.0
+        },
+        "step_mean": {
+          "mean": 1.0,
+          "std": 0.0
+        },
+        "step_std": {
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "direction_bias": {
+          "mean": 0.4979906505949621,
+          "std": 0.001810441391563678
+        },
+        "n_nonzero": {
+          "mean": 86280.0,
+          "std": 0.0
+        }
+      },
+      "p_values": {
+        "step_median": 1.0,
+        "step_mean": 1.0,
+        "step_std": 1.0,
+        "direction_bias": 0.9,
+        "n_nonzero": 1.0
+      },
+      "ks_test": {
+        "statistic": 0.00042666666666657527,
+        "p_value": 1.0
+      },
+      "verdict": "RECOVERED"
+    },
+    {
+      "file": "Ticks_FlipX 1_2026.01.11_to_2026.02.02.csv",
+      "status": "ok",
+      "metadata": {
+        "raw": "FlipX 1_2026.01.11_to",
+        "family": "FlipX",
+        "param": "1_2026.01.11_to",
+        "is_max": false
+      },
+      "n_ticks": 200000,
+      "generator": {
+        "family": "FLIPX",
+        "param": "1_2026.01.11_to",
+        "step_sizes": [
+          1.0,
+          2.0,
+          6.0,
+          11.0
+        ],
+        "step_probs": [
+          0.9999849999249997,
+          5.0000250001250005e-06,
+          5.0000250001250005e-06,
+          5.0000250001250005e-06
+        ],
+        "up_prob": 0.5006575032875165
+      },
+      "real": {
+        "step_median": 1.0,
+        "step_mean": 1.000080000400002,
+        "step_std": 0.02509973605342792,
+        "direction_bias": 0.5006575032875165,
+        "n_nonzero": 199999
+      },
+      "simulated": {
+        "step_median": {
+          "mean": 1.0,
+          "std": 0.0
+        },
+        "step_mean": {
+          "mean": 1.000081333740002,
+          "std": 5.3369005093402036e-05
+        },
+        "step_std": {
+          "mean": 0.02290002196354333,
+          "std": 0.011412689019579595
+        },
+        "direction_bias": {
+          "mean": 0.5005896696150147,
+          "std": 0.0011466876737436175
+        },
+        "n_nonzero": {
+          "mean": 199999.0,
+          "std": 0.0
+        }
+      },
+      "p_values": {
+        "step_median": 1.0,
+        "step_mean": 1.0,
+        "step_std": 0.9,
+        "direction_bias": 0.9,
+        "n_nonzero": 1.0
+      },
+      "ks_test": {
+        "statistic": 0.005099999999999993,
+        "p_value": 0.9995581008884283
+      },
+      "verdict": "RECOVERED"
+    },
+    {
+      "file": "Ticks_FlipX 2_2026.01.01_to_2026.01.02.csv",
+      "status": "ok",
+      "metadata": {
+        "raw": "FlipX 2_2026.01.01_to",
+        "family": "FlipX",
+        "param": "2_2026.01.01_to",
+        "is_max": false
+      },
+      "n_ticks": 86281,
+      "generator": {
+        "family": "FLIPX",
+        "param": "2_2026.01.01_to",
+        "step_sizes": [
+          1.0,
+          2.0
+        ],
+        "step_probs": [
+          0.4971835883171071,
+          0.5028164116828929
+        ],
+        "up_prob": 0.5009388038942977
+      },
+      "real": {
+        "step_median": 2.0,
+        "step_mean": 1.5028164116828928,
+        "step_std": 0.4999920677623121,
+        "direction_bias": 0.5009388038942977,
+        "n_nonzero": 86280
+      },
+      "simulated": {
+        "step_median": {
+          "mean": 1.9333333333333333,
+          "std": 0.24944382578492943
+        },
+        "step_mean": {
+          "mean": 1.5031030752588472,
+          "std": 0.0017189073199157666
+        },
+        "step_std": {
+          "mean": 0.4999874160017101,
+          "std": 1.1022536245739384e-05
+        },
+        "direction_bias": {
+          "mean": 0.5012378303198888,
+          "std": 0.0017119024702102932
+        },
+        "n_nonzero": {
+          "mean": 86280.0,
+          "std": 0.0
+        }
+      },
+      "p_values": {
+        "step_median": 1.0,
+        "step_mean": 0.8666666666666667,
+        "step_std": 0.7333333333333333,
+        "direction_bias": 0.8666666666666667,
+        "n_nonzero": 1.0
+      },
+      "ks_test": {
+        "statistic": 0.008026666666666737,
+        "p_value": 0.911636559262119
+      },
+      "verdict": "RECOVERED"
+    },
+    {
+      "file": "Ticks_GainX 400_2026.01.01_to_2026.01.02.csv",
+      "status": "ok",
+      "metadata": {
+        "raw": "GainX 400_2026.01.01_to",
+        "family": "GainX",
+        "param": "400_2026.01.01_to",
+        "is_max": false
+      },
+      "n_ticks": 86281,
+      "generator": {
+        "family": "GAINX",
+        "param": "400_2026.01.01_to"
+      },
+      "real": {
+        "step_median": 0.059999999997671694,
+        "step_mean": 0.12086427909132968,
+        "step_std": 1.2943119537408734,
+        "direction_bias": 0.0024918868799258228,
+        "n_nonzero": 86280
+      },
+      "simulated": {
+        "step_median": {
+          "mean": 0.0500000000001819,
+          "std": 0.0
+        },
+        "step_mean": {
+          "mean": 0.11008841940094195,
+          "std": 0.0012526751298666049
+        },
+        "step_std": {
+          "mean": 1.4120904708404054,
+          "std": 0.02541978655125684
+        },
+        "direction_bias": {
+          "mean": 1.0,
+          "std": 0.0
+        },
+        "n_nonzero": {
+          "mean": 86280.0,
+          "std": 0.0
+        }
+      },
+      "p_values": {
+        "step_median": 0.0,
+        "step_mean": 0.0,
+        "step_std": 0.0,
+        "direction_bias": 0.0,
+        "n_nonzero": 1.0
+      },
+      "ks_test": {
+        "statistic": 0.9976,
+        "p_value": 0.0
+      },
+      "verdict": "INCOMPLETE"
+    },
+    {
+      "file": "Ticks_GainX 999_2026.01.01_to_2026.01.02.csv",
+      "status": "ok",
+      "metadata": {
+        "raw": "GainX 999_2026.01.01_to",
+        "family": "GainX",
+        "param": "999_2026.01.01_to",
+        "is_max": false
+      },
+      "n_ticks": 86281,
+      "generator": {
+        "family": "GAINX",
+        "param": "999_2026.01.01_to",
+        "step_normal": -0.03999999999359716,
+        "jump_interval_mean": 999.4691358024692,
+        "jump_interval_std": 901.7837342558297,
+        "jump_magnitude_mean": 39.112560975609526,
+        "jump_magnitude_std": 11.955126547154146,
+        "direction_bias": 0.0009503940658321744
+      },
+      "real": {
+        "step_median": 0.03999999999359716,
+        "step_mean": 0.0771343300880849,
+        "step_std": 1.2591225271130833,
+        "direction_bias": 0.0009503940658321744,
+        "n_nonzero": 86280
+      },
+      "simulated": {
+        "step_median": {
+          "mean": 0.03999999999359716,
+          "std": 0.0
+        },
+        "step_mean": {
+          "mean": 0.07693111188232181,
+          "std": 0.0026971836905986223
+        },
+        "step_std": {
+          "mean": 1.2502345080722423,
+          "std": 0.05228670859059661
+        },
+        "direction_bias": {
+          "mean": 0.0009523257610879308,
+          "std": 7.176449361381128e-05
+        },
+        "n_nonzero": {
+          "mean": 86280.0,
+          "std": 0.0
+        }
+      },
+      "p_values": {
+        "step_median": 1.0,
+        "step_mean": 0.9333333333333333,
+        "step_std": 0.9,
+        "direction_bias": 1.0,
+        "n_nonzero": 1.0
+      },
+      "ks_test": {
+        "statistic": 0.48000000000000004,
+        "p_value": 0.0
+      },
+      "verdict": "INCOMPLETE"
+    },
+    {
+      "file": "Ticks_GainX 999_2026.01.01_to_2026.03.02.csv",
+      "status": "ok",
+      "metadata": {
+        "raw": "GainX 999_2026.01.01_to",
+        "family": "GainX",
+        "param": "999_2026.01.01_to",
+        "is_max": false
+      },
+      "n_ticks": 200000,
+      "generator": {
+        "family": "GAINX",
+        "param": "999_2026.01.01_to",
+        "step_normal": -0.03999999999359716,
+        "jump_interval_mean": 1009.6938775510204,
+        "jump_interval_std": 949.5877667162786,
+        "jump_magnitude_mean": 39.41593908629421,
+        "jump_magnitude_std": 12.908976326703623,
+        "direction_bias": 0.000985004925024625
+      },
+      "real": {
+        "step_median": 0.03999999999359716,
+        "step_mean": 0.07878549392746922,
+        "step_std": 1.2999437669573801,
+        "direction_bias": 0.000985004925024625,
+        "n_nonzero": 199999
+      },
+      "simulated": {
+        "step_median": {
+          "mean": 0.03999999999359716,
+          "std": 0.0
+        },
+        "step_mean": {
+          "mean": 0.07715637170415196,
+          "std": 0.002209416223062424
+        },
+        "step_std": {
+          "mean": 1.2715250766152983,
+          "std": 0.03913366401863489
+        },
+        "direction_bias": {
+          "mean": 0.0009440047200236,
+          "std": 5.716087829024077e-05
+        },
+        "n_nonzero": {
+          "mean": 199999.0,
+          "std": 0.0
+        }
+      },
+      "p_values": {
+        "step_median": 1.0,
+        "step_mean": 0.4666666666666667,
+        "step_std": 0.43333333333333335,
+        "direction_bias": 0.5333333333333333,
+        "n_nonzero": 1.0
+      },
+      "ks_test": {
+        "statistic": 0.48000000000000004,
+        "p_value": 0.0
+      },
+      "verdict": "INCOMPLETE"
+    },
+    {
+      "file": "Ticks_PainX 600_2026.01.01_to_2026.01.02.csv",
+      "status": "ok",
+      "metadata": {
+        "raw": "PainX 600_2026.01.01_to",
+        "family": "PainX",
+        "param": "600_2026.01.01_to",
+        "is_max": false
+      },
+      "n_ticks": 86281,
+      "generator": {
+        "family": "PAINX",
+        "param": "600_2026.01.01_to"
+      },
+      "real": {
+        "step_median": 0.04999999998835847,
+        "step_mean": 0.1025156467315661,
+        "step_std": 1.3176044386080261,
+        "direction_bias": 0.9982267037552156,
+        "n_nonzero": 86280
+      },
+      "simulated": {
+        "step_median": {
+          "mean": 0.049999999999991086,
+          "std": 1.8855177075010264e-14
+        },
+        "step_mean": {
+          "mean": 0.11008841940091757,
+          "std": 0.0012526751298731573
+        },
+        "step_std": {
+          "mean": 1.4120904708404067,
+          "std": 0.025419786551256533
+        },
+        "direction_bias": {
+          "mean": 0.9979898779168598,
+          "std": 3.148366980664917e-05
+        },
+        "n_nonzero": {
+          "mean": 86280.0,
+          "std": 0.0
+        }
+      },
+      "p_values": {
+        "step_median": 0.0,
+        "step_mean": 0.0,
+        "step_std": 0.0,
+        "direction_bias": 0.0,
+        "n_nonzero": 1.0
+      },
+      "ks_test": {
+        "statistic": 0.5944933333333334,
+        "p_value": 0.0
+      },
+      "verdict": "INCOMPLETE"
+    },
+    {
+      "file": "Ticks_SFX Vol 20_2026.01.11_to_2026.02.02.csv",
+      "status": "ok",
+      "metadata": {
+        "raw": "SFX Vol 20_2026.01.11_to",
+        "family": "SFX Vol",
+        "param": "20_2026.01.11_to",
+        "is_max": false
+      },
+      "n_ticks": 200000,
+      "generator": {
+        "family": "SFX VOL",
+        "param": "20_2026.01.11_to",
+        "step_mean": 0.0006177592663890104,
+        "step_std": 3.1107733106557465,
+        "direction_bias": 0.5007425111376671
+      },
+      "real": {
+        "step_median": 1.3150000000023283,
+        "step_mean": 1.6078583678755307,
+        "step_std": 2.6630250544760665,
+        "direction_bias": 0.5007425111376671,
+        "n_nonzero": 199997
+      },
+      "simulated": {
+        "step_median": {
+          "mean": 2.098200371659943,
+          "std": 0.005003706000996549
+        },
+        "step_mean": {
+          "mean": 2.4817703106661257,
+          "std": 0.0035484078571095664
+        },
+        "step_std": {
+          "mean": 1.8756104520338013,
+          "std": 0.0032743349714469587
+        },
+        "direction_bias": {
+          "mean": 0.5003558351125089,
+          "std": 0.000865852019227685
+        },
+        "n_nonzero": {
+          "mean": 199999.0,
+          "std": 0.0
+        }
+      },
+      "p_values": {
+        "step_median": 0.0,
+        "step_mean": 0.0,
+        "step_std": 0.0,
+        "direction_bias": 0.5,
+        "n_nonzero": 0.0
+      },
+      "ks_test": {
+        "statistic": 0.1132266666666667,
+        "p_value": 1.7025370391869443e-54
+      },
+      "verdict": "INCOMPLETE"
+    },
+    {
+      "file": "Ticks_SFX Vol 40_2026.01.11_to_2026.02.02.csv",
+      "status": "ok",
+      "metadata": {
+        "raw": "SFX Vol 40_2026.01.11_to",
+        "family": "SFX Vol",
+        "param": "40_2026.01.11_to",
+        "is_max": false
+      },
+      "n_ticks": 200000,
+      "generator": {
+        "family": "SFX VOL",
+        "param": "40_2026.01.11_to",
+        "step_mean": -0.016684466844668448,
+        "step_std": 12.126138417956032,
+        "direction_bias": 0.4998449984499845
+      },
+      "real": {
+        "step_median": 4.944999999999709,
+        "step_mean": 6.0526233262332605,
+        "step_std": 10.507581176160388,
+        "direction_bias": 0.4998449984499845,
+        "n_nonzero": 199998
+      },
+      "simulated": {
+        "step_median": {
+          "mean": 8.179458781991622,
+          "std": 0.019032773466825408
+        },
+        "step_mean": {
+          "mean": 9.674213574852233,
+          "std": 0.013825587841164768
+        },
+        "step_std": {
+          "mean": 7.311346063032428,
+          "std": 0.012764973573761884
+        },
+        "direction_bias": {
+          "mean": 0.4997334986674933,
+          "std": 0.0008718743802656881
+        },
+        "n_nonzero": {
+          "mean": 199999.0,
+          "std": 0.0
+        }
+      },
+      "p_values": {
+        "step_median": 0.0,
+        "step_mean": 0.0,
+        "step_std": 0.0,
+        "direction_bias": 0.9,
+        "n_nonzero": 0.0
+      },
+      "ks_test": {
+        "statistic": 0.12226666666666666,
+        "p_value": 1.679609552311105e-63
+      },
+      "verdict": "INCOMPLETE"
+    },
+    {
+      "file": "Ticks_SFX Vol 60_2026.01.11_to_2026.02.02.csv",
+      "status": "ok",
+      "metadata": {
+        "raw": "SFX Vol 60_2026.01.11_to",
+        "family": "SFX Vol",
+        "param": "60_2026.01.11_to",
+        "is_max": false
+      },
+      "n_ticks": 200000,
+      "generator": {
+        "family": "SFX VOL",
+        "param": "60_2026.01.11_to",
+        "step_mean": -0.05032212661063298,
+        "step_std": 21.548563711390383,
+        "direction_bias": 0.49652248261241305
+      },
+      "real": {
+        "step_median": 9.040000000008149,
+        "step_mean": 11.078379666898334,
+        "step_std": 18.482765872464288,
+        "direction_bias": 0.49652248261241305,
+        "n_nonzero": 199999
+      },
+      "simulated": {
+        "step_median": {
+          "mean": 14.535131725607167,
+          "std": 0.033920963720008364
+        },
+        "step_mean": {
+          "mean": 17.19142834373554,
+          "std": 0.024561889331241687
+        },
+        "step_std": {
+          "mean": 12.992538296286762,
+          "std": 0.022685310199778725
+        },
+        "direction_bias": {
+          "mean": 0.49934766340498365,
+          "std": 0.0008806419405780705
+        },
+        "n_nonzero": {
+          "mean": 199999.0,
+          "std": 0.0
+        }
+      },
+      "p_values": {
+        "step_median": 0.0,
+        "step_mean": 0.0,
+        "step_std": 0.0,
+        "direction_bias": 0.0,
+        "n_nonzero": 1.0
+      },
+      "ks_test": {
+        "statistic": 0.10626666666666665,
+        "p_value": 4.88141802019121e-48
+      },
+      "verdict": "INCOMPLETE"
+    }
+  ]
+}

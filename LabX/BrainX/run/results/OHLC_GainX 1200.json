@@ -1,0 +1,16 @@
+{
+  "symbol": "OHLC_GainX 1200",
+  "csv": "C:\\Users\\PC\\GenomeX\\genX-feature-dashboard-enhancement\\genX-feature-dashboard-enhancement\\data\\clean\\OHLC_GainX 1200_M1.csv",
+  "elapsed_s": 241.8,
+  "signals": 0,
+  "rejects": 15,
+  "skips": 0,
+  "orders_ok": 0,
+  "orders_err": 0,
+  "positions_opened": 10,
+  "positions_closed": 9,
+  "sl_moves": 2,
+  "partial_closes": 1,
+  "realized_pnl": -236.24560000000184,
+  "final_equity": 10000.0
+}

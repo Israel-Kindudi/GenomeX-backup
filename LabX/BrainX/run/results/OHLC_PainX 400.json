@@ -1,0 +1,16 @@
+{
+  "symbol": "OHLC_PainX 400",
+  "csv": "C:\\Users\\PC\\GenomeX\\genX-feature-dashboard-enhancement\\genX-feature-dashboard-enhancement\\data\\clean\\OHLC_PainX 400_M1.csv",
+  "elapsed_s": 238.93,
+  "signals": 0,
+  "rejects": 9,
+  "skips": 0,
+  "orders_ok": 0,
+  "orders_err": 0,
+  "positions_opened": 4,
+  "positions_closed": 4,
+  "sl_moves": 0,
+  "partial_closes": 0,
+  "realized_pnl": -123.7369999999984,
+  "final_equity": 10000.0
+}

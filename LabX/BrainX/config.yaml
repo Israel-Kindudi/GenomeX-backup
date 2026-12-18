@@ -1,0 +1,8 @@
+mt5:
+  timeframe: M1
+  history_bars: 1000
+  tick_interval: 0.2
+  bar_poll_interval: 1.0
+  magic: 600001
+  execution: true
+  force_synthetic: false

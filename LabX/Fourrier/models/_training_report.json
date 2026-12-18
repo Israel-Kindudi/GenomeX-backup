@@ -1,0 +1,764 @@
+{
+  "generated_at": "2026-10-04T16:39:33.134018Z",
+  "elapsed_seconds": 535.1,
+  "instruments": {
+    "BreakX 600": {
+      "instrument": "BreakX 600",
+      "n_bars": 83336,
+      "n_train": 50001,
+      "n_valid": 16667,
+      "n_test": 16668,
+      "features": [
+        "tick_count",
+        "spread_mean",
+        "spread_std",
+        "mid_std",
+        "body",
+        "range",
+        "upper_wick",
+        "lower_wick",
+        "body_abs",
+        "body_sign",
+        "return_close",
+        "log_return",
+        "return_abs",
+        "rmean_5",
+        "rstd_5",
+        "rmax_5",
+        "rmin_5",
+        "rz_5",
+        "rmean_20",
+        "rstd_20",
+        "rmax_20",
+        "rmin_20",
+        "rz_20",
+        "rmean_60",
+        "rstd_60",
+        "rmax_60",
+        "rmin_60",
+        "rz_60",
+        "rmean_240",
+        "rstd_240",
+        "rmax_240",
+        "rmin_240",
+        "rz_240",
+        "dist_from_high_20",
+        "dist_from_low_20",
+        "dist_from_high_60",
+        "dist_from_low_60",
+        "dist_from_high_240",
+        "dist_from_low_240",
+        "bars_since_high_20",
+        "bars_since_low_20",
+        "rsi_14",
+        "rsi_2",
+        "macd",
+        "macd_signal",
+        "macd_hist",
+        "atr_14",
+        "bb_width_20",
+        "rvol_20",
+        "vol_of_vol",
+        "hour",
+        "day_of_week",
+        "minute",
+        "is_weekend"
+      ],
+      "targets": {
+        "regime_change_next_5": {
+          "task_type": "classification",
+          "metrics": {
+            "auc_valid": 0.7622087013269321,
+            "auc_test": 0.7752330359601584,
+            "acc_test": 0.6735661147108232,
+            "f1_test": 0.5124988800286713,
+            "pos_rate_train": 0.22073558528829423,
+            "pos_rate_test": 0.22720182385409168
+          },
+          "top_features": [
+            {
+              "feature": "rstd_20",
+              "importance": 0.08508262783288956
+            },
+            {
+              "feature": "dist_from_low_20",
+              "importance": 0.06417231261730194
+            },
+            {
+              "feature": "body_sign",
+              "importance": 0.05666636303067207
+            },
+            {
+              "feature": "rstd_5",
+              "importance": 0.05133429169654846
+            },
+            {
+              "feature": "rvol_20",
+              "importance": 0.05073465779423714
+            },
+            {
+              "feature": "dist_from_high_20",
+              "importance": 0.04965247958898544
+            },
+            {
+              "feature": "atr_14",
+              "importance": 0.04745958745479584
+            },
+            {
+              "feature": "bb_width_20",
+              "importance": 0.038345251232385635
+            },
+            {
+              "feature": "rsi_2",
+              "importance": 0.03644038364291191
+            },
+            {
+              "feature": "lower_wick",
+              "importance": 0.033053889870643616
+            },
+            {
+              "feature": "rsi_14",
+              "importance": 0.02012513391673565
+            },
+            {
+              "feature": "rz_20",
+              "importance": 0.019610270857810974
+            },
+            {
+              "feature": "bars_since_low_20",
+              "importance": 0.019305042922496796
+            },
+            {
+              "feature": "mid_std",
+              "importance": 0.019266273826360703
+            },
+            {
+              "feature": "macd",
+              "importance": 0.01919788308441639
+            },
+            {
+              "feature": "log_return",
+              "importance": 0.018681600689888
+            },
+            {
+              "feature": "bars_since_high_20",
+              "importance": 0.01849600113928318
+            },
+            {
+              "feature": "dist_from_high_60",
+              "importance": 0.013087642379105091
+            },
+            {
+              "feature": "vol_of_vol",
+              "importance": 0.012759849429130554
+            },
+            {
+              "feature": "is_weekend",
+              "importance": 0.012602468952536583
+            }
+          ],
+          "model_path": "C:\\Users\\PC\\GenomeX\\LabX\\Fourrier\\models\\BreakX_600__regime_change_next_5.pkl"
+        },
+        "regime_up_next_5": {
+          "task_type": "classification",
+          "metrics": {
+            "auc_valid": 0.9564246832003769,
+            "auc_test": 0.9545731618695167,
+            "acc_test": 0.8972882169426446,
+            "f1_test": 0.8775743707093822,
+            "pos_rate_train": 0.3647327053458931,
+            "pos_rate_test": 0.38492920566354694
+          },
+          "top_features": [
+            {
+              "feature": "rz_20",
+              "importance": 0.3220402002334595
+            },
+            {
+              "feature": "body",
+              "importance": 0.2969714105129242
+            },
+            {
+              "feature": "bars_since_high_20",
+              "importance": 0.043540310114622116
+            },
+            {
+              "feature": "rsi_14",
+              "importance": 0.04266674816608429
+            },
+            {
+              "feature": "dist_from_low_20",
+              "importance": 0.03650254011154175
+            },
+            {
+              "feature": "dist_from_high_20",
+              "importance": 0.02553088404238224
+            },
+            {
+              "feature": "bars_since_low_20",
+              "importance": 0.0235527865588665
+            },
+            {
+              "feature": "macd",
+              "importance": 0.020368287339806557
+            },
+            {
+              "feature": "lower_wick",
+              "importance": 0.013067345134913921
+            },
+            {
+              "feature": "dist_from_low_60",
+              "importance": 0.008258190006017685
+            },
+            {
+              "feature": "rz_60",
+              "importance": 0.008049331605434418
+            },
+            {
+              "feature": "rsi_2",
+              "importance": 0.007643767632544041
+            },
+            {
+              "feature": "macd_signal",
+              "importance": 0.007545476779341698
+            },
+            {
+              "feature": "log_return",
+              "importance": 0.006022669840604067
+            },
+            {
+              "feature": "rstd_20",
+              "importance": 0.005897962022572756
+            },
+            {
+              "feature": "bb_width_20",
+              "importance": 0.005726641044020653
+            },
+            {
+              "feature": "rmax_60",
+              "importance": 0.005575582385063171
+            },
+            {
+              "feature": "rvol_20",
+              "importance": 0.005484641995280981
+            },
+            {
+              "feature": "dist_from_high_60",
+              "importance": 0.0050839935429394245
+            },
+            {
+              "feature": "return_close",
+              "importance": 0.005043503362685442
+            }
+          ],
+          "model_path": "C:\\Users\\PC\\GenomeX\\LabX\\Fourrier\\models\\BreakX_600__regime_up_next_5.pkl"
+        }
+      }
+    },
+    "BreakX 1200": {
+      "instrument": "BreakX 1200",
+      "n_bars": 83336,
+      "n_train": 50001,
+      "n_valid": 16667,
+      "n_test": 16668,
+      "features": [
+        "tick_count",
+        "spread_mean",
+        "spread_std",
+        "mid_std",
+        "body",
+        "range",
+        "upper_wick",
+        "lower_wick",
+        "body_abs",
+        "body_sign",
+        "return_close",
+        "log_return",
+        "return_abs",
+        "rmean_5",
+        "rstd_5",
+        "rmax_5",
+        "rmin_5",
+        "rz_5",
+        "rmean_20",
+        "rstd_20",
+        "rmax_20",
+        "rmin_20",
+        "rz_20",
+        "rmean_60",
+        "rstd_60",
+        "rmax_60",
+        "rmin_60",
+        "rz_60",
+        "rmean_240",
+        "rstd_240",
+        "rmax_240",
+        "rmin_240",
+        "rz_240",
+        "dist_from_high_20",
+        "dist_from_low_20",
+        "dist_from_high_60",
+        "dist_from_low_60",
+        "dist_from_high_240",
+        "dist_from_low_240",
+        "bars_since_high_20",
+        "bars_since_low_20",
+        "rsi_14",
+        "rsi_2",
+        "macd",
+        "macd_signal",
+        "macd_hist",
+        "atr_14",
+        "bb_width_20",
+        "rvol_20",
+        "vol_of_vol",
+        "hour",
+        "day_of_week",
+        "minute",
+        "is_weekend"
+      ],
+      "targets": {
+        "regime_change_next_5": {
+          "task_type": "classification",
+          "metrics": {
+            "auc_valid": 0.7431306379171239,
+            "auc_test": 0.7497414080337239,
+            "acc_test": 0.7745380369570435,
+            "f1_test": 0.4214901477832512,
+            "pos_rate_train": 0.15337693246135078,
+            "pos_rate_test": 0.16042716582673386
+          },
+          "top_features": [
+            {
+              "feature": "dist_from_low_20",
+              "importance": 0.12415532022714615
+            },
+            {
+              "feature": "bars_since_high_20",
+              "importance": 0.08679408580064774
+            },
+            {
+              "feature": "bars_since_low_20",
+              "importance": 0.08658508956432343
+            },
+            {
+              "feature": "dist_from_high_20",
+              "importance": 0.06811056286096573
+            },
+            {
+              "feature": "macd",
+              "importance": 0.0529821515083313
+            },
+            {
+              "feature": "rvol_20",
+              "importance": 0.03682015836238861
+            },
+            {
+              "feature": "bb_width_20",
+              "importance": 0.03607677295804024
+            },
+            {
+              "feature": "rz_20",
+              "importance": 0.030113371089100838
+            },
+            {
+              "feature": "vol_of_vol",
+              "importance": 0.02530072070658207
+            },
+            {
+              "feature": "rstd_20",
+              "importance": 0.023728977888822556
+            },
+            {
+              "feature": "rz_60",
+              "importance": 0.02312985435128212
+            },
+            {
+              "feature": "rstd_5",
+              "importance": 0.0194944329559803
+            },
+            {
+              "feature": "rmin_5",
+              "importance": 0.01917942427098751
+            },
+            {
+              "feature": "macd_hist",
+              "importance": 0.01869741454720497
+            },
+            {
+              "feature": "rsi_14",
+              "importance": 0.016733823344111443
+            },
+            {
+              "feature": "rsi_2",
+              "importance": 0.016687195748090744
+            },
+            {
+              "feature": "return_close",
+              "importance": 0.016221659258008003
+            },
+            {
+              "feature": "atr_14",
+              "importance": 0.015878545120358467
+            },
+            {
+              "feature": "macd_signal",
+              "importance": 0.014763467945158482
+            },
+            {
+              "feature": "rmax_20",
+              "importance": 0.014547688886523247
+            }
+          ],
+          "model_path": "C:\\Users\\PC\\GenomeX\\LabX\\Fourrier\\models\\BreakX_1200__regime_change_next_5.pkl"
+        },
+        "regime_up_next_5": {
+          "task_type": "classification",
+          "metrics": {
+            "auc_valid": 0.9595422392757369,
+            "auc_test": 0.9634156688170299,
+            "acc_test": 0.9300455963522918,
+            "f1_test": 0.9212906709869043,
+            "pos_rate_train": 0.42427151456970863,
+            "pos_rate_test": 0.41612670986321093
+          },
+          "top_features": [
+            {
+              "feature": "rsi_14",
+              "importance": 0.27728134393692017
+            },
+            {
+              "feature": "bars_since_high_20",
+              "importance": 0.15698222815990448
+            },
+            {
+              "feature": "rz_20",
+              "importance": 0.12261225283145905
+            },
+            {
+              "feature": "dist_from_high_20",
+              "importance": 0.07343889027833939
+            },
+            {
+              "feature": "macd",
+              "importance": 0.06489531695842743
+            },
+            {
+              "feature": "dist_from_low_60",
+              "importance": 0.03567325696349144
+            },
+            {
+              "feature": "dist_from_low_20",
+              "importance": 0.025594791397452354
+            },
+            {
+              "feature": "rz_5",
+              "importance": 0.023959297686815262
+            },
+            {
+              "feature": "bars_since_low_20",
+              "importance": 0.02304517664015293
+            },
+            {
+              "feature": "rvol_20",
+              "importance": 0.012884854339063168
+            },
+            {
+              "feature": "atr_14",
+              "importance": 0.0117466626688838
+            },
+            {
+              "feature": "rsi_2",
+              "importance": 0.009627796709537506
+            },
+            {
+              "feature": "rz_60",
+              "importance": 0.009451434947550297
+            },
+            {
+              "feature": "body",
+              "importance": 0.009448165073990822
+            },
+            {
+              "feature": "macd_signal",
+              "importance": 0.008427134715020657
+            },
+            {
+              "feature": "bb_width_20",
+              "importance": 0.008399225771427155
+            },
+            {
+              "feature": "return_close",
+              "importance": 0.006981994956731796
+            },
+            {
+              "feature": "rmax_20",
+              "importance": 0.006430255249142647
+            },
+            {
+              "feature": "dist_from_high_60",
+              "importance": 0.006052111275494099
+            },
+            {
+              "feature": "rmean_20",
+              "importance": 0.005768027156591415
+            }
+          ],
+          "model_path": "C:\\Users\\PC\\GenomeX\\LabX\\Fourrier\\models\\BreakX_1200__regime_up_next_5.pkl"
+        }
+      }
+    },
+    "GainX 999": {
+      "instrument": "GainX 999",
+      "n_bars": 83336,
+      "n_train": 50001,
+      "n_valid": 16667,
+      "n_test": 16668,
+      "features": [
+        "tick_count",
+        "spread_mean",
+        "spread_std",
+        "mid_std",
+        "body",
+        "range",
+        "upper_wick",
+        "lower_wick",
+        "body_abs",
+        "body_sign",
+        "return_close",
+        "log_return",
+        "return_abs",
+        "rmean_5",
+        "rstd_5",
+        "rmax_5",
+        "rmin_5",
+        "rz_5",
+        "rmean_20",
+        "rstd_20",
+        "rmax_20",
+        "rmin_20",
+        "rz_20",
+        "rmean_60",
+        "rstd_60",
+        "rmax_60",
+        "rmin_60",
+        "rz_60",
+        "rmean_240",
+        "rstd_240",
+        "rmax_240",
+        "rmin_240",
+        "rz_240",
+        "dist_from_high_20",
+        "dist_from_low_20",
+        "dist_from_high_60",
+        "dist_from_low_60",
+        "dist_from_high_240",
+        "dist_from_low_240",
+        "bars_since_high_20",
+        "bars_since_low_20",
+        "rsi_14",
+        "rsi_2",
+        "macd",
+        "macd_signal",
+        "macd_hist",
+        "atr_14",
+        "bb_width_20",
+        "rvol_20",
+        "vol_of_vol",
+        "hour",
+        "day_of_week",
+        "minute",
+        "is_weekend"
+      ],
+      "targets": {
+        "bars_until_next_drop": {
+          "task_type": "regression",
+          "metrics": {
+            "rmse_test": 16.251110801878188,
+            "mae_test": 12.12993335723877,
+            "r2_test": 0.014666318893432617,
+            "target_mean": 16.44205115897682,
+            "target_std": 16.736513515274613
+          },
+          "top_features": [
+            {
+              "feature": "body",
+              "importance": 0.183619886636734
+            },
+            {
+              "feature": "range",
+              "importance": 0.07771459221839905
+            },
+            {
+              "feature": "return_abs",
+              "importance": 0.06355194747447968
+            },
+            {
+              "feature": "body_abs",
+              "importance": 0.06187155470252037
+            },
+            {
+              "feature": "rmean_240",
+              "importance": 0.03933295980095863
+            },
+            {
+              "feature": "rmax_60",
+              "importance": 0.0377269983291626
+            },
+            {
+              "feature": "vol_of_vol",
+              "importance": 0.029676079750061035
+            },
+            {
+              "feature": "rmax_240",
+              "importance": 0.027882369235157967
+            },
+            {
+              "feature": "rmin_240",
+              "importance": 0.026036208495497704
+            },
+            {
+              "feature": "day_of_week",
+              "importance": 0.02511737123131752
+            },
+            {
+              "feature": "rmean_60",
+              "importance": 0.024707548320293427
+            },
+            {
+              "feature": "hour",
+              "importance": 0.024574652314186096
+            },
+            {
+              "feature": "rmax_20",
+              "importance": 0.02393430657684803
+            },
+            {
+              "feature": "rz_5",
+              "importance": 0.022013578563928604
+            },
+            {
+              "feature": "rvol_20",
+              "importance": 0.021962527185678482
+            },
+            {
+              "feature": "is_weekend",
+              "importance": 0.021674126386642456
+            },
+            {
+              "feature": "rmin_60",
+              "importance": 0.02058238349854946
+            },
+            {
+              "feature": "bars_since_high_20",
+              "importance": 0.020077843219041824
+            },
+            {
+              "feature": "bars_since_low_20",
+              "importance": 0.016102110967040062
+            },
+            {
+              "feature": "bb_width_20",
+              "importance": 0.01609313115477562
+            }
+          ],
+          "model_path": "C:\\Users\\PC\\GenomeX\\LabX\\Fourrier\\models\\GainX_999__bars_until_next_drop.pkl"
+        },
+        "is_drop_next_5": {
+          "task_type": "classification",
+          "metrics": {
+            "auc_valid": 0.5201758450001158,
+            "auc_test": 0.4934843657318203,
+            "acc_test": 0.5544756419486441,
+            "f1_test": 0.2963805192344135,
+            "pos_rate_train": 0.25499490010199793,
+            "pos_rate_test": 0.261759059275258
+          },
+          "top_features": [
+            {
+              "feature": "rmean_60",
+              "importance": 0.03548123687505722
+            },
+            {
+              "feature": "rmean_5",
+              "importance": 0.029869336634874344
+            },
+            {
+              "feature": "rmax_5",
+              "importance": 0.02862914651632309
+            },
+            {
+              "feature": "rmin_60",
+              "importance": 0.02829805389046669
+            },
+            {
+              "feature": "rvol_20",
+              "importance": 0.027309345081448555
+            },
+            {
+              "feature": "day_of_week",
+              "importance": 0.02725975029170513
+            },
+            {
+              "feature": "dist_from_high_240",
+              "importance": 0.02634076401591301
+            },
+            {
+              "feature": "rmax_240",
+              "importance": 0.025748534128069878
+            },
+            {
+              "feature": "rmax_60",
+              "importance": 0.025554068386554718
+            },
+            {
+              "feature": "rmax_20",
+              "importance": 0.02552800253033638
+            },
+            {
+              "feature": "log_return",
+              "importance": 0.025132041424512863
+            },
+            {
+              "feature": "rstd_240",
+              "importance": 0.024812160059809685
+            },
+            {
+              "feature": "dist_from_low_60",
+              "importance": 0.02452700398862362
+            },
+            {
+              "feature": "rz_5",
+              "importance": 0.024205053225159645
+            },
+            {
+              "feature": "rmean_240",
+              "importance": 0.023838650435209274
+            },
+            {
+              "feature": "rmin_20",
+              "importance": 0.023317236453294754
+            },
+            {
+              "feature": "hour",
+              "importance": 0.023174693807959557
+            },
+            {
+              "feature": "rmin_240",
+              "importance": 0.02274216152727604
+            },
+            {
+              "feature": "rstd_5",
+              "importance": 0.022738579660654068
+            },
+            {
+              "feature": "bb_width_20",
+              "importance": 0.022099511697888374
+            }
+          ],
+          "model_path": "C:\\Users\\PC\\GenomeX\\LabX\\Fourrier\\models\\GainX_999__is_drop_next_5.pkl"
+        }
+      }
+    }
+  }
+}

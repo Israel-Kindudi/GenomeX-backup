@@ -1,0 +1,31 @@
+
+---
+
+## 📄 `config.yaml`
+
+
+# Path to the GenX project root (read-only access)
+genx_root: C:/Users/PC/GenomeX/genX-feature-dashboard-enhancement/genX-feature-dashboard-enhancement
+
+# Which checks to run by default
+checks:
+  - data_integrity
+  - trade_consistency
+  - optimization_audit
+  - live_audit
+  - ml_audit
+  - risk_audit
+
+# Thresholds
+thresholds:
+  min_trades_per_symbol: 20
+  max_stale_ratio: 0.20
+  max_drawdown_pct: 30.0
+  min_sharpe_ratio: 0.5
+  max_pnl_divergence_pct: 50.0    # live vs backtest
+  ml_min_accuracy: 0.55
+
+# Output
+output:
+  format: tui         # terminal | html | json
+  dir: reports/

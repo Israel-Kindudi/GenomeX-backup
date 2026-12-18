@@ -1,0 +1,37 @@
+{
+  "items": {
+    "L0-1": {
+      "started_at": "2026-10-02T19:49:21.809964",
+      "done": false
+    },
+    "L1-1": {
+      "started_at": "2026-10-02T19:49:36.084205",
+      "done": false
+    },
+    "L0-2": {
+      "started_at": "2026-10-02T20:02:18.829140",
+      "done": false,
+      "completed_at": null,
+      "duration_seconds": 8
+    },
+    "L0-3": {
+      "started_at": "2026-10-02T20:02:38.986762",
+      "done": false
+    },
+    "L1-2": {
+      "started_at": "2026-10-02T20:02:48.672276",
+      "done": false
+    },
+    "L1-3": {
+      "started_at": "2026-10-02T20:02:51.236109",
+      "done": false
+    },
+    "L1-4": {
+      "started_at": "2026-10-02T20:02:56.219009",
+      "done": false
+    }
+  },
+  "kpis": {},
+  "phases": {},
+  "notes": {}
+}

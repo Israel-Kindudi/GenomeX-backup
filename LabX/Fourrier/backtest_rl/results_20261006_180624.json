@@ -1,0 +1,32 @@
+{
+  "generated_at": "2026-10-06T17:06:24.533463Z",
+  "elapsed": 61.5,
+  "results": [
+    {
+      "name": "BreakX 600 (train window)",
+      "n_bars": 83336,
+      "total_pnl": 1876.6599999999064,
+      "sharpe": -0.025664450235664975,
+      "win_rate": 0.3782608695652174,
+      "max_dd": 3058.789999999976,
+      "n_trades": 3220,
+      "avg_bars_held": 11.793167701863354,
+      "long_bars": 0,
+      "short_bars": 41193,
+      "flat_bars": 42143
+    },
+    {
+      "name": "BreakX 600 (valid window)",
+      "n_bars": 31659,
+      "total_pnl": 2867.5199999998745,
+      "sharpe": -0.014475906280442739,
+      "win_rate": 0.3842857142857143,
+      "max_dd": 1678.8699999998962,
+      "n_trades": 2100,
+      "avg_bars_held": 11.75952380952381,
+      "long_bars": 0,
+      "short_bars": 26794,
+      "flat_bars": 4865
+    }
+  ]
+}

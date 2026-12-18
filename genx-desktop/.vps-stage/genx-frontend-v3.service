@@ -1,0 +1,16 @@
+[Unit]
+Description=GenX production-v3 frontend
+After=network.target
+
+[Service]
+Type=simple
+WorkingDirectory=/home/administrator/.genx-bridge-deploy-20261119-1840/frontend
+Environment=NODE_ENV=production
+Environment=HOSTNAME=127.0.0.1
+Environment=PORT=3001
+ExecStart=/usr/bin/node /home/administrator/.genx-bridge-deploy-20261119-1840/frontend/server.js
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=default.target

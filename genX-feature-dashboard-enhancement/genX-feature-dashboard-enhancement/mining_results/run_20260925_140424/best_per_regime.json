@@ -1,0 +1,6 @@
+{
+  "NEUTRAL_0": "Trend Following (default)",
+  "SLOW_LOSS_1": "Scalping RSI+VWMA (tuned)",
+  "SLOW_LOSS_2": "Trend Aroon+RSI+SMA (tuned)",
+  "SLOW_LOSS_3": "Scalping DMI+MACD (default)"
+}

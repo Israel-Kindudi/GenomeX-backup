@@ -1,0 +1,142 @@
+# ============================================================
+# Python
+# ============================================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+.venv/
+env/
+ENV/
+build/
+dist/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ============================================================
+# Jupyter / analysis scratch
+# ============================================================
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+jupyter_*/
+.vscode/
+.idea/
+
+# ============================================================
+# Market data (huge — re-downloadable)
+# ============================================================
+data/*.csv
+data/**/*.csv
+data/forex_data/*.csv
+data/processed/*.csv
+data/processed/*.parquet
+!data/processed/broker_specs_cache.json
+!data/processed/.gitkeep
+
+# ============================================================
+# Live trade data (large + PII-ish)
+# ============================================================
+research_data/trades.jsonl
+research_data/trades_backup*.jsonl
+research_data/archive/
+research_data/archive/*.jsonl
+
+# ============================================================
+# Live session outputs (per-run)
+# ============================================================
+live_results/
+live_results/session_*/
+live_results/forex_session_*/
+trade_models/
+
+# ============================================================
+# Backtest reports (regenerable)
+# ============================================================
+backtest_reports/
+backtest_reports_*/
+backtest_reports_forex/
+backtest_full_summary.csv
+backtest_full_summary_forex.csv
+backtest_comparison.csv
+
+# ============================================================
+# Optimized strategies (regenerable but keep the config, discard outputs)
+# ============================================================
+optimized_strategies/*_final.json
+optimized_strategies/timeframe_matrix.json
+# (keep the folder if it has README or .gitkeep)
+
+# ============================================================
+# Mining results (regenerable)
+# ============================================================
+mining_results/*.json
+!mining_results/.gitkeep
+
+# ============================================================
+# Logs
+# ============================================================
+*.log
+logs/
+bridge_logs/
+genx_logs/
+
+# ============================================================
+# Environment / secrets
+# ============================================================
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+
+# ============================================================
+# OS / editor noise
+# ============================================================
+.DS_Store
+Thumbs.db
+*~
+*.swp
+*.swo
+
+# ============================================================
+# Backup / snapshot folders
+# ============================================================
+*.bak
+*.backup
+*_backup/
+*_legacy/
+*_legacy*/
+
+# ============================================================
+# Large binary blobs
+# ============================================================
+*.zip
+*.tar
+*.tar.gz
+*.7z
+*.rar
+# ============================================================
+# Build / packaging artifacts
+# ============================================================
+build/
+dist/
+*.egg-info/
+*.egg
+.eggs/
+*.whl
+*.spec
+.tox/
+.nox/
+
+# Next.js (if applicable)
+.next/
+out/
+
+# PyInstaller
+*.manifest
+*.spec

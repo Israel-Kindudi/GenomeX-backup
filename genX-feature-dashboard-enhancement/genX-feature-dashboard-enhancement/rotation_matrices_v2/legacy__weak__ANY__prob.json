@@ -1,0 +1,123 @@
+{
+  "generated_at": "2026-11-03T03:12:41.822339",
+  "matrix_id": "legacy__weak__ANY",
+  "engine": "legacy",
+  "description": "Weak edge cells for legacy engine \u2014 15 cells, $6,734 expected PnL",
+  "lookup_order": [
+    "L4_strategy_symbol_regime_session"
+  ],
+  "levels": {
+    "L4_strategy_symbol_regime_session": {
+      "cells": {
+        "Scalping HMA+Stoch (tuned)||BreakX 600||ANY||NY_OVERLAP": {
+          "multiplier": 0.5,
+          "n_historical": 15,
+          "expected_pnl": 76.08,
+          "win_rate": 0.667,
+          "payoff": 1.481
+        },
+        "Trend Following ADX (default)||BreakX 600||ANY||ASIAN": {
+          "multiplier": 0.5,
+          "n_historical": 11,
+          "expected_pnl": 543.6,
+          "win_rate": 0.273,
+          "payoff": 13.06
+        },
+        "Scalping RSI+VWMA (tuned)||FX Vol 60||ANY||DEAD_ZONE": {
+          "multiplier": 0.5,
+          "n_historical": 15,
+          "expected_pnl": 88.68,
+          "win_rate": 0.4,
+          "payoff": 1.94
+        },
+        "Scalping DMI+MACD (default)||FiboX||ANY||ASIAN": {
+          "multiplier": 0.5,
+          "n_historical": 12,
+          "expected_pnl": 99.31,
+          "win_rate": 0.583,
+          "payoff": 1.831
+        },
+        "Scalping DMI+MACD (tuned)||FiboX||ANY||ASIAN": {
+          "multiplier": 0.5,
+          "n_historical": 14,
+          "expected_pnl": 114.54,
+          "win_rate": 0.429,
+          "payoff": 7.255
+        },
+        "Scalping VWAP+StochRSI (default)||FlipX 2||ANY||LONDON": {
+          "multiplier": 0.5,
+          "n_historical": 62,
+          "expected_pnl": 104.13,
+          "win_rate": 0.339,
+          "payoff": 2.132
+        },
+        "Scalping VWAP+StochRSI (tuned)||FlipX 2||ANY||LONDON": {
+          "multiplier": 0.5,
+          "n_historical": 39,
+          "expected_pnl": 203.12,
+          "win_rate": 0.282,
+          "payoff": 2.982
+        },
+        "Scalping DMI+MACD (default)||FlipX 4||ANY||NY_OVERLAP": {
+          "multiplier": 0.5,
+          "n_historical": 16,
+          "expected_pnl": 6.98,
+          "win_rate": 0.688,
+          "payoff": 2.542
+        },
+        "Scalping DMI+MACD (tuned)||FlipX 4||ANY||NY_OVERLAP": {
+          "multiplier": 0.5,
+          "n_historical": 10,
+          "expected_pnl": 1.6,
+          "win_rate": 0.5,
+          "payoff": 1.182
+        },
+        "Scalping VWAP+StochRSI (default)||GainX 400||ANY||LONDON": {
+          "multiplier": 0.5,
+          "n_historical": 35,
+          "expected_pnl": 11.06,
+          "win_rate": 0.514,
+          "payoff": 0.967
+        },
+        "Scalping VWAP+StochRSI (default)||GainX 600||ANY||LONDON": {
+          "multiplier": 0.5,
+          "n_historical": 25,
+          "expected_pnl": 239.05,
+          "win_rate": 0.24,
+          "payoff": 5.925
+        },
+        "Scalping RSI+VWMA (default)||GainX 999||ANY||NY_AFTERNOON": {
+          "multiplier": 0.5,
+          "n_historical": 13,
+          "expected_pnl": 2865.9,
+          "win_rate": 0.462,
+          "payoff": 4.767
+        },
+        "Scalping VWAP+StochRSI (default)||PainX 400||ANY||ASIAN": {
+          "multiplier": 0.5,
+          "n_historical": 44,
+          "expected_pnl": 1543.44,
+          "win_rate": 0.477,
+          "payoff": 2.001
+        },
+        "Scalping VWAP+StochRSI (tuned)||PainX 400||ANY||ASIAN": {
+          "multiplier": 0.5,
+          "n_historical": 35,
+          "expected_pnl": 796.63,
+          "win_rate": 0.429,
+          "payoff": 1.998
+        },
+        "Scalping HMA+Stoch(tuned)||TrendX 1200||ANY||ASIAN": {
+          "multiplier": 0.5,
+          "n_historical": 12,
+          "expected_pnl": 39.72,
+          "win_rate": 0.5,
+          "payoff": 1.065
+        }
+      }
+    }
+  },
+  "cell_count": 15,
+  "expected_pnl_11d": 6733.84,
+  "expected_trades_11d": 358
+}

@@ -1,0 +1,23 @@
+# vps/requirements.txt
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+pydantic==2.5.3
+pydantic-settings==2.1.0
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+python-multipart==0.0.6
+sqlalchemy[asyncio]==2.0.25
+asyncpg==0.29.0
+alembic==1.13.1
+celery[redis]==5.3.6
+redis==5.0.1
+pandas==2.1.4
+numpy==1.26.3
+pyarrow==14.0.2
+lightgbm==4.2.0
+scikit-learn==1.4.0
+scipy==1.11.4
+joblib==1.3.2
+quant-strategies @ git+https://your-git/quant_strategies.git@v1.2.0
+quant-ml @ git+https://your-git/quant_ml.git@v1.2.0
+quant-bt @ git+https://your-git/quant_bt.git@v1.2.0

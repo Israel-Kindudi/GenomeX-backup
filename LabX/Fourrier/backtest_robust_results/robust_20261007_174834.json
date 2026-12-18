@@ -1,0 +1,116 @@
+{
+  "config": {
+    "initial_balance": 500.0,
+    "slippage": 0.5,
+    "sl_mult": 1.5,
+    "tp_mult": 2.0,
+    "signals": [
+      {
+        "label": "painx_rsi",
+        "spread": 7.36,
+        "weight": 0.6
+      },
+      {
+        "label": "switchx_rsi",
+        "spread": 5.0,
+        "weight": 0.2
+      },
+      {
+        "label": "breakx_adx",
+        "spread": 5.0,
+        "weight": 0.2
+      }
+    ]
+  },
+  "per_signal": {
+    "painx_rsi": {
+      "trades": 2073,
+      "mean": 129.74102125973377,
+      "std": 144.75566677774873,
+      "sharpe": 0.8962759396414002,
+      "win_rate": 0.8335745296671491,
+      "total_pnl": 268953.1370714281,
+      "equity_stats": {
+        "start": 500.0,
+        "end": 269453.13707142824,
+        "total_return_pct": 53790.62741428564,
+        "max_dd": 0.0,
+        "max_dd_pct": 0.0,
+        "longest_dd_days": 0,
+        "daily_sharpe": 0.19809345684744292,
+        "positive_days": 70,
+        "negative_days": 0,
+        "total_days": 70
+      }
+    },
+    "switchx_rsi": {
+      "trades": 2493,
+      "mean": -0.6988388917540184,
+      "std": 12.306986341006157,
+      "sharpe": -0.056783917068295574,
+      "win_rate": 0.5716004813477737,
+      "total_pnl": -1742.2053571427678,
+      "equity_stats": {
+        "start": 500.0,
+        "end": -1242.2053571427678,
+        "total_return_pct": -348.4410714285536,
+        "max_dd": 1885.036071428549,
+        "max_dd_pct": 293.23988875094796,
+        "longest_dd_days": 62,
+        "daily_sharpe": 0.11222785540766907,
+        "positive_days": 39,
+        "negative_days": 31,
+        "total_days": 70
+      }
+    },
+    "breakx_adx": {
+      "trades": 1205,
+      "mean": 0.035716064018789094,
+      "std": 13.173764088647962,
+      "sharpe": 0.0027111510254912694,
+      "win_rate": 0.5468879668049793,
+      "total_pnl": 43.03785714264086,
+      "equity_stats": {
+        "start": 500.0,
+        "end": 543.0378571426409,
+        "total_return_pct": 8.607571428528171,
+        "max_dd": 474.1789285717241,
+        "max_dd_pct": 86.42080658931086,
+        "longest_dd_days": 40,
+        "daily_sharpe": 0.08924115294232929,
+        "positive_days": 37,
+        "negative_days": 33,
+        "total_days": 70
+      }
+    }
+  },
+  "portfolio": {
+    "start": 2699.806142857107,
+    "end": 161532.04874285686,
+    "total_return_pct": 5883.098052066559,
+    "max_dd": 0.0,
+    "max_dd_pct": 0.0,
+    "longest_dd_days": 0,
+    "daily_sharpe": 0.380364427257232,
+    "positive_days": 69,
+    "negative_days": 0,
+    "total_days": 69
+  },
+  "correlation": {
+    "painx_rsi": {
+      "painx_rsi": 1.0,
+      "switchx_rsi": -0.3390751945739756,
+      "breakx_adx": -0.2668165142423924
+    },
+    "switchx_rsi": {
+      "painx_rsi": -0.3390751945739756,
+      "switchx_rsi": 1.0,
+      "breakx_adx": -0.05540223527683502
+    },
+    "breakx_adx": {
+      "painx_rsi": -0.2668165142423924,
+      "switchx_rsi": -0.05540223527683502,
+      "breakx_adx": 1.0
+    }
+  }
+}

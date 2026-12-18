@@ -1,0 +1,92 @@
+{
+  "matrix_id": "quantX__strong__RANGING",
+  "engine": "quantX",
+  "generated_at": "2026-11-03T03:12:41.853421",
+  "description": "Strong edge cells for quantX engine \u2014 5 cells, $549 expected PnL",
+  "default_action": "block",
+  "allow": [
+    {
+      "strategy": "quantX: smma_crossover_trend",
+      "symbol": "FX Vol 20",
+      "regime": "RANGING",
+      "session": "ASIAN"
+    },
+    {
+      "strategy": "quantX: atr_channel_breakout",
+      "symbol": "GainX 400",
+      "regime": "RANGING",
+      "session": "NY_OVERLAP"
+    },
+    {
+      "strategy": "quantX: qqe_bollinger_trend",
+      "symbol": "PainX 1200",
+      "regime": "RANGING",
+      "session": "NY_OVERLAP"
+    },
+    {
+      "strategy": "quantX: parabolic_sar_trend",
+      "symbol": "SwitchX 600",
+      "regime": "RANGING",
+      "session": "NY_AFTERNOON"
+    },
+    {
+      "strategy": "quantX: triple_confirmation",
+      "symbol": "SwitchX 600",
+      "regime": "RANGING",
+      "session": "NY_AFTERNOON"
+    }
+  ],
+  "cell_count": 5,
+  "cells": [
+    {
+      "strategy": "quantX: smma_crossover_trend",
+      "symbol": "FX Vol 20",
+      "regime": "RANGING",
+      "session": "ASIAN",
+      "size_pct": 50,
+      "n": 8,
+      "expected_pnl": 89.74,
+      "win_rate": 0.875
+    },
+    {
+      "strategy": "quantX: atr_channel_breakout",
+      "symbol": "GainX 400",
+      "regime": "RANGING",
+      "session": "NY_OVERLAP",
+      "size_pct": 50,
+      "n": 5,
+      "expected_pnl": 73.06,
+      "win_rate": 0.8
+    },
+    {
+      "strategy": "quantX: qqe_bollinger_trend",
+      "symbol": "PainX 1200",
+      "regime": "RANGING",
+      "session": "NY_OVERLAP",
+      "size_pct": 50,
+      "n": 5,
+      "expected_pnl": 80.96,
+      "win_rate": 0.8
+    },
+    {
+      "strategy": "quantX: parabolic_sar_trend",
+      "symbol": "SwitchX 600",
+      "regime": "RANGING",
+      "session": "NY_AFTERNOON",
+      "size_pct": 50,
+      "n": 7,
+      "expected_pnl": 169.17,
+      "win_rate": 0.714
+    },
+    {
+      "strategy": "quantX: triple_confirmation",
+      "symbol": "SwitchX 600",
+      "regime": "RANGING",
+      "session": "NY_AFTERNOON",
+      "size_pct": 50,
+      "n": 5,
+      "expected_pnl": 136.39,
+      "win_rate": 0.8
+    }
+  ]
+}

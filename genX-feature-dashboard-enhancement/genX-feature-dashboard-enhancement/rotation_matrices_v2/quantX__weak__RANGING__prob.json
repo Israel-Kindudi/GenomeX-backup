@@ -1,0 +1,39 @@
+{
+  "generated_at": "2026-11-03T03:12:41.867378",
+  "matrix_id": "quantX__weak__RANGING",
+  "engine": "quantX",
+  "description": "Weak edge cells for quantX engine \u2014 3 cells, $572 expected PnL",
+  "lookup_order": [
+    "L4_strategy_symbol_regime_session"
+  ],
+  "levels": {
+    "L4_strategy_symbol_regime_session": {
+      "cells": {
+        "quantX: parabolic_sar_trend||FX Vol 80||RANGING||ASIAN": {
+          "multiplier": 0.5,
+          "n_historical": 5,
+          "expected_pnl": 28.17,
+          "win_rate": 0.2,
+          "payoff": 14.309
+        },
+        "quantX: volatility_regime_switch||FX Vol 99||RANGING||ASIAN": {
+          "multiplier": 0.5,
+          "n_historical": 6,
+          "expected_pnl": 75.73,
+          "win_rate": 0.5,
+          "payoff": 41.282
+        },
+        "quantX: aroon_rsi_trend||SwitchX 600||RANGING||NY_AFTERNOON": {
+          "multiplier": 0.5,
+          "n_historical": 6,
+          "expected_pnl": 467.89,
+          "win_rate": 1.0,
+          "payoff": 0.0
+        }
+      }
+    }
+  },
+  "cell_count": 3,
+  "expected_pnl_11d": 571.79,
+  "expected_trades_11d": 17
+}

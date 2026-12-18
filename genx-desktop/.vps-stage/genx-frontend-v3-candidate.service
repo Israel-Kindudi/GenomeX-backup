@@ -1,0 +1,16 @@
+[Unit]
+Description=GenX production-v3 frontend release candidate
+After=network.target
+
+[Service]
+Type=simple
+WorkingDirectory=/home/administrator/.genx-v3-release-candidate-20261119/standalone
+Environment=NODE_ENV=production
+Environment=HOSTNAME=127.0.0.1
+Environment=PORT=3001
+ExecStart=/usr/bin/node /home/administrator/.genx-v3-release-candidate-20261119/standalone/server.js
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=default.target

@@ -1,0 +1,540 @@
+{
+  "matrix_id": "legacy__weak__WEAK_TREND",
+  "engine": "legacy",
+  "generated_at": "2026-11-03T03:12:41.847426",
+  "description": "Weak edge cells for legacy engine \u2014 33 cells, $27,876 expected PnL",
+  "default_action": "block",
+  "allow": [
+    {
+      "strategy": "Scalping HMA+Stoch (tuned)",
+      "symbol": "BreakX 1200",
+      "regime": "WEAK_TREND",
+      "session": "ASIAN"
+    },
+    {
+      "strategy": "Scalping RSI+VWMA (default)",
+      "symbol": "BreakX 1200",
+      "regime": "WEAK_TREND",
+      "session": "LONDON"
+    },
+    {
+      "strategy": "Trend Following ADX (default)",
+      "symbol": "BreakX 1200",
+      "regime": "WEAK_TREND",
+      "session": "NY_AFTERNOON"
+    },
+    {
+      "strategy": "Scalping DMI+MACD (default)",
+      "symbol": "BreakX 1800",
+      "regime": "WEAK_TREND",
+      "session": "LONDON"
+    },
+    {
+      "strategy": "Scalping HMA+Stoch (tuned)",
+      "symbol": "BreakX 1800",
+      "regime": "WEAK_TREND",
+      "session": "ASIAN"
+    },
+    {
+      "strategy": "Scalping RSI+VWMA (tuned)",
+      "symbol": "BreakX 1800",
+      "regime": "WEAK_TREND",
+      "session": "NY_OVERLAP"
+    },
+    {
+      "strategy": "Trend Aroon+RSI+SMA (tuned)",
+      "symbol": "BreakX 1800",
+      "regime": "WEAK_TREND",
+      "session": "ASIAN"
+    },
+    {
+      "strategy": "Scalping HMA+Stoch (tuned)",
+      "symbol": "FX Vol 20",
+      "regime": "WEAK_TREND",
+      "session": "DEAD_ZONE"
+    },
+    {
+      "strategy": "Scalping DMI+MACD (default)",
+      "symbol": "FX Vol 40",
+      "regime": "WEAK_TREND",
+      "session": "ASIAN"
+    },
+    {
+      "strategy": "Trend Aroon+RSI+SMA (tuned)",
+      "symbol": "FX Vol 40",
+      "regime": "WEAK_TREND",
+      "session": "ASIAN"
+    },
+    {
+      "strategy": "Trend Aroon+RSI+SMA (tuned)",
+      "symbol": "FX Vol 80",
+      "regime": "WEAK_TREND",
+      "session": "LONDON"
+    },
+    {
+      "strategy": "Scalping DMI+MACD (tuned)",
+      "symbol": "FX Vol 99",
+      "regime": "WEAK_TREND",
+      "session": "DEAD_ZONE"
+    },
+    {
+      "strategy": "Trend Aroon+RSI+SMA (tuned)",
+      "symbol": "FX Vol 99",
+      "regime": "WEAK_TREND",
+      "session": "ASIAN"
+    },
+    {
+      "strategy": "Scalping RSI+VWMA (default)",
+      "symbol": "FlipX 1",
+      "regime": "WEAK_TREND",
+      "session": "NY_AFTERNOON"
+    },
+    {
+      "strategy": "Scalping DMI+MACD (default)",
+      "symbol": "FlipX 2",
+      "regime": "WEAK_TREND",
+      "session": "DEAD_ZONE"
+    },
+    {
+      "strategy": "Scalping RSI+VWMA (default)",
+      "symbol": "FlipX 2",
+      "regime": "WEAK_TREND",
+      "session": "NY_AFTERNOON"
+    },
+    {
+      "strategy": "Scalping RSI+VWMA (tuned)",
+      "symbol": "FlipX 2",
+      "regime": "WEAK_TREND",
+      "session": "NY_AFTERNOON"
+    },
+    {
+      "strategy": "Trend Aroon+RSI+SMA (tuned)",
+      "symbol": "FlipX 2",
+      "regime": "WEAK_TREND",
+      "session": "NY_OVERLAP"
+    },
+    {
+      "strategy": "Trend Following ADX (default)",
+      "symbol": "FlipX 2",
+      "regime": "WEAK_TREND",
+      "session": "NY_AFTERNOON"
+    },
+    {
+      "strategy": "Scalping DMI+MACD (default)",
+      "symbol": "FlipX 3",
+      "regime": "WEAK_TREND",
+      "session": "NY_OVERLAP"
+    },
+    {
+      "strategy": "Scalping (default)",
+      "symbol": "FlipX 5",
+      "regime": "WEAK_TREND",
+      "session": "ASIAN"
+    },
+    {
+      "strategy": "Scalping RSI+VWMA (tuned)",
+      "symbol": "GainX 1200",
+      "regime": "WEAK_TREND",
+      "session": "LONDON"
+    },
+    {
+      "strategy": "Scalping RSI+VWMA (tuned)",
+      "symbol": "GainX 400",
+      "regime": "WEAK_TREND",
+      "session": "NY_AFTERNOON"
+    },
+    {
+      "strategy": "Trend Following (default)",
+      "symbol": "GainX 400",
+      "regime": "WEAK_TREND",
+      "session": "ASIAN"
+    },
+    {
+      "strategy": "Scalping DMI+MACD (tuned)",
+      "symbol": "GainX 600",
+      "regime": "WEAK_TREND",
+      "session": "ASIAN"
+    },
+    {
+      "strategy": "Scalping RSI+VWMA (tuned)",
+      "symbol": "GainX 800",
+      "regime": "WEAK_TREND",
+      "session": "NY_OVERLAP"
+    },
+    {
+      "strategy": "Scalping DMI+MACD (default)",
+      "symbol": "PainX 400",
+      "regime": "WEAK_TREND",
+      "session": "LONDON"
+    },
+    {
+      "strategy": "Trend Following (default)",
+      "symbol": "PainX 600",
+      "regime": "WEAK_TREND",
+      "session": "DEAD_ZONE"
+    },
+    {
+      "strategy": "Scalping DMI+MACD (tuned)",
+      "symbol": "PlusX 1",
+      "regime": "WEAK_TREND",
+      "session": "ASIAN"
+    },
+    {
+      "strategy": "Scalping RSI+VWMA (default)",
+      "symbol": "PlusX 1",
+      "regime": "WEAK_TREND",
+      "session": "NY_OVERLAP"
+    },
+    {
+      "strategy": "Scalping DMI+MACD (default)",
+      "symbol": "SFX Vol 20",
+      "regime": "WEAK_TREND",
+      "session": "DEAD_ZONE"
+    },
+    {
+      "strategy": "Trend Following ADX (default)",
+      "symbol": "SwitchX 1200",
+      "regime": "WEAK_TREND",
+      "session": "NY_AFTERNOON"
+    },
+    {
+      "strategy": "Trend Following (default)",
+      "symbol": "TrendX 600",
+      "regime": "WEAK_TREND",
+      "session": "NY_AFTERNOON"
+    }
+  ],
+  "cell_count": 33,
+  "cells": [
+    {
+      "strategy": "Scalping HMA+Stoch (tuned)",
+      "symbol": "BreakX 1200",
+      "regime": "WEAK_TREND",
+      "session": "ASIAN",
+      "size_pct": 50,
+      "n": 14,
+      "expected_pnl": 59.13,
+      "win_rate": 0.714
+    },
+    {
+      "strategy": "Scalping RSI+VWMA (default)",
+      "symbol": "BreakX 1200",
+      "regime": "WEAK_TREND",
+      "session": "LONDON",
+      "size_pct": 50,
+      "n": 16,
+      "expected_pnl": 1862.2,
+      "win_rate": 0.688
+    },
+    {
+      "strategy": "Trend Following ADX (default)",
+      "symbol": "BreakX 1200",
+      "regime": "WEAK_TREND",
+      "session": "NY_AFTERNOON",
+      "size_pct": 50,
+      "n": 10,
+      "expected_pnl": 741.26,
+      "win_rate": 0.7
+    },
+    {
+      "strategy": "Scalping DMI+MACD (default)",
+      "symbol": "BreakX 1800",
+      "regime": "WEAK_TREND",
+      "session": "LONDON",
+      "size_pct": 50,
+      "n": 19,
+      "expected_pnl": 1918.1,
+      "win_rate": 0.737
+    },
+    {
+      "strategy": "Scalping HMA+Stoch (tuned)",
+      "symbol": "BreakX 1800",
+      "regime": "WEAK_TREND",
+      "session": "ASIAN",
+      "size_pct": 50,
+      "n": 18,
+      "expected_pnl": 758.73,
+      "win_rate": 0.667
+    },
+    {
+      "strategy": "Scalping RSI+VWMA (tuned)",
+      "symbol": "BreakX 1800",
+      "regime": "WEAK_TREND",
+      "session": "NY_OVERLAP",
+      "size_pct": 50,
+      "n": 18,
+      "expected_pnl": 2199.41,
+      "win_rate": 0.722
+    },
+    {
+      "strategy": "Trend Aroon+RSI+SMA (tuned)",
+      "symbol": "BreakX 1800",
+      "regime": "WEAK_TREND",
+      "session": "ASIAN",
+      "size_pct": 50,
+      "n": 12,
+      "expected_pnl": 893.06,
+      "win_rate": 0.583
+    },
+    {
+      "strategy": "Scalping HMA+Stoch (tuned)",
+      "symbol": "FX Vol 20",
+      "regime": "WEAK_TREND",
+      "session": "DEAD_ZONE",
+      "size_pct": 50,
+      "n": 12,
+      "expected_pnl": 249.15,
+      "win_rate": 0.5
+    },
+    {
+      "strategy": "Scalping DMI+MACD (default)",
+      "symbol": "FX Vol 40",
+      "regime": "WEAK_TREND",
+      "session": "ASIAN",
+      "size_pct": 50,
+      "n": 49,
+      "expected_pnl": 1276.93,
+      "win_rate": 0.347
+    },
+    {
+      "strategy": "Trend Aroon+RSI+SMA (tuned)",
+      "symbol": "FX Vol 40",
+      "regime": "WEAK_TREND",
+      "session": "ASIAN",
+      "size_pct": 50,
+      "n": 11,
+      "expected_pnl": 1363.74,
+      "win_rate": 0.727
+    },
+    {
+      "strategy": "Trend Aroon+RSI+SMA (tuned)",
+      "symbol": "FX Vol 80",
+      "regime": "WEAK_TREND",
+      "session": "LONDON",
+      "size_pct": 50,
+      "n": 10,
+      "expected_pnl": 80.49,
+      "win_rate": 0.6
+    },
+    {
+      "strategy": "Scalping DMI+MACD (tuned)",
+      "symbol": "FX Vol 99",
+      "regime": "WEAK_TREND",
+      "session": "DEAD_ZONE",
+      "size_pct": 50,
+      "n": 69,
+      "expected_pnl": 314.8,
+      "win_rate": 0.348
+    },
+    {
+      "strategy": "Trend Aroon+RSI+SMA (tuned)",
+      "symbol": "FX Vol 99",
+      "regime": "WEAK_TREND",
+      "session": "ASIAN",
+      "size_pct": 50,
+      "n": 27,
+      "expected_pnl": 163.23,
+      "win_rate": 0.296
+    },
+    {
+      "strategy": "Scalping RSI+VWMA (default)",
+      "symbol": "FlipX 1",
+      "regime": "WEAK_TREND",
+      "session": "NY_AFTERNOON",
+      "size_pct": 50,
+      "n": 12,
+      "expected_pnl": 472.87,
+      "win_rate": 0.5
+    },
+    {
+      "strategy": "Scalping DMI+MACD (default)",
+      "symbol": "FlipX 2",
+      "regime": "WEAK_TREND",
+      "session": "DEAD_ZONE",
+      "size_pct": 50,
+      "n": 74,
+      "expected_pnl": 276.35,
+      "win_rate": 0.459
+    },
+    {
+      "strategy": "Scalping RSI+VWMA (default)",
+      "symbol": "FlipX 2",
+      "regime": "WEAK_TREND",
+      "session": "NY_AFTERNOON",
+      "size_pct": 50,
+      "n": 10,
+      "expected_pnl": 685.59,
+      "win_rate": 0.5
+    },
+    {
+      "strategy": "Scalping RSI+VWMA (tuned)",
+      "symbol": "FlipX 2",
+      "regime": "WEAK_TREND",
+      "session": "NY_AFTERNOON",
+      "size_pct": 50,
+      "n": 53,
+      "expected_pnl": 597.4,
+      "win_rate": 0.34
+    },
+    {
+      "strategy": "Trend Aroon+RSI+SMA (tuned)",
+      "symbol": "FlipX 2",
+      "regime": "WEAK_TREND",
+      "session": "NY_OVERLAP",
+      "size_pct": 50,
+      "n": 13,
+      "expected_pnl": 1516.98,
+      "win_rate": 0.615
+    },
+    {
+      "strategy": "Trend Following ADX (default)",
+      "symbol": "FlipX 2",
+      "regime": "WEAK_TREND",
+      "session": "NY_AFTERNOON",
+      "size_pct": 50,
+      "n": 13,
+      "expected_pnl": 378.38,
+      "win_rate": 0.385
+    },
+    {
+      "strategy": "Scalping DMI+MACD (default)",
+      "symbol": "FlipX 3",
+      "regime": "WEAK_TREND",
+      "session": "NY_OVERLAP",
+      "size_pct": 50,
+      "n": 52,
+      "expected_pnl": 839.82,
+      "win_rate": 0.327
+    },
+    {
+      "strategy": "Scalping (default)",
+      "symbol": "FlipX 5",
+      "regime": "WEAK_TREND",
+      "session": "ASIAN",
+      "size_pct": 50,
+      "n": 12,
+      "expected_pnl": 930.04,
+      "win_rate": 0.667
+    },
+    {
+      "strategy": "Scalping RSI+VWMA (tuned)",
+      "symbol": "GainX 1200",
+      "regime": "WEAK_TREND",
+      "session": "LONDON",
+      "size_pct": 50,
+      "n": 12,
+      "expected_pnl": 1633.32,
+      "win_rate": 0.583
+    },
+    {
+      "strategy": "Scalping RSI+VWMA (tuned)",
+      "symbol": "GainX 400",
+      "regime": "WEAK_TREND",
+      "session": "NY_AFTERNOON",
+      "size_pct": 50,
+      "n": 48,
+      "expected_pnl": 844.8,
+      "win_rate": 0.292
+    },
+    {
+      "strategy": "Trend Following (default)",
+      "symbol": "GainX 400",
+      "regime": "WEAK_TREND",
+      "session": "ASIAN",
+      "size_pct": 50,
+      "n": 12,
+      "expected_pnl": 43.54,
+      "win_rate": 0.917
+    },
+    {
+      "strategy": "Scalping DMI+MACD (tuned)",
+      "symbol": "GainX 600",
+      "regime": "WEAK_TREND",
+      "session": "ASIAN",
+      "size_pct": 50,
+      "n": 17,
+      "expected_pnl": 1691.54,
+      "win_rate": 0.588
+    },
+    {
+      "strategy": "Scalping RSI+VWMA (tuned)",
+      "symbol": "GainX 800",
+      "regime": "WEAK_TREND",
+      "session": "NY_OVERLAP",
+      "size_pct": 50,
+      "n": 15,
+      "expected_pnl": 363.11,
+      "win_rate": 0.533
+    },
+    {
+      "strategy": "Scalping DMI+MACD (default)",
+      "symbol": "PainX 400",
+      "regime": "WEAK_TREND",
+      "session": "LONDON",
+      "size_pct": 50,
+      "n": 107,
+      "expected_pnl": 36.78,
+      "win_rate": 0.579
+    },
+    {
+      "strategy": "Trend Following (default)",
+      "symbol": "PainX 600",
+      "regime": "WEAK_TREND",
+      "session": "DEAD_ZONE",
+      "size_pct": 50,
+      "n": 11,
+      "expected_pnl": 2407.23,
+      "win_rate": 0.909
+    },
+    {
+      "strategy": "Scalping DMI+MACD (tuned)",
+      "symbol": "PlusX 1",
+      "regime": "WEAK_TREND",
+      "session": "ASIAN",
+      "size_pct": 50,
+      "n": 60,
+      "expected_pnl": 711.8,
+      "win_rate": 0.4
+    },
+    {
+      "strategy": "Scalping RSI+VWMA (default)",
+      "symbol": "PlusX 1",
+      "regime": "WEAK_TREND",
+      "session": "NY_OVERLAP",
+      "size_pct": 50,
+      "n": 52,
+      "expected_pnl": 396.98,
+      "win_rate": 0.288
+    },
+    {
+      "strategy": "Scalping DMI+MACD (default)",
+      "symbol": "SFX Vol 20",
+      "regime": "WEAK_TREND",
+      "session": "DEAD_ZONE",
+      "size_pct": 50,
+      "n": 33,
+      "expected_pnl": 875.52,
+      "win_rate": 0.485
+    },
+    {
+      "strategy": "Trend Following ADX (default)",
+      "symbol": "SwitchX 1200",
+      "regime": "WEAK_TREND",
+      "session": "NY_AFTERNOON",
+      "size_pct": 50,
+      "n": 13,
+      "expected_pnl": 579.94,
+      "win_rate": 0.692
+    },
+    {
+      "strategy": "Trend Following (default)",
+      "symbol": "TrendX 600",
+      "regime": "WEAK_TREND",
+      "session": "NY_AFTERNOON",
+      "size_pct": 50,
+      "n": 15,
+      "expected_pnl": 713.44,
+      "win_rate": 0.533
+    }
+  ]
+}

@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>SyntX Reverse Engineering · Dashboard</title>
+<style>
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0; padding: 0; background: #05070d; color: #e6eefc;
+    font-family: 'JetBrains Mono', 'Fira Code', Consolas, monospace;
+    overflow-x: hidden;
+  }
+  body.light { background: #f5f7fb; color: #0a0e17; }
+  #matrix-canvas { position: fixed; top:0; left:0; width:100%; height:100%;
+    z-index:0; opacity:0.15; pointer-events:none; }
+  body.light #matrix-canvas { opacity: 0.06; }
+  #particle-canvas { position: fixed; top:0; left:0; width:100%; height:100%;
+    z-index:1; opacity:0.5; pointer-events:none; }
+  .container { position: relative; z-index:2; max-width: 1400px;
+    margin: 0 auto; padding: 30px 24px 80px; }
+  header { text-align: center; padding: 40px 0 30px; }
+  header h1 { font-size: 3.2em; font-weight: 900; letter-spacing: 4px;
+    background: linear-gradient(90deg, #00ffe1, #00b3ff, #ff00e5, #00ffe1);
+    background-size: 300% auto;
+    -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+    background-clip: text; animation: shine 6s linear infinite; margin: 0; }
+  @keyframes shine { to { background-position: 300% center; } }
+  header .sub { margin-top: 12px; color: #6a8fb5; font-size: 0.95em;
+    letter-spacing: 2px; }
+  .status-bar { display:flex; justify-content:center; gap:16px;
+    margin: 20px 0 30px; flex-wrap: wrap; }
+  .status-pill { padding: 8px 16px; border-radius: 20px; font-size: 0.85em;
+    border: 1px solid rgba(0, 255, 225, 0.3);
+    background: rgba(0, 255, 225, 0.05); color: #00ffe1;
+    animation: pulse 3s ease-in-out infinite; }
+  @keyframes pulse {
+    0%, 100% { box-shadow: 0 0 0 0 rgba(0, 255, 225, 0.4); }
+    50% { box-shadow: 0 0 0 8px rgba(0, 255, 225, 0); } }
+  .controls { display:flex; justify-content:center; gap:12px;
+    margin: 20px 0; flex-wrap: wrap; }
+  .btn { padding: 10px 20px; border-radius: 8px;
+    background: rgba(0, 179, 255, 0.1);
+    border: 1px solid rgba(0, 179, 255, 0.4);
+    color: #00b3ff; cursor: pointer; font-family: inherit; font-size: 0.9em;
+    transition: all 0.2s; }
+  .btn:hover { background: rgba(0, 179, 255, 0.25);
+    box-shadow: 0 0 20px rgba(0, 179, 255, 0.5);
+    transform: translateY(-2px); }
+  .family-grid { display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 16px; margin: 30px 0; }
+  .family-card { padding: 20px; border-radius: 12px;
+    background: rgba(10, 18, 30, 0.7);
+    border: 1px solid rgba(0, 255, 225, 0.2);
+    backdrop-filter: blur(10px); transition: all 0.3s; }
+  body.light .family-card { background: rgba(255,255,255,0.7);
+    border-color: rgba(0,150,200,0.3); }
+  .family-card:hover { transform: translateY(-4px);
+    border-color: rgba(0, 255, 225, 0.6);
+    box-shadow: 0 8px 40px rgba(0, 255, 225, 0.2); }
+  .family-name { font-size: 1.1em; font-weight: 700; color: #00ffe1;
+    margin-bottom: 12px; letter-spacing: 1px; }
+  .family-stats { font-size: 0.85em; line-height: 1.8; color: #8ab5d5; }
+  .family-stats .num { color: #fff; font-weight: 600; }
+  .family-stats .tradeable { color: #00ff7f; }
+  .family-stats .marginal { color: #ffd700; }
+  .family-stats .not { color: #ff4560; }
+  .search-box { width: 100%; max-width: 400px; padding: 12px 20px;
+    background: rgba(10, 18, 30, 0.8);
+    border: 1px solid rgba(0, 179, 255, 0.3);
+    border-radius: 8px; color: #e6eefc; font-family: inherit;
+    font-size: 0.95em; outline: none; transition: all 0.2s; }
+  body.light .search-box { background: #fff; color: #000; }
+  .search-box:focus { border-color: #00ffe1;
+    box-shadow: 0 0 20px rgba(0, 255, 225, 0.4); }
+  table { width: 100%; border-collapse: collapse; margin-top: 20px;
+    background: rgba(10, 18, 30, 0.5); border-radius: 12px;
+    overflow: hidden; border: 1px solid rgba(0, 179, 255, 0.2);
+    backdrop-filter: blur(8px); }
+  body.light table { background: rgba(255,255,255,0.9); }
+  th { background: rgba(0, 179, 255, 0.15);
+    padding: 14px 12px; text-align: left; font-size: 0.8em;
+    text-transform: uppercase; letter-spacing: 1.5px; color: #00b3ff;
+    cursor: pointer; user-select: none;
+    border-bottom: 2px solid rgba(0, 179, 255, 0.3); white-space: nowrap; }
+  th:hover { background: rgba(0, 179, 255, 0.3); }
+  td { padding: 12px; font-size: 0.85em;
+    border-bottom: 1px solid rgba(0, 179, 255, 0.1); }
+  tr { transition: background 0.15s; }
+  tr:hover { background: rgba(0, 255, 225, 0.05); }
+  .verdict { padding: 4px 10px; border-radius: 12px;
+    font-size: 0.75em; font-weight: 700;
+    letter-spacing: 0.5px; white-space: nowrap; }
+  .verdict-TRADEABLE { background: rgba(0,255,127,0.15);
+    color: #00ff7f; border: 1px solid rgba(0,255,127,0.4); }
+  .verdict-POSSIBLY { background: rgba(0,255,200,0.15);
+    color: #00ffc8; border: 1px solid rgba(0,255,200,0.4); }
+  .verdict-MARGINAL { background: rgba(255,215,0,0.15);
+    color: #ffd700; border: 1px solid rgba(255,215,0,0.4); }
+  .verdict-NOT { background: rgba(255,69,96,0.15);
+    color: #ff4560; border: 1px solid rgba(255,69,96,0.4); }
+  .tag-yes { color: #00ff7f; font-weight: 700; }
+  .tag-no  { color: #ff4560; }
+  .numeric { font-variant-numeric: tabular-nums; }
+  .progress-mini { display:inline-block; width:60px; height:6px;
+    background: rgba(255,255,255,0.1); border-radius: 3px;
+    overflow: hidden; vertical-align: middle; margin-right: 8px; }
+  .progress-mini > div { height: 100%;
+    background: linear-gradient(90deg, #00ffe1, #00b3ff);
+    transition: width 0.5s; }
+  footer { text-align: center; color: #4a6785; font-size: 0.8em;
+    margin-top: 60px; padding: 30px 0;
+    border-top: 1px solid rgba(0, 179, 255, 0.15); }
+  footer .heart { color: #ff4560; }
+  .toggle { position: fixed; top: 20px; right: 20px; z-index: 10;
+    cursor: pointer; background: rgba(10, 18, 30, 0.9);
+    border: 1px solid rgba(0, 255, 225, 0.4);
+    padding: 10px 16px; border-radius: 20px;
+    color: #00ffe1; font-size: 1.2em; transition: all 0.2s; }
+  .toggle:hover { background: rgba(0, 255, 225, 0.2); }
+  @media (max-width: 700px) {
+    header h1 { font-size: 1.8em; letter-spacing: 2px; }
+    td, th { font-size: 0.7em; padding: 8px 6px; } }
+</style>
+</head>
+<body>
+<canvas id="matrix-canvas"></canvas>
+<canvas id="particle-canvas"></canvas>
+<div class="toggle" onclick="toggleTheme()">🌗</div>
+
+<div class="container">
+  <header>
+    <h1>SYNTX · REVERSE ENGINEERING</h1>
+    <div class="sub">MONTE CARLO · EDGE DETECTION · FINAL VERDICT</div>
+    <div class="status-bar">
+      <div class="status-pill" id="total-files">Files: —</div>
+      <div class="status-pill" id="total-tradeable">Tradeable: —</div>
+      <div class="status-pill" id="total-recovered">Recovered: —</div>
+      <div class="status-pill" id="gen-time">Generated: —</div>
+    </div>
+  </header>
+  <div class="family-grid" id="family-grid"></div>
+  <div class="controls">
+    <input class="search-box" type="text" id="search" placeholder="🔍 Search..." oninput="filterRows()">
+    <button class="btn" onclick="exportJSON()">⬇ JSON</button>
+    <button class="btn" onclick="exportCSV()">⬇ CSV</button>
+    <button class="btn" onclick="location.reload()">⟳ Refresh</button>
+  </div>
+  <div style="overflow-x:auto;">
+  <table id="main-table">
+    <thead><tr>
+      <th onclick="sortBy('file')">File</th>
+      <th onclick="sortBy('family')">Family</th>
+      <th onclick="sortBy('param')">Param</th>
+      <th onclick="sortBy('recovered')">Rec</th>
+      <th onclick="sortBy('ks_p')">KS p</th>
+      <th onclick="sortBy('b1_acc')">B1 Acc</th>
+      <th onclick="sortBy('b2_hurst')">Hurst</th>
+      <th onclick="sortBy('b2_vol')">Vol Clust</th>
+      <th onclick="sortBy('b3_max_dev')">n-gram</th>
+      <th onclick="sortBy('verdict')">Verdict</th>
+    </tr></thead>
+    <tbody id="table-body"></tbody>
+  </table>
+  </div>
+  <footer>
+    <div>Pipeline built with <span class="heart">♥</span> by GenX</div>
+    <div style="margin-top:8px;">See pipeline_result.json for full data</div>
+  </footer>
+</div>
+
+<script>
+const ROWS = [{"file": "Ticks_BreakX 1200_2026.01.01_to_2026.01.02.csv", "family": "BREAKX", "param": "1200_2026.01.01_to", "verdict": "POSSIBLY TRADEABLE (patterns)", "recovered": false, "ks_p": 0.0, "b1_acc": 0.4775, "b1_sig": false, "b2_vol": 0.0048, "b2_hurst": 1.175, "b3_max_dev": 0.5588, "b4_hour": true, "n_ticks": 86281, "generator": {"family": "BREAKX", "param": "1200_2026.01.01_to", "step_mean": 0.00021325915623544481, "step_std": 0.6991051061327315, "direction_bias": 0.5596314325452016}, "reasons": ["generator incomplete (KS p=0.000)", "structure (vol=0.005, H=1.175)", "n-gram dev 0.559", "hour-of-day effect"]}, {"file": "Ticks_BreakX 1200_2026.01.01_to_2026.03.02.csv", "family": "BREAKX", "param": "1200_2026.01.01_to", "verdict": "POSSIBLY TRADEABLE (patterns)", "recovered": false, "ks_p": 0.0, "b1_acc": 0.4974, "b1_sig": false, "b2_vol": 0.0021, "b2_hurst": 1.134, "b3_max_dev": 0.5363, "b4_hour": true, "n_ticks": 200000, "generator": {"family": "BREAKX", "param": "1200_2026.01.01_to", "step_mean": 0.0003033015165076, "step_std": 0.7198044634489169, "direction_bias": 0.5371276856384282}, "reasons": ["generator incomplete (KS p=0.000)", "structure (vol=0.002, H=1.134)", "n-gram dev 0.536", "hour-of-day effect"]}, {"file": "Ticks_BreakX 1200_2026.01.11_to_2026.02.02.csv", "family": "BREAKX", "param": "1200_2026.01.11_to", "verdict": "TRADEABLE (directional)", "recovered": false, "ks_p": 0.0, "b1_acc": 0.5586, "b1_sig": true, "b2_vol": 0.0019, "b2_hurst": 1.118, "b3_max_dev": 0.5545, "b4_hour": true, "n_ticks": 200000, "generator": {"family": "BREAKX", "param": "1200_2026.01.11_to", "step_mean": 0.002113060565302902, "step_std": 0.7425876417497349, "direction_bias": 0.555442777213886}, "reasons": ["generator incomplete (KS p=0.000)", "directional edge (0.559)", "structure (vol=0.002, H=1.118)", "n-gram dev 0.554", "hour-of-day effect"]}, {"file": "Ticks_BreakX 1800_2026.01.11_to_2026.02.02.csv", "family": "BREAKX", "param": "1800_2026.01.11_to", "verdict": "POSSIBLY TRADEABLE (patterns)", "recovered": false, "ks_p": 0.0, "b1_acc": 0.3645, "b1_sig": false, "b2_vol": 0.0005, "b2_hurst": 1.101, "b3_max_dev": 0.5067, "b4_hour": true, "n_ticks": 200000, "generator": {"family": "BREAKX", "param": "1800_2026.01.11_to", "step_mean": 0.0005337026685133687, "step_std": 0.493261349283193, "direction_bias": 0.4927524637623188}, "reasons": ["generator incomplete (KS p=0.000)", "structure (vol=0.001, H=1.101)", "n-gram dev 0.507", "hour-of-day effect"]}, {"file": "Ticks_BreakX 600_2026.01.01_to_2026.01.02.csv", "family": "BREAKX", "param": "600_2026.01.01_to", "verdict": "TRADEABLE (directional)", "recovered": false, "ks_p": 0.0, "b1_acc": 0.9775, "b1_sig": true, "b2_vol": 0.0025, "b2_hurst": 0.781, "b3_max_dev": 0.5194, "b4_hour": true, "n_ticks": 86281, "generator": {"family": "BREAKX", "param": "600_2026.01.01_to", "step_mean": -0.0010042883634680492, "step_std": 1.3282872601267732, "direction_bias": 0.4787668057487251}, "reasons": ["generator incomplete (KS p=0.000)", "directional edge (0.978)", "structure (vol=0.003, H=0.781)", "n-gram dev 0.519", "hour-of-day effect"]}, {"file": "Ticks_BreakX 600_2026.01.01_to_2026.03.02.csv", "family": "BREAKX", "param": "600_2026.01.01_to", "verdict": "POSSIBLY TRADEABLE (patterns)", "recovered": false, "ks_p": 0.0, "b1_acc": 0.4985, "b1_sig": false, "b2_vol": 0.0014, "b2_hurst": 0.805, "b3_max_dev": 0.5316, "b4_hour": true, "n_ticks": 200000, "generator": {"family": "BREAKX", "param": "600_2026.01.01_to", "step_mean": -0.0007951039755199707, "step_std": 1.2980302027398587, "direction_bias": 0.4666873334366672}, "reasons": ["generator incomplete (KS p=0.000)", "structure (vol=0.001, H=0.805)", "n-gram dev 0.532", "hour-of-day effect"]}, {"file": "Ticks_BreakX 600_2026.01.11_to_2026.02.02.csv", "family": "BREAKX", "param": "600_2026.01.11_to", "verdict": "TRADEABLE (directional)", "recovered": false, "ks_p": 0.0, "b1_acc": 0.9817, "b1_sig": true, "b2_vol": 0.0014, "b2_hurst": 0.818, "b3_max_dev": 0.5307, "b4_hour": true, "n_ticks": 200000, "generator": {"family": "BREAKX", "param": "600_2026.01.11_to", "step_mean": 0.0020692603463017606, "step_std": 1.2831675538595733, "direction_bias": 0.5306976534882675}, "reasons": ["generator incomplete (KS p=0.000)", "directional edge (0.982)", "structure (vol=0.001, H=0.818)", "n-gram dev 0.531", "hour-of-day effect"]}, {"file": "Ticks_FX Vol 20_2026.01.11_to_2026.02.02.csv", "family": "FX VOL", "param": "20_2026.01.11_to", "verdict": "MARGINAL", "recovered": true, "ks_p": 0.3686, "b1_acc": 0.4992, "b1_sig": false, "b2_vol": 0.0018, "b2_hurst": 0.554, "b3_max_dev": 0.0045, "b4_hour": false, "n_ticks": 200000, "generator": {"family": "FX VOL", "param": "20_2026.01.11_to", "step_mean": 0.008335441677208394, "step_std": 3.971363686463039, "direction_bias": 0.5014825074125371}, "reasons": ["structure (vol=0.002, H=0.554)"]}, {"file": "Ticks_FX Vol 40_2026.01.11_to_2026.02.02.csv", "family": "FX VOL", "param": "40_2026.01.11_to", "verdict": "MARGINAL", "recovered": true, "ks_p": 0.1443, "b1_acc": 0.5016, "b1_sig": false, "b2_vol": 0.0025, "b2_hurst": 0.58, "b3_max_dev": 0.0044, "b4_hour": false, "n_ticks": 200000, "generator": {"family": "FX VOL", "param": "40_2026.01.11_to", "step_mean": -0.016278256391281932, "step_std": 6.907386339401367, "direction_bias": 0.49861749308746545}, "reasons": ["structure (vol=0.003, H=0.580)"]}, {"file": "Ticks_FX Vol 60_2026.01.11_to_2026.02.02.csv", "family": "FX VOL", "param": "60_2026.01.11_to", "verdict": "NOT TRADEABLE", "recovered": true, "ks_p": 0.0908, "b1_acc": 0.5019, "b1_sig": false, "b2_vol": 0.0019, "b2_hurst": 0.547, "b3_max_dev": 0.0044, "b4_hour": false, "n_ticks": 200000, "generator": {"family": "FX VOL", "param": "60_2026.01.11_to", "step_mean": -0.0037007305109576383, "step_std": 4.017823992140339, "direction_bias": 0.4993774906623599}, "reasons": []}, {"file": "Ticks_FX Vol 80_2026.01.11_to_2026.02.02.csv", "family": "FX VOL", "param": "80_2026.01.11_to", "verdict": "NOT TRADEABLE", "recovered": true, "ks_p": 0.5722, "b1_acc": 0.5025, "b1_sig": false, "b2_vol": 0.0021, "b2_hurst": 0.546, "b3_max_dev": 0.0081, "b4_hour": false, "n_ticks": 200000, "generator": {"family": "FX VOL", "param": "80_2026.01.11_to", "step_mean": -0.059773471602073955, "step_std": 25.755809569070184, "direction_bias": 0.49833747506212595}, "reasons": []}, {"file": "Ticks_FX Vol 99_2026.01.11_to_2026.02.02.csv", "family": "FX VOL", "param": "99_2026.01.11_to", "verdict": "MARGINAL", "recovered": false, "ks_p": 0.0, "b1_acc": 0.5006, "b1_sig": false, "b2_vol": 0.0035, "b2_hurst": 0.555, "b3_max_dev": 0.0062, "b4_hour": false, "n_ticks": 200000, "generator": {"family": "FX VOL", "param": "99_2026.01.11_to", "step_mean": -0.02256760067600679, "step_std": 7.760824912720354, "direction_bias": 0.499849998499985}, "reasons": ["generator incomplete (KS p=0.000)", "structure (vol=0.004, H=0.555)"]}, {"file": "Ticks_FlipX 1_2026.01.01_to_2026.01.02.csv", "family": "FLIPX", "param": "1_2026.01.01_to", "verdict": "NOT TRADEABLE", "recovered": true, "ks_p": 1.0, "b1_acc": 0.4978, "b1_sig": false, "b2_vol": 0.0, "b2_hurst": 0.549, "b3_max_dev": 0.0063, "b4_hour": false, "n_ticks": 86281, "generator": {"family": "FLIPX", "param": "1_2026.01.01_to", "step_sizes": [1.0], "step_probs": [1.0], "up_prob": 0.49767037552155774}, "reasons": []}, {"file": "Ticks_FlipX 1_2026.01.11_to_2026.02.02.csv", "family": "FLIPX", "param": "1_2026.01.11_to", "verdict": "NOT TRADEABLE", "recovered": true, "ks_p": 0.9996, "b1_acc": 0.5025, "b1_sig": false, "b2_vol": 0.0, "b2_hurst": 0.541, "b3_max_dev": 0.0055, "b4_hour": false, "n_ticks": 200000, "generator": {"family": "FLIPX", "param": "1_2026.01.11_to", "step_sizes": [1.0, 2.0, 6.0, 11.0], "step_probs": [0.9999849999249997, 5.0000250001250005e-06, 5.0000250001250005e-06, 5.0000250001250005e-06], "up_prob": 0.5006575032875165}, "reasons": []}, {"file": "Ticks_FlipX 2_2026.01.01_to_2026.01.02.csv", "family": "FLIPX", "param": "2_2026.01.01_to", "verdict": "NOT TRADEABLE", "recovered": true, "ks_p": 0.9116, "b1_acc": 0.4994, "b1_sig": false, "b2_vol": 0.0048, "b2_hurst": 0.549, "b3_max_dev": 0.0033, "b4_hour": false, "n_ticks": 86281, "generator": {"family": "FLIPX", "param": "2_2026.01.01_to", "step_sizes": [1.0, 2.0], "step_probs": [0.4971835883171071, 0.5028164116828929], "up_prob": 0.5009388038942977}, "reasons": []}, {"file": "Ticks_GainX 400_2026.01.01_to_2026.01.02.csv", "family": "GAINX", "param": "400_2026.01.01_to", "verdict": "TRADEABLE (directional)", "recovered": false, "ks_p": 0.0, "b1_acc": 0.9974, "b1_sig": true, "b2_vol": 0.0022, "b2_hurst": 0.672, "b3_max_dev": 0.0025, "b4_hour": false, "n_ticks": 86281, "generator": {"family": "GAINX", "param": "400_2026.01.01_to"}, "reasons": ["generator incomplete (KS p=0.000)", "directional edge (0.997)", "structure (vol=0.002, H=0.672)"]}, {"file": "Ticks_GainX 999_2026.01.01_to_2026.01.02.csv", "family": "GAINX", "param": "999_2026.01.01_to", "verdict": "TRADEABLE (directional)", "recovered": false, "ks_p": 0.0, "b1_acc": 0.999, "b1_sig": true, "b2_vol": 0.0009, "b2_hurst": 0.662, "b3_max_dev": 0.0, "b4_hour": false, "n_ticks": 86281, "generator": {"family": "GAINX", "param": "999_2026.01.01_to", "step_normal": -0.03999999999359716, "jump_interval_mean": 999.4691358024692, "jump_interval_std": 901.7837342558297, "jump_magnitude_mean": 39.112560975609526, "jump_magnitude_std": 11.955126547154146, "direction_bias": 0.0009503940658321744}, "reasons": ["generator incomplete (KS p=0.000)", "directional edge (0.999)", "structure (vol=0.001, H=0.662)"]}, {"file": "Ticks_GainX 999_2026.01.01_to_2026.03.02.csv", "family": "GAINX", "param": "999_2026.01.01_to", "verdict": "TRADEABLE (directional)", "recovered": false, "ks_p": 0.0, "b1_acc": 0.9991, "b1_sig": true, "b2_vol": 0.0014, "b2_hurst": 0.67, "b3_max_dev": 0.001, "b4_hour": false, "n_ticks": 200000, "generator": {"family": "GAINX", "param": "999_2026.01.01_to", "step_normal": -0.03999999999359716, "jump_interval_mean": 1009.6938775510204, "jump_interval_std": 949.5877667162786, "jump_magnitude_mean": 39.41593908629421, "jump_magnitude_std": 12.908976326703623, "direction_bias": 0.000985004925024625}, "reasons": ["generator incomplete (KS p=0.000)", "directional edge (0.999)", "structure (vol=0.001, H=0.670)"]}, {"file": "Ticks_PainX 600_2026.01.01_to_2026.01.02.csv", "family": "PAINX", "param": "600_2026.01.01_to", "verdict": "TRADEABLE (directional)", "recovered": false, "ks_p": 0.0, "b1_acc": 0.9987, "b1_sig": true, "b2_vol": 0.0024, "b2_hurst": 0.859, "b3_max_dev": 0.0018, "b4_hour": false, "n_ticks": 86281, "generator": {"family": "PAINX", "param": "600_2026.01.01_to"}, "reasons": ["generator incomplete (KS p=0.000)", "directional edge (0.999)", "structure (vol=0.002, H=0.859)"]}, {"file": "Ticks_SFX Vol 20_2026.01.11_to_2026.02.02.csv", "family": "SFX VOL", "param": "20_2026.01.11_to", "verdict": "NOT TRADEABLE", "recovered": false, "ks_p": 0.0, "b1_acc": 0.4963, "b1_sig": false, "b2_vol": 0.0011, "b2_hurst": 0.547, "b3_max_dev": 0.0045, "b4_hour": false, "n_ticks": 200000, "generator": {"family": "SFX VOL", "param": "20_2026.01.11_to", "step_mean": 0.0006177592663890104, "step_std": 3.1107733106557465, "direction_bias": 0.5007425111376671}, "reasons": ["generator incomplete (KS p=0.000)"]}, {"file": "Ticks_SFX Vol 40_2026.01.11_to_2026.02.02.csv", "family": "SFX VOL", "param": "40_2026.01.11_to", "verdict": "NOT TRADEABLE", "recovered": false, "ks_p": 0.0, "b1_acc": 0.5004, "b1_sig": false, "b2_vol": 0.001, "b2_hurst": 0.543, "b3_max_dev": 0.0043, "b4_hour": false, "n_ticks": 200000, "generator": {"family": "SFX VOL", "param": "40_2026.01.11_to", "step_mean": -0.016684466844668448, "step_std": 12.126138417956032, "direction_bias": 0.4998449984499845}, "reasons": ["generator incomplete (KS p=0.000)"]}, {"file": "Ticks_SFX Vol 60_2026.01.11_to_2026.02.02.csv", "family": "SFX VOL", "param": "60_2026.01.11_to", "verdict": "MARGINAL", "recovered": false, "ks_p": 0.0, "b1_acc": 0.502, "b1_sig": false, "b2_vol": 0.0013, "b2_hurst": 0.563, "b3_max_dev": 0.0069, "b4_hour": false, "n_ticks": 200000, "generator": {"family": "SFX VOL", "param": "60_2026.01.11_to", "step_mean": -0.05032212661063298, "step_std": 21.548563711390383, "direction_bias": 0.49652248261241305}, "reasons": ["generator incomplete (KS p=0.000)", "structure (vol=0.001, H=0.563)"]}];
+const SUMMARY = {"BREAKX": {"total": 7, "tradeable": 7, "marginal": 0, "not": 0}, "FX VOL": {"total": 5, "tradeable": 0, "marginal": 3, "not": 2}, "FLIPX": {"total": 3, "tradeable": 0, "marginal": 0, "not": 3}, "GAINX": {"total": 3, "tradeable": 3, "marginal": 0, "not": 0}, "PAINX": {"total": 1, "tradeable": 1, "marginal": 0, "not": 0}, "SFX VOL": {"total": 3, "tradeable": 0, "marginal": 1, "not": 2}};
+const GEN_TIME = "2026-10-04 18:42";
+let sortKey = 'family', sortAsc = true;
+
+function verdictClass(v) {
+  if (v.startsWith('TRADEABLE')) return 'verdict-TRADEABLE';
+  if (v.startsWith('POSSIBLY')) return 'verdict-POSSIBLY';
+  if (v.startsWith('MARGINAL')) return 'verdict-MARGINAL';
+  return 'verdict-NOT';
+}
+
+function renderTable() {
+  const tbody = document.getElementById('table-body');
+  const q = (document.getElementById('search').value || '').toLowerCase();
+  let filtered = ROWS.filter(r => !q ||
+    r.file.toLowerCase().includes(q) ||
+    (r.family||'').toLowerCase().includes(q) ||
+    (r.verdict||'').toLowerCase().includes(q));
+  filtered.sort((a, b) => {
+    let x = a[sortKey], y = b[sortKey];
+    if (typeof x === 'string') x = x.toLowerCase();
+    if (typeof y === 'string') y = y.toLowerCase();
+    if (x === undefined) x = ''; if (y === undefined) y = '';
+    return sortAsc ? (x > y ? 1 : -1) : (x < y ? 1 : -1);
+  });
+  tbody.innerHTML = filtered.map(r => {
+    const ksPct = Math.min(100, r.ks_p * 100);
+    const rec = r.recovered ? '<span class="tag-yes">✔</span>' : '<span class="tag-no">✘</span>';
+    const accClass = r.b1_acc > 0.52 ? 'tag-yes' : (r.b1_acc > 0.5 ? '' : 'tag-no');
+    return `<tr>
+      <td style="font-size:0.75em;">${r.file}</td>
+      <td>${r.family}</td>
+      <td class="numeric">${r.param ?? '—'}</td>
+      <td>${rec}</td>
+      <td class="numeric"><span class="progress-mini"><div style="width:${ksPct}%"></div></span>${r.ks_p}</td>
+      <td class="numeric ${accClass}">${r.b1_acc.toFixed(4)}</td>
+      <td class="numeric">${r.b2_hurst}</td>
+      <td class="numeric">${r.b2_vol.toFixed(4)}</td>
+      <td class="numeric">${r.b3_max_dev.toFixed(4)}</td>
+      <td><span class="verdict ${verdictClass(r.verdict)}">${r.verdict}</span></td>
+    </tr>`;
+  }).join('');
+}
+
+function filterRows() { renderTable(); }
+function sortBy(key) {
+  if (sortKey === key) sortAsc = !sortAsc;
+  else { sortKey = key; sortAsc = true; }
+  renderTable();
+}
+
+function renderFamilies() {
+  const grid = document.getElementById('family-grid');
+  grid.innerHTML = Object.entries(SUMMARY).map(([fam, s]) => `
+    <div class="family-card">
+      <div class="family-name">${fam}</div>
+      <div class="family-stats">
+        <div>Total: <span class="num">${s.total}</span></div>
+        <div>Tradeable: <span class="num tradeable">${s.tradeable}</span></div>
+        <div>Marginal: <span class="num marginal">${s.marginal}</span></div>
+        <div>Not: <span class="num not">${s.not}</span></div>
+      </div>
+    </div>`).join('');
+}
+
+function renderStatus() {
+  document.getElementById('total-files').textContent = 'Files: ' + ROWS.length;
+  const tr = ROWS.filter(r => r.verdict.startsWith('TRADEABLE') || r.verdict.startsWith('POSSIBLY')).length;
+  document.getElementById('total-tradeable').textContent = 'Tradeable: ' + tr;
+  const rc = ROWS.filter(r => r.recovered).length;
+  document.getElementById('total-recovered').textContent = 'Recovered: ' + rc + '/' + ROWS.length;
+  document.getElementById('gen-time').textContent = 'Generated: ' + GEN_TIME;
+}
+
+function exportJSON() {
+  const blob = new Blob([JSON.stringify(ROWS, null, 2)], {type:'application/json'});
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = 'verdicts.json'; a.click();
+}
+function exportCSV() {
+  const headers = Object.keys(ROWS[0] || {}).filter(k => k !== 'generator' && k !== 'reasons');
+  const rows = [headers.join(',')];
+  ROWS.forEach(r => rows.push(headers.map(h => JSON.stringify(r[h] ?? '')).join(',')));
+  const blob = new Blob([rows.join('\n')], {type:'text/csv'});
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = 'verdicts.csv'; a.click();
+}
+
+function toggleTheme() {
+  document.body.classList.toggle('light');
+  localStorage.setItem('theme', document.body.classList.contains('light') ? 'light' : 'dark');
+}
+if (localStorage.getItem('theme') === 'light') document.body.classList.add('light');
+
+// Matrix rain
+const mcanvas = document.getElementById('matrix-canvas');
+const mctx = mcanvas.getContext('2d');
+function resizeMatrix() { mcanvas.width = innerWidth; mcanvas.height = innerHeight; }
+resizeMatrix();
+addEventListener('resize', resizeMatrix);
+const chars = '01ABCDEFアイウエオカキクケコ';
+const cols = Math.floor(mcanvas.width / 16);
+const drops = Array(cols).fill(1);
+function matrixTick() {
+  mctx.fillStyle = 'rgba(5, 7, 13, 0.08)';
+  mctx.fillRect(0, 0, mcanvas.width, mcanvas.height);
+  mctx.fillStyle = '#00ffe1';
+  mctx.font = '14px JetBrains Mono, monospace';
+  drops.forEach((y, i) => {
+    const ch = chars[Math.floor(Math.random() * chars.length)];
+    mctx.fillText(ch, i * 16, y * 16);
+    if (y * 16 > mcanvas.height && Math.random() > 0.975) drops[i] = 0;
+    drops[i]++;
+  });
+}
+setInterval(matrixTick, 55);
+
+// Particle flow
+const pcanvas = document.getElementById('particle-canvas');
+const pctx = pcanvas.getContext('2d');
+function resizeParticles() { pcanvas.width = innerWidth; pcanvas.height = innerHeight; }
+resizeParticles();
+addEventListener('resize', resizeParticles);
+const particles = Array.from({length: 60}, () => ({
+  x: Math.random() * pcanvas.width, y: Math.random() * pcanvas.height,
+  vx: (Math.random() - 0.5) * 0.6, vy: (Math.random() - 0.5) * 0.6,
+  r: Math.random() * 2 + 1
+}));
+function particleTick() {
+  pctx.clearRect(0, 0, pcanvas.width, pcanvas.height);
+  particles.forEach(p => {
+    p.x += p.vx; p.y += p.vy;
+    if (p.x < 0 || p.x > pcanvas.width) p.vx *= -1;
+    if (p.y < 0 || p.y > pcanvas.height) p.vy *= -1;
+    pctx.beginPath();
+    pctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+    pctx.fillStyle = 'rgba(0, 179, 255, 0.6)';
+    pctx.fill();
+  });
+  for (let i = 0; i < particles.length; i++) {
+    for (let j = i + 1; j < particles.length; j++) {
+      const dx = particles[i].x - particles[j].x;
+      const dy = particles[i].y - particles[j].y;
+      const dist = Math.sqrt(dx*dx + dy*dy);
+      if (dist < 120) {
+        pctx.beginPath();
+        pctx.moveTo(particles[i].x, particles[i].y);
+        pctx.lineTo(particles[j].x, particles[j].y);
+        pctx.strokeStyle = `rgba(0, 255, 225, ${0.15 * (1 - dist/120)})`;
+        pctx.lineWidth = 0.5;
+        pctx.stroke();
+      }
+    }
+  }
+}
+setInterval(particleTick, 40);
+
+renderStatus();
+renderFamilies();
+renderTable();
+</script>
+</body>
+</html>

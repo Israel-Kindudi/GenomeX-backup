@@ -1,0 +1,60 @@
+{
+  "matrix_id": "quantX__weak__RANGING",
+  "engine": "quantX",
+  "generated_at": "2026-11-03T03:12:41.868396",
+  "description": "Weak edge cells for quantX engine \u2014 3 cells, $572 expected PnL",
+  "default_action": "block",
+  "allow": [
+    {
+      "strategy": "quantX: parabolic_sar_trend",
+      "symbol": "FX Vol 80",
+      "regime": "RANGING",
+      "session": "ASIAN"
+    },
+    {
+      "strategy": "quantX: volatility_regime_switch",
+      "symbol": "FX Vol 99",
+      "regime": "RANGING",
+      "session": "ASIAN"
+    },
+    {
+      "strategy": "quantX: aroon_rsi_trend",
+      "symbol": "SwitchX 600",
+      "regime": "RANGING",
+      "session": "NY_AFTERNOON"
+    }
+  ],
+  "cell_count": 3,
+  "cells": [
+    {
+      "strategy": "quantX: parabolic_sar_trend",
+      "symbol": "FX Vol 80",
+      "regime": "RANGING",
+      "session": "ASIAN",
+      "size_pct": 50,
+      "n": 5,
+      "expected_pnl": 28.17,
+      "win_rate": 0.2
+    },
+    {
+      "strategy": "quantX: volatility_regime_switch",
+      "symbol": "FX Vol 99",
+      "regime": "RANGING",
+      "session": "ASIAN",
+      "size_pct": 50,
+      "n": 6,
+      "expected_pnl": 75.73,
+      "win_rate": 0.5
+    },
+    {
+      "strategy": "quantX: aroon_rsi_trend",
+      "symbol": "SwitchX 600",
+      "regime": "RANGING",
+      "session": "NY_AFTERNOON",
+      "size_pct": 50,
+      "n": 6,
+      "expected_pnl": 467.89,
+      "win_rate": 1.0
+    }
+  ]
+}

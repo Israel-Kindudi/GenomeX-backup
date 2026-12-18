@@ -1,0 +1,60 @@
+{
+  "generated_at": "2026-11-03T03:12:41.828642",
+  "matrix_id": "legacy__weak__RANGING",
+  "engine": "legacy",
+  "description": "Weak edge cells for legacy engine \u2014 6 cells, $3,570 expected PnL",
+  "lookup_order": [
+    "L4_strategy_symbol_regime_session"
+  ],
+  "levels": {
+    "L4_strategy_symbol_regime_session": {
+      "cells": {
+        "Scalping RSI+VWMA (default)||FX Vol 99||RANGING||NY_OVERLAP": {
+          "multiplier": 0.5,
+          "n_historical": 26,
+          "expected_pnl": 364.84,
+          "win_rate": 0.385,
+          "payoff": 1.841
+        },
+        "Scalping RSI+VWMA (default)||FlipX 3||RANGING||ASIAN": {
+          "multiplier": 0.5,
+          "n_historical": 14,
+          "expected_pnl": 1156.32,
+          "win_rate": 0.429,
+          "payoff": 2.319
+        },
+        "Scalping RSI+VWMA (default)||PainX 1200||RANGING||NY_OVERLAP": {
+          "multiplier": 0.5,
+          "n_historical": 12,
+          "expected_pnl": 102.71,
+          "win_rate": 0.5,
+          "payoff": 1.088
+        },
+        "Scalping DMI+MACD (default)||PlusX 1||RANGING||ASIAN": {
+          "multiplier": 0.5,
+          "n_historical": 62,
+          "expected_pnl": 801.86,
+          "win_rate": 0.468,
+          "payoff": 1.444
+        },
+        "Scalping DMI+MACD (tuned)||SFX Vol 40||RANGING||ASIAN": {
+          "multiplier": 0.5,
+          "n_historical": 27,
+          "expected_pnl": 899.08,
+          "win_rate": 0.407,
+          "payoff": 2.27
+        },
+        "Scalping RSI+VWMA (tuned)||TrendX 600||RANGING||ASIAN": {
+          "multiplier": 0.5,
+          "n_historical": 13,
+          "expected_pnl": 244.79,
+          "win_rate": 0.692,
+          "payoff": 9.848
+        }
+      }
+    }
+  },
+  "cell_count": 6,
+  "expected_pnl_11d": 3569.6,
+  "expected_trades_11d": 154
+}

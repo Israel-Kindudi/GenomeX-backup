@@ -1,0 +1,440 @@
+{
+  "verdicts": [
+    {
+      "file": "Ticks_BreakX 1200_2026.01.01_to_2026.01.02.csv",
+      "family": "BREAKX",
+      "param": "1200_2026.01.01_to",
+      "recovered": false,
+      "ks_p": 0.0,
+      "b1_accuracy": 0.4775300436647475,
+      "b1_sig": false,
+      "b2_vol": 0.004835974551195311,
+      "b2_hurst": 1.1748094506623952,
+      "b3_max_dev": 0.5588136632089138,
+      "b4_hour_effect": true,
+      "verdict": "POSSIBLY TRADEABLE (patterns)",
+      "reasons": [
+        "generator incomplete (KS p=0.000)",
+        "structure (vol=0.005, H=1.175)",
+        "n-gram dev 0.559",
+        "hour-of-day effect"
+      ]
+    },
+    {
+      "file": "Ticks_BreakX 1200_2026.01.01_to_2026.03.02.csv",
+      "family": "BREAKX",
+      "param": "1200_2026.01.01_to",
+      "recovered": false,
+      "ks_p": 0.0,
+      "b1_accuracy": 0.4973997399739974,
+      "b1_sig": false,
+      "b2_vol": 0.002146710751870438,
+      "b2_hurst": 1.1337980711135327,
+      "b3_max_dev": 0.5362723925652194,
+      "b4_hour_effect": true,
+      "verdict": "POSSIBLY TRADEABLE (patterns)",
+      "reasons": [
+        "generator incomplete (KS p=0.000)",
+        "structure (vol=0.002, H=1.134)",
+        "n-gram dev 0.536",
+        "hour-of-day effect"
+      ]
+    },
+    {
+      "file": "Ticks_BreakX 1200_2026.01.11_to_2026.02.02.csv",
+      "family": "BREAKX",
+      "param": "1200_2026.01.11_to",
+      "recovered": false,
+      "ks_p": 0.0,
+      "b1_accuracy": 0.5585725239190585,
+      "b1_sig": true,
+      "b2_vol": 0.0019381367088261616,
+      "b2_hurst": 1.1180620546223579,
+      "b3_max_dev": 0.554495636676271,
+      "b4_hour_effect": true,
+      "verdict": "TRADEABLE (directional)",
+      "reasons": [
+        "generator incomplete (KS p=0.000)",
+        "directional edge (0.559)",
+        "structure (vol=0.002, H=1.118)",
+        "n-gram dev 0.554",
+        "hour-of-day effect"
+      ]
+    },
+    {
+      "file": "Ticks_BreakX 1800_2026.01.11_to_2026.02.02.csv",
+      "family": "BREAKX",
+      "param": "1800_2026.01.11_to",
+      "recovered": false,
+      "ks_p": 0.0,
+      "b1_accuracy": 0.3645197853118645,
+      "b1_sig": false,
+      "b2_vol": 0.0005367708624962849,
+      "b2_hurst": 1.100540500699018,
+      "b3_max_dev": 0.5066580813817927,
+      "b4_hour_effect": true,
+      "verdict": "POSSIBLY TRADEABLE (patterns)",
+      "reasons": [
+        "generator incomplete (KS p=0.000)",
+        "structure (vol=0.001, H=1.101)",
+        "n-gram dev 0.507",
+        "hour-of-day effect"
+      ]
+    },
+    {
+      "file": "Ticks_BreakX 600_2026.01.01_to_2026.01.02.csv",
+      "family": "BREAKX",
+      "param": "600_2026.01.01_to",
+      "recovered": false,
+      "ks_p": 0.0,
+      "b1_accuracy": 0.9775493643494726,
+      "b1_sig": true,
+      "b2_vol": 0.002544559085812995,
+      "b2_hurst": 0.7813526281965131,
+      "b3_max_dev": 0.5193843607192731,
+      "b4_hour_effect": true,
+      "verdict": "TRADEABLE (directional)",
+      "reasons": [
+        "generator incomplete (KS p=0.000)",
+        "directional edge (0.978)",
+        "structure (vol=0.003, H=0.781)",
+        "n-gram dev 0.519",
+        "hour-of-day effect"
+      ]
+    },
+    {
+      "file": "Ticks_BreakX 600_2026.01.01_to_2026.03.02.csv",
+      "family": "BREAKX",
+      "param": "600_2026.01.01_to",
+      "recovered": false,
+      "ks_p": 0.0,
+      "b1_accuracy": 0.4984998499849985,
+      "b1_sig": false,
+      "b2_vol": 0.0013980460175753088,
+      "b2_hurst": 0.805100919112119,
+      "b3_max_dev": 0.53155814840999,
+      "b4_hour_effect": true,
+      "verdict": "POSSIBLY TRADEABLE (patterns)",
+      "reasons": [
+        "generator incomplete (KS p=0.000)",
+        "structure (vol=0.001, H=0.805)",
+        "n-gram dev 0.532",
+        "hour-of-day effect"
+      ]
+    },
+    {
+      "file": "Ticks_BreakX 600_2026.01.11_to_2026.02.02.csv",
+      "family": "BREAKX",
+      "param": "600_2026.01.11_to",
+      "recovered": false,
+      "ks_p": 0.0,
+      "b1_accuracy": 0.9816815014834817,
+      "b1_sig": true,
+      "b2_vol": 0.001427241828477499,
+      "b2_hurst": 0.818145189077124,
+      "b3_max_dev": 0.5306976534882675,
+      "b4_hour_effect": true,
+      "verdict": "TRADEABLE (directional)",
+      "reasons": [
+        "generator incomplete (KS p=0.000)",
+        "directional edge (0.982)",
+        "structure (vol=0.001, H=0.818)",
+        "n-gram dev 0.531",
+        "hour-of-day effect"
+      ]
+    },
+    {
+      "file": "Ticks_FX Vol 20_2026.01.11_to_2026.02.02.csv",
+      "family": "FX VOL",
+      "param": "20_2026.01.11_to",
+      "recovered": true,
+      "ks_p": 0.36857940071817286,
+      "b1_accuracy": 0.4991665833249992,
+      "b1_sig": false,
+      "b2_vol": 0.00176758689421968,
+      "b2_hurst": 0.5537708266636108,
+      "b3_max_dev": 0.00451862118690588,
+      "b4_hour_effect": false,
+      "verdict": "MARGINAL",
+      "reasons": [
+        "structure (vol=0.002, H=0.554)"
+      ]
+    },
+    {
+      "file": "Ticks_FX Vol 40_2026.01.11_to_2026.02.02.csv",
+      "family": "FX VOL",
+      "param": "40_2026.01.11_to",
+      "recovered": true,
+      "ks_p": 0.14427125525876616,
+      "b1_accuracy": 0.5015501550155016,
+      "b1_sig": false,
+      "b2_vol": 0.0025118677730694545,
+      "b2_hurst": 0.5804305599618717,
+      "b3_max_dev": 0.004381181848272353,
+      "b4_hour_effect": false,
+      "verdict": "MARGINAL",
+      "reasons": [
+        "structure (vol=0.003, H=0.580)"
+      ]
+    },
+    {
+      "file": "Ticks_FX Vol 60_2026.01.11_to_2026.02.02.csv",
+      "family": "FX VOL",
+      "param": "60_2026.01.11_to",
+      "recovered": true,
+      "ks_p": 0.09080042382202302,
+      "b1_accuracy": 0.5019168583525019,
+      "b1_sig": false,
+      "b2_vol": 0.0018621955845358374,
+      "b2_hurst": 0.5469705206272094,
+      "b3_max_dev": 0.00441104770933981,
+      "b4_hour_effect": false,
+      "verdict": "NOT TRADEABLE",
+      "reasons": []
+    },
+    {
+      "file": "Ticks_FX Vol 80_2026.01.11_to_2026.02.02.csv",
+      "family": "FX VOL",
+      "param": "80_2026.01.11_to",
+      "recovered": true,
+      "ks_p": 0.5722341267140733,
+      "b1_accuracy": 0.5024502450245024,
+      "b1_sig": false,
+      "b2_vol": 0.0020833814144326024,
+      "b2_hurst": 0.5463426235474326,
+      "b3_max_dev": 0.008142962940066611,
+      "b4_hour_effect": false,
+      "verdict": "NOT TRADEABLE",
+      "reasons": []
+    },
+    {
+      "file": "Ticks_FX Vol 99_2026.01.11_to_2026.02.02.csv",
+      "family": "FX VOL",
+      "param": "99_2026.01.11_to",
+      "recovered": false,
+      "ks_p": 9.133154094833678e-06,
+      "b1_accuracy": 0.5005667233390005,
+      "b1_sig": false,
+      "b2_vol": 0.003536480901378013,
+      "b2_hurst": 0.5547824603094075,
+      "b3_max_dev": 0.006211090901083627,
+      "b4_hour_effect": false,
+      "verdict": "MARGINAL",
+      "reasons": [
+        "generator incomplete (KS p=0.000)",
+        "structure (vol=0.004, H=0.555)"
+      ]
+    },
+    {
+      "file": "Ticks_FlipX 1_2026.01.01_to_2026.01.02.csv",
+      "family": "FLIPX",
+      "param": "1_2026.01.01_to",
+      "recovered": true,
+      "ks_p": 1.0,
+      "b1_accuracy": 0.49777812125661736,
+      "b1_sig": false,
+      "b2_vol": 0.0,
+      "b2_hurst": 0.5486816377544685,
+      "b3_max_dev": 0.006342315781167118,
+      "b4_hour_effect": false,
+      "verdict": "NOT TRADEABLE",
+      "reasons": []
+    },
+    {
+      "file": "Ticks_FlipX 1_2026.01.11_to_2026.02.02.csv",
+      "family": "FLIPX",
+      "param": "1_2026.01.11_to",
+      "recovered": true,
+      "ks_p": 0.9995581008884283,
+      "b1_accuracy": 0.5025335866920025,
+      "b1_sig": false,
+      "b2_vol": 1.0159163509100174e-05,
+      "b2_hurst": 0.5414845757420687,
+      "b3_max_dev": 0.005537009362003631,
+      "b4_hour_effect": false,
+      "verdict": "NOT TRADEABLE",
+      "reasons": []
+    },
+    {
+      "file": "Ticks_FlipX 2_2026.01.01_to_2026.01.02.csv",
+      "family": "FLIPX",
+      "param": "2_2026.01.01_to",
+      "recovered": true,
+      "ks_p": 0.911636559262119,
+      "b1_accuracy": 0.4993624174040728,
+      "b1_sig": false,
+      "b2_vol": 0.00481647727237577,
+      "b2_hurst": 0.5492080395657565,
+      "b3_max_dev": 0.0032935919633714783,
+      "b4_hour_effect": false,
+      "verdict": "NOT TRADEABLE",
+      "reasons": []
+    },
+    {
+      "file": "Ticks_GainX 400_2026.01.01_to_2026.01.02.csv",
+      "family": "GAINX",
+      "param": "400_2026.01.01_to",
+      "recovered": false,
+      "ks_p": 0.0,
+      "b1_accuracy": 0.9973723868773909,
+      "b1_sig": true,
+      "b2_vol": 0.0022114377763492385,
+      "b2_hurst": 0.6719881676281689,
+      "b3_max_dev": 0.0024918868799258228,
+      "b4_hour_effect": false,
+      "verdict": "TRADEABLE (directional)",
+      "reasons": [
+        "generator incomplete (KS p=0.000)",
+        "directional edge (0.997)",
+        "structure (vol=0.002, H=0.672)"
+      ]
+    },
+    {
+      "file": "Ticks_GainX 999_2026.01.01_to_2026.01.02.csv",
+      "family": "GAINX",
+      "param": "999_2026.01.01_to",
+      "recovered": false,
+      "ks_p": 0.0,
+      "b1_accuracy": 0.9989566830248464,
+      "b1_sig": true,
+      "b2_vol": 0.0008698470254758544,
+      "b2_hurst": 0.662173678294785,
+      "b3_max_dev": 2.7507308108961053e-06,
+      "b4_hour_effect": false,
+      "verdict": "TRADEABLE (directional)",
+      "reasons": [
+        "generator incomplete (KS p=0.000)",
+        "directional edge (0.999)",
+        "structure (vol=0.001, H=0.662)"
+      ]
+    },
+    {
+      "file": "Ticks_GainX 999_2026.01.01_to_2026.03.02.csv",
+      "family": "GAINX",
+      "param": "999_2026.01.01_to",
+      "recovered": false,
+      "ks_p": 0.0,
+      "b1_accuracy": 0.9990999099909991,
+      "b1_sig": true,
+      "b2_vol": 0.001426578587494259,
+      "b2_hurst": 0.6695556030884683,
+      "b3_max_dev": 0.000985004925024625,
+      "b4_hour_effect": false,
+      "verdict": "TRADEABLE (directional)",
+      "reasons": [
+        "generator incomplete (KS p=0.000)",
+        "directional edge (0.999)",
+        "structure (vol=0.001, H=0.670)"
+      ]
+    },
+    {
+      "file": "Ticks_PainX 600_2026.01.01_to_2026.01.02.csv",
+      "family": "PAINX",
+      "param": "600_2026.01.01_to",
+      "recovered": false,
+      "ks_p": 0.0,
+      "b1_accuracy": 0.9986861934386955,
+      "b1_sig": true,
+      "b2_vol": 0.0024339573148195993,
+      "b2_hurst": 0.8587038344249671,
+      "b3_max_dev": 0.0017732962447843947,
+      "b4_hour_effect": false,
+      "verdict": "TRADEABLE (directional)",
+      "reasons": [
+        "generator incomplete (KS p=0.000)",
+        "directional edge (0.999)",
+        "structure (vol=0.002, H=0.859)"
+      ]
+    },
+    {
+      "file": "Ticks_SFX Vol 20_2026.01.11_to_2026.02.02.csv",
+      "family": "SFX VOL",
+      "param": "20_2026.01.11_to",
+      "recovered": false,
+      "ks_p": 1.7025370391869443e-54,
+      "b1_accuracy": 0.49626629329599625,
+      "b1_sig": false,
+      "b2_vol": 0.0010714839946560917,
+      "b2_hurst": 0.5468724815909137,
+      "b3_max_dev": 0.004541993930585353,
+      "b4_hour_effect": false,
+      "verdict": "NOT TRADEABLE",
+      "reasons": [
+        "generator incomplete (KS p=0.000)"
+      ]
+    },
+    {
+      "file": "Ticks_SFX Vol 40_2026.01.11_to_2026.02.02.csv",
+      "family": "SFX VOL",
+      "param": "40_2026.01.11_to",
+      "recovered": false,
+      "ks_p": 1.679609552311105e-63,
+      "b1_accuracy": 0.5004167083375004,
+      "b1_sig": false,
+      "b2_vol": 0.0010276528736365858,
+      "b2_hurst": 0.5431883849226012,
+      "b3_max_dev": 0.004264444010450508,
+      "b4_hour_effect": false,
+      "verdict": "NOT TRADEABLE",
+      "reasons": [
+        "generator incomplete (KS p=0.000)"
+      ]
+    },
+    {
+      "file": "Ticks_SFX Vol 60_2026.01.11_to_2026.02.02.csv",
+      "family": "SFX VOL",
+      "param": "60_2026.01.11_to",
+      "recovered": false,
+      "ks_p": 4.88141802019121e-48,
+      "b1_accuracy": 0.502000200020002,
+      "b1_sig": false,
+      "b2_vol": 0.00133511890090233,
+      "b2_hurst": 0.5628644921767897,
+      "b3_max_dev": 0.006870913267880641,
+      "b4_hour_effect": false,
+      "verdict": "MARGINAL",
+      "reasons": [
+        "generator incomplete (KS p=0.000)",
+        "structure (vol=0.001, H=0.563)"
+      ]
+    }
+  ],
+  "summary_by_family": {
+    "BREAKX": {
+      "total": 7,
+      "tradeable": 7,
+      "marginal": 0,
+      "not": 0
+    },
+    "FX VOL": {
+      "total": 5,
+      "tradeable": 0,
+      "marginal": 3,
+      "not": 2
+    },
+    "FLIPX": {
+      "total": 3,
+      "tradeable": 0,
+      "marginal": 0,
+      "not": 3
+    },
+    "GAINX": {
+      "total": 3,
+      "tradeable": 3,
+      "marginal": 0,
+      "not": 0
+    },
+    "PAINX": {
+      "total": 1,
+      "tradeable": 1,
+      "marginal": 0,
+      "not": 0
+    },
+    "SFX VOL": {
+      "total": 3,
+      "tradeable": 0,
+      "marginal": 1,
+      "not": 2
+    }
+  }
+}

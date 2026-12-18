@@ -1,0 +1,86 @@
+{
+  "symbol": "FX Vol 80",
+  "feature_cols": [
+    "entry_price",
+    "lot",
+    "sl",
+    "tp",
+    "exit_price",
+    "holding_minutes",
+    "hour",
+    "pnl_per_lot",
+    "entry_hour",
+    "entry_day",
+    "sl_distance_pct",
+    "tp_distance_pct",
+    "rr_ratio",
+    "is_buy",
+    "log_lot"
+  ],
+  "accuracy": 0.5666666666666667,
+  "n_samples": 119,
+  "win_rate": 0.5210084033613446,
+  "trained_at": "2026-10-10T01:14:51.788772",
+  "feature_importance": [
+    {
+      "feature": "sl_distance_pct",
+      "importance": 0.13965408463657442
+    },
+    {
+      "feature": "entry_price",
+      "importance": 0.13941261950779246
+    },
+    {
+      "feature": "sl",
+      "importance": 0.1309186796171113
+    },
+    {
+      "feature": "tp_distance_pct",
+      "importance": 0.1283182868036799
+    },
+    {
+      "feature": "exit_price",
+      "importance": 0.11484684995542292
+    },
+    {
+      "feature": "rr_ratio",
+      "importance": 0.09208165427756919
+    },
+    {
+      "feature": "tp",
+      "importance": 0.09087204942089978
+    },
+    {
+      "feature": "entry_day",
+      "importance": 0.052228538008124624
+    },
+    {
+      "feature": "entry_hour",
+      "importance": 0.0468574335295891
+    },
+    {
+      "feature": "log_lot",
+      "importance": 0.03602496618935122
+    },
+    {
+      "feature": "lot",
+      "importance": 0.02778868677572962
+    },
+    {
+      "feature": "is_buy",
+      "importance": 0.0009961512781553035
+    },
+    {
+      "feature": "holding_minutes",
+      "importance": 0.0
+    },
+    {
+      "feature": "hour",
+      "importance": 0.0
+    },
+    {
+      "feature": "pnl_per_lot",
+      "importance": 0.0
+    }
+  ]
+}

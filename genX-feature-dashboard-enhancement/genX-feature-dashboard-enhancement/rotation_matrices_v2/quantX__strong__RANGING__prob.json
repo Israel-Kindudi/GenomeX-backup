@@ -1,0 +1,53 @@
+{
+  "generated_at": "2026-11-03T03:12:41.851411",
+  "matrix_id": "quantX__strong__RANGING",
+  "engine": "quantX",
+  "description": "Strong edge cells for quantX engine \u2014 5 cells, $549 expected PnL",
+  "lookup_order": [
+    "L4_strategy_symbol_regime_session"
+  ],
+  "levels": {
+    "L4_strategy_symbol_regime_session": {
+      "cells": {
+        "quantX: smma_crossover_trend||FX Vol 20||RANGING||ASIAN": {
+          "multiplier": 0.5,
+          "n_historical": 8,
+          "expected_pnl": 89.74,
+          "win_rate": 0.875,
+          "payoff": 28.632
+        },
+        "quantX: atr_channel_breakout||GainX 400||RANGING||NY_OVERLAP": {
+          "multiplier": 0.5,
+          "n_historical": 5,
+          "expected_pnl": 73.06,
+          "win_rate": 0.8,
+          "payoff": 8.667
+        },
+        "quantX: qqe_bollinger_trend||PainX 1200||RANGING||NY_OVERLAP": {
+          "multiplier": 0.5,
+          "n_historical": 5,
+          "expected_pnl": 80.96,
+          "win_rate": 0.8,
+          "payoff": 1.662
+        },
+        "quantX: parabolic_sar_trend||SwitchX 600||RANGING||NY_AFTERNOON": {
+          "multiplier": 0.5,
+          "n_historical": 7,
+          "expected_pnl": 169.17,
+          "win_rate": 0.714,
+          "payoff": 34.924
+        },
+        "quantX: triple_confirmation||SwitchX 600||RANGING||NY_AFTERNOON": {
+          "multiplier": 0.5,
+          "n_historical": 5,
+          "expected_pnl": 136.39,
+          "win_rate": 0.8,
+          "payoff": 2.338
+        }
+      }
+    }
+  },
+  "cell_count": 5,
+  "expected_pnl_11d": 549.32,
+  "expected_trades_11d": 30
+}

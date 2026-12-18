@@ -1,0 +1,16 @@
+node_modules/
+.venv/
+__pycache__/
+release/
+android/.gradle/
+android/local.properties
+android/app/build/
+android/app/google-services.json
+ios/App/Pods/
+ios/App/build/
+ios/App/CapApp-SPM/
+*.xcuserstate
+*.keystore
+*.jks
+*.mobileprovision
+*.p12

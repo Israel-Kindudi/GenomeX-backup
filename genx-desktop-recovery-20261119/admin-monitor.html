@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="dark">
+    <title>GenX Admin Monitoring</title>
+    <style>
+      :root { color-scheme: dark; font: 14px system-ui, sans-serif; background: #0b1220; color: #e2e8f0; }
+      * { box-sizing: border-box; }
+      body { margin: 0; padding: 1.25rem; }
+      h1 { margin: 0; font-size: 1.35rem; }
+      h2 { margin: 0 0 .75rem; font-size: 1rem; }
+      p { color: #94a3b8; }
+      .header { display: flex; align-items: flex-start; justify-content: space-between; gap: 1rem; margin-bottom: 1rem; }
+      .muted { color: #94a3b8; font-size: .82rem; }
+      .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: .75rem; margin-bottom: 1rem; }
+      .card { min-width: 0; padding: .9rem; border: 1px solid #263449; border-radius: .65rem; background: #111b2b; }
+      .label { color: #94a3b8; font-size: .75rem; text-transform: uppercase; letter-spacing: .06em; }
+      .value { margin-top: .35rem; overflow-wrap: anywhere; font-weight: 600; }
+      .section { margin-top: 1rem; padding: 1rem; border: 1px solid #263449; border-radius: .65rem; background: #111b2b; }
+      .table-wrap { overflow-x: auto; }
+      table { width: 100%; border-collapse: collapse; text-align: left; }
+      th, td { padding: .55rem .45rem; border-bottom: 1px solid #263449; white-space: nowrap; }
+      th { color: #94a3b8; font-size: .75rem; font-weight: 500; }
+      td { font-size: .84rem; }
+      #activity { display: grid; gap: .5rem; max-height: 260px; overflow: auto; }
+      .event { padding: .65rem; border-radius: .4rem; background: #0b1220; overflow-wrap: anywhere; }
+      .event time { display: block; margin-bottom: .2rem; color: #94a3b8; font-size: .75rem; }
+      .notice { margin: .5rem 0 0; font-size: .8rem; }
+      .empty { color: #94a3b8; }
+      .good { color: #6ee7b7; }
+      .warn { color: #fbbf24; }
+      .bad { color: #fda4af; }
+    </style>
+  </head>
+  <body>
+    <header class="header">
+      <div>
+        <h1>GenX Admin Monitoring</h1>
+        <p class="notice">Live local bridge status. Activity is held in memory for this app session only; this view does not control trades.</p>
+      </div>
+      <span id="trading" class="value warn">Automatic trading OFF</span>
+    </header>
+
+    <section class="grid" aria-label="Bridge and risk status">
+      <div class="card"><div class="label">Bridge</div><div class="value" id="bridge">Disconnected</div></div>
+      <div class="card"><div class="label">MT5 account</div><div class="value" id="account">Not detected</div></div>
+      <div class="card"><div class="label">Equity</div><div class="value" id="equity">—</div></div>
+      <div class="card"><div class="label">Positions</div><div class="value" id="position-count">—</div></div>
+      <div class="card"><div class="label">Risk controls</div><div class="value" id="risk">—</div></div>
+      <div class="card"><div class="label">Entry status</div><div class="value" id="blocked">—</div></div>
+    </section>
+
+    <section class="section">
+      <h2>Open MT5 positions</h2>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Ticket</th><th>Symbol</th><th>Side</th><th>Volume</th><th>Open</th><th>Current</th><th>Stop loss</th><th>Take profit</th><th>P/L</th></tr></thead>
+          <tbody id="positions"><tr><td class="empty" colspan="9">No account snapshot available.</td></tr></tbody>
+        </table>
+      </div>
+      <p class="muted" id="snapshot"></p>
+    </section>
+
+    <section class="section">
+      <h2>Recent signals, acknowledgements, errors, and operator events</h2>
+      <div id="activity" aria-live="polite"><div class="empty">No session activity yet.</div></div>
+    </section>
+
+    <script src="admin-monitor.js"></script>
+  </body>
+</html>

@@ -1,0 +1,140 @@
+{
+  "matrix_id": "legacy__weak__STRONG_TREND_UP",
+  "engine": "legacy",
+  "generated_at": "2026-11-03T03:12:41.836915",
+  "description": "Weak edge cells for legacy engine \u2014 8 cells, $8,693 expected PnL",
+  "default_action": "block",
+  "allow": [
+    {
+      "strategy": "Trend Following (default)",
+      "symbol": "FlipX 2",
+      "regime": "STRONG_TREND_UP",
+      "session": "ASIAN"
+    },
+    {
+      "strategy": "Scalping BB+MACD+TM (default)",
+      "symbol": "PainX 400",
+      "regime": "STRONG_TREND_UP",
+      "session": "ASIAN"
+    },
+    {
+      "strategy": "Scalping DMI+MACD (tuned)",
+      "symbol": "PainX 400",
+      "regime": "STRONG_TREND_UP",
+      "session": "LONDON"
+    },
+    {
+      "strategy": "Trend Following ADX (default)",
+      "symbol": "PainX 600",
+      "regime": "STRONG_TREND_UP",
+      "session": "ASIAN"
+    },
+    {
+      "strategy": "Trend Aroon+RSI+SMA (tuned)",
+      "symbol": "PlusX 1",
+      "regime": "STRONG_TREND_UP",
+      "session": "NY_AFTERNOON"
+    },
+    {
+      "strategy": "Trend Following ADX (default)",
+      "symbol": "PlusX 1",
+      "regime": "STRONG_TREND_UP",
+      "session": "DEAD_ZONE"
+    },
+    {
+      "strategy": "Scalping RSI+VWMA (default)",
+      "symbol": "SFX Vol 20",
+      "regime": "STRONG_TREND_UP",
+      "session": "NY_AFTERNOON"
+    },
+    {
+      "strategy": "Scalping DMI+MACD (default)",
+      "symbol": "SFX Vol 40",
+      "regime": "STRONG_TREND_UP",
+      "session": "ASIAN"
+    }
+  ],
+  "cell_count": 8,
+  "cells": [
+    {
+      "strategy": "Trend Following (default)",
+      "symbol": "FlipX 2",
+      "regime": "STRONG_TREND_UP",
+      "session": "ASIAN",
+      "size_pct": 50,
+      "n": 10,
+      "expected_pnl": 1211.51,
+      "win_rate": 0.2
+    },
+    {
+      "strategy": "Scalping BB+MACD+TM (default)",
+      "symbol": "PainX 400",
+      "regime": "STRONG_TREND_UP",
+      "session": "ASIAN",
+      "size_pct": 50,
+      "n": 10,
+      "expected_pnl": 190.4,
+      "win_rate": 0.7
+    },
+    {
+      "strategy": "Scalping DMI+MACD (tuned)",
+      "symbol": "PainX 400",
+      "regime": "STRONG_TREND_UP",
+      "session": "LONDON",
+      "size_pct": 50,
+      "n": 91,
+      "expected_pnl": 2155.36,
+      "win_rate": 0.495
+    },
+    {
+      "strategy": "Trend Following ADX (default)",
+      "symbol": "PainX 600",
+      "regime": "STRONG_TREND_UP",
+      "session": "ASIAN",
+      "size_pct": 50,
+      "n": 20,
+      "expected_pnl": 773.33,
+      "win_rate": 0.5
+    },
+    {
+      "strategy": "Trend Aroon+RSI+SMA (tuned)",
+      "symbol": "PlusX 1",
+      "regime": "STRONG_TREND_UP",
+      "session": "NY_AFTERNOON",
+      "size_pct": 50,
+      "n": 10,
+      "expected_pnl": 741.23,
+      "win_rate": 0.3
+    },
+    {
+      "strategy": "Trend Following ADX (default)",
+      "symbol": "PlusX 1",
+      "regime": "STRONG_TREND_UP",
+      "session": "DEAD_ZONE",
+      "size_pct": 50,
+      "n": 13,
+      "expected_pnl": 1710.48,
+      "win_rate": 0.385
+    },
+    {
+      "strategy": "Scalping RSI+VWMA (default)",
+      "symbol": "SFX Vol 20",
+      "regime": "STRONG_TREND_UP",
+      "session": "NY_AFTERNOON",
+      "size_pct": 50,
+      "n": 15,
+      "expected_pnl": 805.5,
+      "win_rate": 0.6
+    },
+    {
+      "strategy": "Scalping DMI+MACD (default)",
+      "symbol": "SFX Vol 40",
+      "regime": "STRONG_TREND_UP",
+      "session": "ASIAN",
+      "size_pct": 50,
+      "n": 27,
+      "expected_pnl": 1105.28,
+      "win_rate": 0.481
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "source": "C:\\Users\\PC\\GenomeX\\LabX\\Fourrier\\ohlc_clean\\Ticks_BreakX 600_2026.01.11_to_2026.02.02_15M.parquet",
+  "timeframe": "15M",
+  "rows": 2112,
+  "dna_found": false,
+  "dna_params": {
+    "hurst": 0.5,
+    "jump_intensity": 0.01,
+    "found": false
+  },
+  "label_params": {
+    "hurst": 0.5,
+    "jump_intensity": 0.01,
+    "scale": 1.0,
+    "fast_window": 21,
+    "slow_window": 55,
+    "event_z": 5.0
+  },
+  "stats": {
+    "regime_changes": 131,
+    "drops": 0,
+    "jumps": 0
+  }
+}

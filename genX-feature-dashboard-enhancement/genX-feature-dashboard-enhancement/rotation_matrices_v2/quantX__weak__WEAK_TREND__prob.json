@@ -1,0 +1,221 @@
+{
+  "generated_at": "2026-11-03T03:12:41.869832",
+  "matrix_id": "quantX__weak__WEAK_TREND",
+  "engine": "quantX",
+  "description": "Weak edge cells for quantX engine \u2014 29 cells, $12,367 expected PnL",
+  "lookup_order": [
+    "L4_strategy_symbol_regime_session"
+  ],
+  "levels": {
+    "L4_strategy_symbol_regime_session": {
+      "cells": {
+        "quantX: ema_ribbon_trend||BreakX 1200||WEAK_TREND||NY_AFTERNOON": {
+          "multiplier": 0.5,
+          "n_historical": 5,
+          "expected_pnl": 54.92,
+          "win_rate": 0.8,
+          "payoff": 0.495
+        },
+        "quantX: hull_stoch_scalp||BreakX 1200||WEAK_TREND||NY_OVERLAP": {
+          "multiplier": 0.5,
+          "n_historical": 5,
+          "expected_pnl": 19.99,
+          "win_rate": 0.6,
+          "payoff": 1.323
+        },
+        "quantX: kalman_trend||BreakX 1200||WEAK_TREND||ASIAN": {
+          "multiplier": 0.5,
+          "n_historical": 6,
+          "expected_pnl": 16.63,
+          "win_rate": 0.5,
+          "payoff": 1.472
+        },
+        "quantX: term_structure_carry||BreakX 1800||WEAK_TREND||NY_OVERLAP": {
+          "multiplier": 0.5,
+          "n_historical": 7,
+          "expected_pnl": 23.56,
+          "win_rate": 0.571,
+          "payoff": 2.292
+        },
+        "quantX: vwma_crossover_trend||BreakX 1800||WEAK_TREND||NY_OVERLAP": {
+          "multiplier": 0.5,
+          "n_historical": 5,
+          "expected_pnl": 63.98,
+          "win_rate": 0.4,
+          "payoff": 19.272
+        },
+        "quantX: kalman_trend||FX Vol 20||WEAK_TREND||LONDON": {
+          "multiplier": 0.5,
+          "n_historical": 8,
+          "expected_pnl": 149.4,
+          "win_rate": 1.0,
+          "payoff": 0.0
+        },
+        "quantX: triple_confirmation||FlipX 1||WEAK_TREND||NY_AFTERNOON": {
+          "multiplier": 0.5,
+          "n_historical": 7,
+          "expected_pnl": 269.44,
+          "win_rate": 0.143,
+          "payoff": 48.61
+        },
+        "quantX: zscore_reversion||FlipX 1||WEAK_TREND||ASIAN": {
+          "multiplier": 0.5,
+          "n_historical": 9,
+          "expected_pnl": 347.4,
+          "win_rate": 0.778,
+          "payoff": 1.145
+        },
+        "quantX: donchian_breakout||GainX 400||WEAK_TREND||LONDON": {
+          "multiplier": 0.5,
+          "n_historical": 5,
+          "expected_pnl": 66.37,
+          "win_rate": 0.4,
+          "payoff": 27.225
+        },
+        "quantX: ema_ribbon_trend||GainX 400||WEAK_TREND||NY_AFTERNOON": {
+          "multiplier": 0.5,
+          "n_historical": 19,
+          "expected_pnl": 177.67,
+          "win_rate": 0.842,
+          "payoff": 0.547
+        },
+        "quantX: term_structure_carry||GainX 400||WEAK_TREND||NY_AFTERNOON": {
+          "multiplier": 0.5,
+          "n_historical": 8,
+          "expected_pnl": 68.17,
+          "win_rate": 0.875,
+          "payoff": 0.401
+        },
+        "quantX: triple_confirmation||GainX 400||WEAK_TREND||NY_AFTERNOON": {
+          "multiplier": 0.5,
+          "n_historical": 7,
+          "expected_pnl": 175.62,
+          "win_rate": 0.429,
+          "payoff": 22.429
+        },
+        "quantX: atr_channel_breakout||GainX 600||WEAK_TREND||NY_AFTERNOON": {
+          "multiplier": 0.5,
+          "n_historical": 7,
+          "expected_pnl": 227.53,
+          "win_rate": 0.143,
+          "payoff": 13.026
+        },
+        "quantX: donchian_breakout||GainX 600||WEAK_TREND||NY_AFTERNOON": {
+          "multiplier": 0.5,
+          "n_historical": 11,
+          "expected_pnl": 1118.19,
+          "win_rate": 0.364,
+          "payoff": 10.72
+        },
+        "quantX: hurst_regime_switch||GainX 600||WEAK_TREND||NY_OVERLAP": {
+          "multiplier": 0.5,
+          "n_historical": 5,
+          "expected_pnl": 159.29,
+          "win_rate": 0.4,
+          "payoff": 41.725
+        },
+        "quantX: volatility_contagion_pca||GainX 600||WEAK_TREND||NY_OVERLAP": {
+          "multiplier": 0.5,
+          "n_historical": 6,
+          "expected_pnl": 154.64,
+          "win_rate": 0.167,
+          "payoff": 83.577
+        },
+        "quantX: donchian_breakout||GainX 800||WEAK_TREND||NY_AFTERNOON": {
+          "multiplier": 0.5,
+          "n_historical": 19,
+          "expected_pnl": 1906.78,
+          "win_rate": 0.474,
+          "payoff": 8.381
+        },
+        "quantX: ema_ribbon_trend||GainX 800||WEAK_TREND||NY_AFTERNOON": {
+          "multiplier": 0.5,
+          "n_historical": 10,
+          "expected_pnl": 2032.74,
+          "win_rate": 0.4,
+          "payoff": 28.268
+        },
+        "quantX: jump_diffusion_vol_regime||GainX 800||WEAK_TREND||NY_AFTERNOON": {
+          "multiplier": 0.5,
+          "n_historical": 7,
+          "expected_pnl": 771.77,
+          "win_rate": 0.286,
+          "payoff": 80.583
+        },
+        "quantX: rsi_bb_scalp||GainX 800||WEAK_TREND||NY_OVERLAP": {
+          "multiplier": 0.5,
+          "n_historical": 5,
+          "expected_pnl": 35.99,
+          "win_rate": 0.4,
+          "payoff": 14.084
+        },
+        "quantX: term_structure_carry||GainX 800||WEAK_TREND||NY_AFTERNOON": {
+          "multiplier": 0.5,
+          "n_historical": 16,
+          "expected_pnl": 1592.37,
+          "win_rate": 0.438,
+          "payoff": 8.48
+        },
+        "quantX: aroon_rsi_trend||PainX 400||WEAK_TREND||DEAD_ZONE": {
+          "multiplier": 0.5,
+          "n_historical": 6,
+          "expected_pnl": 480.17,
+          "win_rate": 0.167,
+          "payoff": 37.723
+        },
+        "quantX: stochastic_extreme_reversion||PainX 400||WEAK_TREND||NY_AFTERNOON": {
+          "multiplier": 0.5,
+          "n_historical": 11,
+          "expected_pnl": 853.81,
+          "win_rate": 0.545,
+          "payoff": 8.002
+        },
+        "quantX: parabolic_sar_trend||PainX 800||WEAK_TREND||NY_AFTERNOON": {
+          "multiplier": 0.5,
+          "n_historical": 6,
+          "expected_pnl": 476.08,
+          "win_rate": 0.167,
+          "payoff": 59.199
+        },
+        "quantX: obv_divergence||SwitchX 1800||WEAK_TREND||NY_OVERLAP": {
+          "multiplier": 0.5,
+          "n_historical": 5,
+          "expected_pnl": 62.21,
+          "win_rate": 1.0,
+          "payoff": 0.0
+        },
+        "quantX: pairs_trading||SwitchX 1800||WEAK_TREND||NY_OVERLAP": {
+          "multiplier": 0.5,
+          "n_historical": 5,
+          "expected_pnl": 21.31,
+          "win_rate": 0.2,
+          "payoff": 43.647
+        },
+        "quantX: smma_crossover_trend||SwitchX 1800||WEAK_TREND||LONDON": {
+          "multiplier": 0.5,
+          "n_historical": 8,
+          "expected_pnl": 16.42,
+          "win_rate": 0.625,
+          "payoff": 0.799
+        },
+        "quantX: vwma_rsi_scalp||TrendX 1200||WEAK_TREND||NY_AFTERNOON": {
+          "multiplier": 0.5,
+          "n_historical": 5,
+          "expected_pnl": 519.19,
+          "win_rate": 1.0,
+          "payoff": 0.0
+        },
+        "quantX: volume_profile_break||TrendX 600||WEAK_TREND||DEAD_ZONE": {
+          "multiplier": 0.5,
+          "n_historical": 6,
+          "expected_pnl": 504.95,
+          "win_rate": 0.333,
+          "payoff": 38.327
+        }
+      }
+    }
+  },
+  "cell_count": 29,
+  "expected_pnl_11d": 12366.59,
+  "expected_trades_11d": 229
+}

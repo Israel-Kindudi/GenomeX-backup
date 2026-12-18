@@ -1,0 +1,300 @@
+{
+  "matrix_id": "quantX__strong__WEAK_TREND",
+  "engine": "quantX",
+  "generated_at": "2026-11-03T03:12:41.865141",
+  "description": "Strong edge cells for quantX engine \u2014 18 cells, $12,481 expected PnL",
+  "default_action": "block",
+  "allow": [
+    {
+      "strategy": "quantX: vwma_rsi_scalp",
+      "symbol": "BreakX 1200",
+      "regime": "WEAK_TREND",
+      "session": "NY_AFTERNOON"
+    },
+    {
+      "strategy": "quantX: smma_crossover_trend",
+      "symbol": "BreakX 1800",
+      "regime": "WEAK_TREND",
+      "session": "ASIAN"
+    },
+    {
+      "strategy": "quantX: volatility_regime_switch",
+      "symbol": "FX Vol 40",
+      "regime": "WEAK_TREND",
+      "session": "LONDON"
+    },
+    {
+      "strategy": "quantX: aroon_rsi_trend",
+      "symbol": "FX Vol 99",
+      "regime": "WEAK_TREND",
+      "session": "NY_AFTERNOON"
+    },
+    {
+      "strategy": "quantX: vwma_rsi_scalp",
+      "symbol": "FlipX 5",
+      "regime": "WEAK_TREND",
+      "session": "LONDON"
+    },
+    {
+      "strategy": "quantX: atr_channel_breakout",
+      "symbol": "GainX 1200",
+      "regime": "WEAK_TREND",
+      "session": "NY_AFTERNOON"
+    },
+    {
+      "strategy": "quantX: hurst_regime_switch",
+      "symbol": "GainX 1200",
+      "regime": "WEAK_TREND",
+      "session": "NY_AFTERNOON"
+    },
+    {
+      "strategy": "quantX: keltner_reversion",
+      "symbol": "GainX 1200",
+      "regime": "WEAK_TREND",
+      "session": "NY_AFTERNOON"
+    },
+    {
+      "strategy": "quantX: volatility_contagion_pca",
+      "symbol": "GainX 1200",
+      "regime": "WEAK_TREND",
+      "session": "NY_AFTERNOON"
+    },
+    {
+      "strategy": "quantX: hull_stoch_scalp",
+      "symbol": "GainX 400",
+      "regime": "WEAK_TREND",
+      "session": "NY_AFTERNOON"
+    },
+    {
+      "strategy": "quantX: pmax_rsi_trend",
+      "symbol": "GainX 400",
+      "regime": "WEAK_TREND",
+      "session": "NY_AFTERNOON"
+    },
+    {
+      "strategy": "quantX: vwma_rsi_scalp",
+      "symbol": "GainX 600",
+      "regime": "WEAK_TREND",
+      "session": "ASIAN"
+    },
+    {
+      "strategy": "quantX: qqe_bollinger_trend",
+      "symbol": "GainX 800",
+      "regime": "WEAK_TREND",
+      "session": "NY_AFTERNOON"
+    },
+    {
+      "strategy": "quantX: stochastic_extreme_reversion",
+      "symbol": "MAX GainX 2000",
+      "regime": "WEAK_TREND",
+      "session": "LONDON"
+    },
+    {
+      "strategy": "quantX: vwma_crossover_trend",
+      "symbol": "PainX 600",
+      "regime": "WEAK_TREND",
+      "session": "NY_AFTERNOON"
+    },
+    {
+      "strategy": "quantX: macd_histogram_trend",
+      "symbol": "PainX 800",
+      "regime": "WEAK_TREND",
+      "session": "NY_AFTERNOON"
+    },
+    {
+      "strategy": "quantX: weltrade_realized_implied_gap",
+      "symbol": "PainX 800",
+      "regime": "WEAK_TREND",
+      "session": "NY_AFTERNOON"
+    },
+    {
+      "strategy": "quantX: rsi_bb_scalp",
+      "symbol": "TrendX 1200",
+      "regime": "WEAK_TREND",
+      "session": "NY_AFTERNOON"
+    }
+  ],
+  "cell_count": 18,
+  "cells": [
+    {
+      "strategy": "quantX: vwma_rsi_scalp",
+      "symbol": "BreakX 1200",
+      "regime": "WEAK_TREND",
+      "session": "NY_AFTERNOON",
+      "size_pct": 50,
+      "n": 5,
+      "expected_pnl": 279.47,
+      "win_rate": 0.6
+    },
+    {
+      "strategy": "quantX: smma_crossover_trend",
+      "symbol": "BreakX 1800",
+      "regime": "WEAK_TREND",
+      "session": "ASIAN",
+      "size_pct": 50,
+      "n": 7,
+      "expected_pnl": 581.74,
+      "win_rate": 0.714
+    },
+    {
+      "strategy": "quantX: volatility_regime_switch",
+      "symbol": "FX Vol 40",
+      "regime": "WEAK_TREND",
+      "session": "LONDON",
+      "size_pct": 50,
+      "n": 7,
+      "expected_pnl": 152.06,
+      "win_rate": 0.714
+    },
+    {
+      "strategy": "quantX: aroon_rsi_trend",
+      "symbol": "FX Vol 99",
+      "regime": "WEAK_TREND",
+      "session": "NY_AFTERNOON",
+      "size_pct": 50,
+      "n": 5,
+      "expected_pnl": 545.14,
+      "win_rate": 0.8
+    },
+    {
+      "strategy": "quantX: vwma_rsi_scalp",
+      "symbol": "FlipX 5",
+      "regime": "WEAK_TREND",
+      "session": "LONDON",
+      "size_pct": 50,
+      "n": 6,
+      "expected_pnl": 100.02,
+      "win_rate": 0.667
+    },
+    {
+      "strategy": "quantX: atr_channel_breakout",
+      "symbol": "GainX 1200",
+      "regime": "WEAK_TREND",
+      "session": "NY_AFTERNOON",
+      "size_pct": 50,
+      "n": 7,
+      "expected_pnl": 182.23,
+      "win_rate": 0.571
+    },
+    {
+      "strategy": "quantX: hurst_regime_switch",
+      "symbol": "GainX 1200",
+      "regime": "WEAK_TREND",
+      "session": "NY_AFTERNOON",
+      "size_pct": 50,
+      "n": 11,
+      "expected_pnl": 1096.88,
+      "win_rate": 0.818
+    },
+    {
+      "strategy": "quantX: keltner_reversion",
+      "symbol": "GainX 1200",
+      "regime": "WEAK_TREND",
+      "session": "NY_AFTERNOON",
+      "size_pct": 50,
+      "n": 8,
+      "expected_pnl": 1509.14,
+      "win_rate": 0.625
+    },
+    {
+      "strategy": "quantX: volatility_contagion_pca",
+      "symbol": "GainX 1200",
+      "regime": "WEAK_TREND",
+      "session": "NY_AFTERNOON",
+      "size_pct": 50,
+      "n": 10,
+      "expected_pnl": 1074.07,
+      "win_rate": 0.9
+    },
+    {
+      "strategy": "quantX: hull_stoch_scalp",
+      "symbol": "GainX 400",
+      "regime": "WEAK_TREND",
+      "session": "NY_AFTERNOON",
+      "size_pct": 50,
+      "n": 7,
+      "expected_pnl": 205.64,
+      "win_rate": 0.857
+    },
+    {
+      "strategy": "quantX: pmax_rsi_trend",
+      "symbol": "GainX 400",
+      "regime": "WEAK_TREND",
+      "session": "NY_AFTERNOON",
+      "size_pct": 50,
+      "n": 6,
+      "expected_pnl": 372.61,
+      "win_rate": 0.667
+    },
+    {
+      "strategy": "quantX: vwma_rsi_scalp",
+      "symbol": "GainX 600",
+      "regime": "WEAK_TREND",
+      "session": "ASIAN",
+      "size_pct": 50,
+      "n": 6,
+      "expected_pnl": 201.16,
+      "win_rate": 0.667
+    },
+    {
+      "strategy": "quantX: qqe_bollinger_trend",
+      "symbol": "GainX 800",
+      "regime": "WEAK_TREND",
+      "session": "NY_AFTERNOON",
+      "size_pct": 50,
+      "n": 6,
+      "expected_pnl": 665.49,
+      "win_rate": 0.833
+    },
+    {
+      "strategy": "quantX: stochastic_extreme_reversion",
+      "symbol": "MAX GainX 2000",
+      "regime": "WEAK_TREND",
+      "session": "LONDON",
+      "size_pct": 50,
+      "n": 5,
+      "expected_pnl": 113.07,
+      "win_rate": 0.6
+    },
+    {
+      "strategy": "quantX: vwma_crossover_trend",
+      "symbol": "PainX 600",
+      "regime": "WEAK_TREND",
+      "session": "NY_AFTERNOON",
+      "size_pct": 50,
+      "n": 5,
+      "expected_pnl": 2516.83,
+      "win_rate": 0.6
+    },
+    {
+      "strategy": "quantX: macd_histogram_trend",
+      "symbol": "PainX 800",
+      "regime": "WEAK_TREND",
+      "session": "NY_AFTERNOON",
+      "size_pct": 50,
+      "n": 6,
+      "expected_pnl": 517.26,
+      "win_rate": 0.667
+    },
+    {
+      "strategy": "quantX: weltrade_realized_implied_gap",
+      "symbol": "PainX 800",
+      "regime": "WEAK_TREND",
+      "session": "NY_AFTERNOON",
+      "size_pct": 50,
+      "n": 5,
+      "expected_pnl": 1721.83,
+      "win_rate": 0.8
+    },
+    {
+      "strategy": "quantX: rsi_bb_scalp",
+      "symbol": "TrendX 1200",
+      "regime": "WEAK_TREND",
+      "session": "NY_AFTERNOON",
+      "size_pct": 50,
+      "n": 5,
+      "expected_pnl": 646.34,
+      "win_rate": 0.8
+    }
+  ]
+}

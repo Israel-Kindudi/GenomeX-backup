@@ -1,0 +1,3949 @@
+{
+  "generated_at": "2026-10-03T01:08:06.114495Z",
+  "data_dir": "C:\\Users\\PC\\GenomeX\\genX-feature-dashboard-enhancement\\genX-feature-dashboard-enhancement\\data\\clean",
+  "file_count": 117,
+  "fingerprints": [
+    {
+      "file": "OHLC_BreakX 1200_M1.csv",
+      "status": "ok",
+      "metadata": {
+        "raw": "BreakX 1200_M1",
+        "family": "BreakX",
+        "param": 1200,
+        "timeframe": "M1",
+        "is_max": false
+      },
+      "rows": 100000,
+      "date_start": "2026-07-24 01:53:00",
+      "date_end": "2026-10-01 14:21:00",
+      "close_mean": 102556.9484732,
+      "close_std": 720.0474138371243,
+      "direction_bias": 0.4935849358493585,
+      "jumps_up": {
+        "count": 845,
+        "interval_mean": 118.15165876777252,
+        "interval_median": 87.5,
+        "interval_std": 103.46214471121189,
+        "magnitude_mean": 33.22784382284378,
+        "magnitude_p95": 44.156499999999504,
+        "thresh_used": 27.390300000013802,
+        "percentile_used": 98.5
+      },
+      "jumps_down": {
+        "count": 630,
+        "interval_mean": 158.4658187599364,
+        "interval_median": 121.0,
+        "interval_std": 143.79441535500158,
+        "magnitude_mean": 35.514719626168514,
+        "magnitude_p95": 47.73749999999998,
+        "thresh_used": 27.390300000013802,
+        "percentile_used": 98.5
+      }
+    },
+    {
+      "file": "OHLC_BreakX 1200_M15.csv",
+      "status": "ok",
+      "metadata": {
+        "raw": "BreakX 1200_M15",
+        "family": "BreakX",
+        "param": 1200,
+        "timeframe": "M15",
+        "is_max": false
+      },
+      "rows": 61162,
+      "date_start": "2025-01-02 00:00:00",
+      "date_end": "2026-10-01 14:15:00",
+      "close_mean": 104891.15070615741,
+      "close_std": 2246.3654787482474,
+      "direction_bias": 0.5019050578058313,
+      "jumps_up": {
+        "count": 419,
+        "interval_mean": 146.1244019138756,
+        "interval_median": 100.0,
+        "interval_std": 147.19689911100667,
+        "magnitude_mean": 63.61301662707783,
+        "magnitude_p95": 74.93000000000757,
+        "thresh_used": 56.015999999997426,
+        "percentile_used": 98.5
+      },
+      "jumps_down": {
+        "count": 488,
+        "interval_mean": 125.47843942505133,
+        "interval_median": 90.0,
+        "interval_std": 117.33606698378698,
+        "magnitude_mean": 63.59231388329981,
+        "magnitude_p95": 77.08399999999965,
+        "thresh_used": 56.015999999997426,
+        "percentile_used": 98.5
+      }
+    },
+    {
+      "file": "OHLC_BreakX 1200_M5.csv",
+      "status": "ok",
+      "metadata": {
+        "raw": "BreakX 1200_M5",
+        "family": "BreakX",
+        "param": 1200,
+        "timeframe": "M5",
+        "is_max": false
+      },
+      "rows": 100000,
+      "date_start": "2025-10-18 20:15:00",
+      "date_end": "2026-10-01 14:20:00",
+      "close_mean": 104810.58473689998,
+      "close_std": 1487.508101020888,
+      "direction_bias": 0.4950549505495055,
+      "jumps_up": {
+        "count": 1155,
+        "interval_mean": 86.53032928942808,
+        "interval_median": 63.0,
+        "interval_std": 78.10149508304558,
+        "magnitude_mean": 44.838893653516365,
+        "magnitude_p95": 61.890000000003056,
+        "thresh_used": 42.529999999998836,
+        "percentile_used": 98.5
+      },
+      "jumps_down": {
+        "count": 331,
+        "interval_mean": 301.53939393939396,
+        "interval_median": 206.5,
+        "interval_std": 338.62733600603156,
+        "magnitude_mean": 56.4677341389727,
+        "magnitude_p95": 69.32499999999709,
+        "thresh_used": 42.529999999998836,
+        "percentile_used": 98.5
+      }
+    },
+    {
+      "file": "OHLC_BreakX 1800_M1.csv",
+      "status": "ok",
+      "metadata": {
+        "raw": "BreakX 1800_M1",
+        "family": "BreakX",
+        "param": 1800,
+        "timeframe": "M1",
+        "is_max": false
+      },
+      "rows": 100000,
+      "date_start": "2026-07-24 01:58:00",
+      "date_end": "2026-10-01 14:26:00",
+      "close_mean": 99408.55048759999,
+      "close_std": 581.3264181365254,
+      "direction_bias": 0.5139451394513945,
+      "jumps_up": {
+        "count": 673,
+        "interval_mean": 148.21130952380952,
+        "interval_median": 105.5,
+        "interval_std": 136.92972646997544,
+        "magnitude_mean": 23.671539589443036,
+        "magnitude_p95": 32.825000000001445,
+        "thresh_used": 17.370000000009895,
+        "percentile_used": 98.5
+      },
+      "jumps_down": {
+        "count": 796,
+        "interval_mean": 125.49056603773585,
+        "interval_median": 95.0,
+        "interval_std": 114.08019180634597,
+        "magnitude_mean": 22.94221542227649,
+        "magnitude_p95": 32.74000000000523,
+        "thresh_used": 17.370000000009895,
+        "percentile_used": 98.5
+      }
+    },
+    {
+      "file": "OHLC_BreakX 1800_M15.csv",
+      "status": "ok",
+      "metadata": {
+        "raw": "BreakX 1800_M15",
+        "family": "BreakX",
+        "param": 1800,
+        "timeframe": "M15",
+        "is_max": false
+      },
+      "rows": 61258,
+      "date_start": "2025-01-01 00:00:00",
+      "date_end": "2026-10-01 14:15:00",
+      "close_mean": 99946.37828855007,
+      "close_std": 718.8816214701625,
+      "direction_bias": 0.5004326036208107,
+      "jumps_up": {
+        "count": 449,
+        "interval_mean": 136.06696428571428,
+        "interval_median": 91.0,
+        "interval_std": 136.49882252788382,
+        "magnitude_mean": 43.87730088495577,
+        "magnitude_p95": 54.96299999999609,
+        "thresh_used": 37.55999999999767,
+        "percentile_used": 98.5
+      },
+      "jumps_down": {
+        "count": 464,
+        "interval_mean": 131.61555075593952,
+        "interval_median": 90.0,
+        "interval_std": 137.94638179602464,
+        "magnitude_mean": 43.5322580645161,
+        "magnitude_p95": 53.77000000000406,
+        "thresh_used": 37.55999999999767,
+        "percentile_used": 98.5
+      }
+    },
+    {
+      "file": "OHLC_BreakX 1800_M5.csv",
+      "status": "ok",
+      "metadata": {
+        "raw": "BreakX 1800_M5",
+        "family": "BreakX",
+        "param": 1800,
+        "timeframe": "M5",
+        "is_max": false
+      },
+      "rows": 100000,
+      "date_start": "2025-10-18 20:25:00",
+      "date_end": "2026-10-01 14:25:00",
+      "close_mean": 99938.3164178,
+      "close_std": 747.0796920548743,
+      "direction_bias": 0.5029850298502985,
+      "jumps_up": {
+        "count": 379,
+        "interval_mean": 263.0952380952381,
+        "interval_median": 189.5,
+        "interval_std": 244.32908120895925,
+        "magnitude_mean": 37.009552631579076,
+        "magnitude_p95": 47.22100000000574,
+        "thresh_used": 28.160000000003492,
+        "percentile_used": 98.5
+      },
+      "jumps_down": {
+        "count": 1108,
+        "interval_mean": 90.2186088527552,
+        "interval_median": 65.0,
+        "interval_std": 80.1028533531643,
+        "magnitude_mean": 31.14745080500921,
+        "magnitude_p95": 43.159000000008376,
+        "thresh_used": 28.160000000003492,
+        "percentile_used": 98.5
+      }
+    },
+    {
+      "file": "OHLC_BreakX 600_M1.csv",
+      "status": "ok",
+      "metadata": {
+        "raw": "BreakX 600_M1",
+        "family": "BreakX",
+        "param": 600,
+        "timeframe": "M1",
+        "is_max": false
+      },
+      "rows": 100000,
+      "date_start": "2026-07-24 01:53:00",
+      "date_end": "2026-10-01 14:21:00",
+      "close_mean": 96252.95688049999,
+      "close_std": 1252.6690376345628,
+      "direction_bias": 0.4964449644496445,
+      "jumps_up": {
+        "count": 987,
+        "interval_mean": 101.01217038539554,
+        "interval_median": 71.0,
+        "interval_std": 93.0734941230379,
+        "magnitude_mean": 46.67650698602809,
+        "magnitude_p95": 62.82800000000206,
+        "thresh_used": 41.14999999999418,
+        "percentile_used": 98.5
+      },
+      "jumps_down": {
+        "count": 494,
+        "interval_mean": 202.02028397565923,
+        "interval_median": 139.0,
+        "interval_std": 200.8276071243356,
+        "magnitude_mean": 53.09967806841057,
+        "magnitude_p95": 71.1359999999986,
+        "thresh_used": 41.14999999999418,
+        "percentile_used": 98.5
+      }
+    },
+    {
+      "file": "OHLC_BreakX 600_M15.csv",
+      "status": "ok",
+      "metadata": {
+        "raw": "BreakX 600_M15",
+        "family": "BreakX",
+        "param": 600,
+        "timeframe": "M15",
+        "is_max": false
+      },
+      "rows": 61162,
+      "date_start": "2025-01-02 00:00:00",
+      "date_end": "2026-10-01 14:15:00",
+      "close_mean": 99470.91990876688,
+      "close_std": 3285.2192517893304,
+      "direction_bias": 0.49919060777997615,
+      "jumps_up": {
+        "count": 467,
+        "interval_mean": 130.53218884120173,
+        "interval_median": 90.0,
+        "interval_std": 122.79385370995928,
+        "magnitude_mean": 95.1478297872341,
+        "magnitude_p95": 111.26649999999498,
+        "thresh_used": 85.5479999999981,
+        "percentile_used": 98.5
+      },
+      "jumps_down": {
+        "count": 445,
+        "interval_mean": 137.5,
+        "interval_median": 95.0,
+        "interval_std": 126.76891617469997,
+        "magnitude_mean": 95.43488839285692,
+        "magnitude_p95": 113.92449999999953,
+        "thresh_used": 85.5479999999981,
+        "percentile_used": 98.5
+      }
+    },
+    {
+      "file": "OHLC_BreakX 600_M5.csv",
+      "status": "ok",
+      "metadata": {
+        "raw": "BreakX 600_M5",
+        "family": "BreakX",
+        "param": 600,
+        "timeframe": "M5",
+        "is_max": false
+      },
+      "rows": 100000,
+      "date_start": "2025-10-18 20:20:00",
+      "date_end": "2026-10-01 14:20:00",
+      "close_mean": 97373.61739110001,
+      "close_std": 3032.057188288484,
+      "direction_bias": 0.4970149701497015,
+      "jumps_up": {
+        "count": 805,
+        "interval_mean": 123.83706467661692,
+        "interval_median": 90.0,
+        "interval_std": 115.4652047234648,
+        "magnitude_mean": 71.12202719406655,
+        "magnitude_p95": 87.60399999999787,
+        "thresh_used": 62.06029999999794,
+        "percentile_used": 98.5
+      },
+      "jumps_down": {
+        "count": 688,
+        "interval_mean": 145.12518195050947,
+        "interval_median": 101.0,
+        "interval_std": 143.31584420408828,
+        "magnitude_mean": 71.87696092619389,
+        "magnitude_p95": 89.58499999999185,
+        "thresh_used": 62.06029999999794,
+        "percentile_used": 98.5
+      }
+    },
+    {
+      "file": "OHLC_FX Vol 20_M1.csv",
+      "status": "ok",
+      "metadata": {
+        "raw": "FX Vol 20_M1",
+        "family": "FX Vol",
+        "param": 20,
+        "timeframe": "M1",
+        "is_max": false
+      },
+      "rows": 100000,
+      "date_start": "2026-07-24 01:42:00",
+      "date_end": "2026-10-01 14:10:00",
+      "close_mean": 118397.8106148,
+      "close_std": 2319.360387813667,
+      "direction_bias": 0.49933487362598894,
+      "news_cycle": {
+        "peaks_raw": 468,
+        "bursts": 270,
+        "period_bars_mean": -219.5539033457249,
+        "period_bars_median": 80.0,
+        "period_minutes_mean": -219.5539033457249,
+        "period_minutes_median": 80.0,
+        "period_std_minutes": 5194.099919331692,
+        "matches_spec_30min": false
+      },
+      "jumps_up": {
+        "count": 751,
+        "interval_mean": 132.528,
+        "interval_median": 90.5,
+        "interval_std": 136.27189933854055,
+        "magnitude_mean": 89.48662760416632,
+        "magnitude_p95": 107.34950000000099,
+        "thresh_used": 79.22000000000116,
+        "percentile_used": 98.5
+      },
+      "jumps_down": {
+        "count": 716,
+        "interval_mean": 138.96503496503496,
+        "interval_median": 95.0,
+        "interval_std": 140.7789524849543,
+        "magnitude_mean": 89.8786183310538,
+        "magnitude_p95": 108.79000000000087,
+        "thresh_used": 79.22000000000116,
+        "percentile_used": 98.5
+      }
+    },
+    {
+      "file": "OHLC_FX Vol 20_M15.csv",
+      "status": "ok",
+      "metadata": {
+        "raw": "FX Vol 20_M15",
+        "family": "FX Vol",
+        "param": 20,
+        "timeframe": "M15",
+        "is_max": false
+      },
+      "rows": 100000,
+      "date_start": "2023-11-23 00:45:00",
+      "date_end": "2026-10-01 14:00:00",
+      "close_mean": 105271.8725968,
+      "close_std": 7297.189156637927,
+      "direction_bias": 0.5012400496019841,
+      "news_cycle": {
+        "peaks_raw": 885,
+        "bursts": 885,
+        "period_bars_mean": 45.73303167420814,
+        "period_bars_median": 6.0,
+        "period_minutes_mean": 685.9954751131221,
+        "period_minutes_median": 90.0,
+        "period_std_minutes": 41435.125201688694,
+        "matches_spec_30min": false
+      },
+      "jumps_up": {
+        "count": 770,
+        "interval_mean": 129.39011703511053,
+        "interval_median": 84.0,
+        "interval_std": 145.91987471659746,
+        "magnitude_mean": 316.1259825870646,
+        "magnitude_p95": 390.31500000000085,
+        "thresh_used": 275.8899999999994,
+        "percentile_used": 98.5
+      },
+      "jumps_down": {
+        "count": 674,
+        "interval_mean": 148.2882615156018,
+        "interval_median": 91.0,
+        "interval_std": 180.00620790543934,
+        "magnitude_mean": 314.926302158273,
+        "magnitude_p95": 395.3569999999991,
+        "thresh_used": 275.8899999999994,
+        "percentile_used": 98.5
+      }
+    },
+    {
+      "file": "OHLC_FX Vol 20_M5.csv",
+      "status": "ok",
+      "metadata": {
+        "raw": "FX Vol 20_M5",
+        "family": "FX Vol",
+        "param": 20,
+        "timeframe": "M5",
+        "is_max": false
+      },
+      "rows": 100000,
+      "date_start": "2025-10-18 20:00:00",
+      "date_end": "2026-10-01 14:10:00",
+      "close_mean": 112159.37663219999,
+      "close_std": 5921.632343387199,
+      "direction_bias": 0.5007500600048004,
+      "news_cycle": {
+        "peaks_raw": 914,
+        "bursts": 650,
+        "period_bars_mean": 27.075500770416024,
+        "period_bars_median": 9.0,
+        "period_minutes_mean": 135.3775038520801,
+        "period_minutes_median": 45.0,
+        "period_std_minutes": 15836.252753816496,
+        "matches_spec_30min": true
+      },
+      "jumps_up": {
+        "count": 760,
+        "interval_mean": 130.96706192358366,
+        "interval_median": 82.0,
+        "interval_std": 154.4083022906116,
+        "magnitude_mean": 194.33339719029374,
+        "magnitude_p95": 241.2429999999891,
+        "thresh_used": 170.34029999998222,
+        "percentile_used": 98.5
+      },
+      "jumps_down": {
+        "count": 700,
+        "interval_mean": 142.5250357653791,
+        "interval_median": 95.0,
+        "interval_std": 153.5237993129105,
+        "magnitude_mean": 192.30940027894007,
+        "magnitude_p95": 236.52600000000382,
+        "thresh_used": 170.34029999998222,
+        "percentile_used": 98.5
+      }
+    },
+    {
+      "file": "OHLC_FX Vol 40_M1.csv",
+      "status": "ok",
+      "metadata": {
+        "raw": "FX Vol 40_M1",
+        "family": "FX Vol",
+        "param": 40,
+        "timeframe": "M1",
+        "is_max": false
+      },
+      "rows": 100000,
+      "date_start": "2026-07-24 01:43:00",
+      "date_end": "2026-10-01 14:11:00",
+      "close_mean": 191443.2521938,
+      "close_std": 8267.149185333705,
+      "direction_bias": 0.5004050364532808,
+      "news_cycle": {
+        "peaks_raw": 442,
+        "bursts": 250,
+        "period_bars_mean": -68.570281124498,
+        "period_bars_median": 71.0,
+        "period_minutes_mean": -68.570281124498,
+        "period_minutes_median": 71.0,
+        "period_std_minutes": 9920.992776267269,
+        "matches_spec_30min": false
+      },
+      "jumps_up": {
+        "count": 743,
+        "interval_mean": 133.75471698113208,
+        "interval_median": 90.0,
+        "interval_std": 137.01096498553542,
+        "magnitude_mean": 292.53891361256575,
+        "magnitude_p95": 357.4205000000002,
+        "thresh_used": 256.1103000000154,
+        "percentile_used": 98.5
+      },
+      "jumps_down": {
+        "count": 711,
+        "interval_mean": 140.3661971830986,
+        "interval_median": 98.0,
+        "interval_std": 141.82686722134235,
+        "magnitude_mean": 290.68195652173904,
+        "magnitude_p95": 351.65750000000116,
+        "thresh_used": 256.1103000000154,
+        "percentile_used": 98.5
+      }
+    },
+    {
+      "file": "OHLC_FX Vol 40_M15.csv",
+      "status": "ok",
+      "metadata": {
+        "raw": "FX Vol 40_M15",
+        "family": "FX Vol",
+        "param": 40,
+        "timeframe": "M15",
+        "is_max": false
+      },
+      "rows": 100000,
+      "date_start": "2023-11-23 00:45:00",
+      "date_end": "2026-10-01 14:00:00",
+      "close_mean": 146722.7565278,
+      "close_std": 44757.61190042027,
+      "direction_bias": 0.5003650036500366,
+      "news_cycle": {
+        "peaks_raw": 804,
+        "bursts": 804,
+        "period_bars_mean": -60.25031133250312,
+        "period_bars_median": 6.0,
+        "period_minutes_mean": -903.7546699875468,
+        "period_minutes_median": 90.0,
+        "period_std_minutes": 40404.13409307943,
+        "matches_spec_30min": false
+      },
+      "jumps_up": {
+        "count": 696,
+        "interval_mean": 128.10791366906474,
+        "interval_median": 42.0,
+        "interval_std": 1250.3658151948482,
+        "magnitude_mean": 1051.7684605087013,
+        "magnitude_p95": 1324.7820000000065,
+        "thresh_used": 892.4163000000167,
+        "percentile_used": 98.5
+      },
+      "jumps_down": {
+        "count": 714,
+        "interval_mean": 116.78681626928471,
+        "interval_median": 40.0,
+        "interval_std": 1055.0515960848668,
+        "magnitude_mean": 1054.3079150066399,
+        "magnitude_p95": 1345.3919999999982,
+        "thresh_used": 892.4163000000167,
+        "percentile_used": 98.5
+      }
+    },
+    {
+      "file": "OHLC_FX Vol 40_M5.csv",
+      "status": "ok",
+      "metadata": {
+        "raw": "FX Vol 40_M5",
+        "family": "FX Vol",
+        "param": 40,
+        "timeframe": "M5",
+        "is_max": false
+      },
+      "rows": 100000,
+      "date_start": "2025-10-18 19:55:00",
+      "date_end": "2026-10-01 14:10:00",
+      "close_mean": 128729.3549709,
+      "close_std": 43060.19007979105,
+      "direction_bias": 0.5033702022121327,
+      "news_cycle": {
+        "peaks_raw": 834,
+        "bursts": 546,
+        "period_bars_mean": -52.85321100917431,
+        "period_bars_median": 7.0,
+        "period_minutes_mean": -264.26605504587155,
+        "period_minutes_median": 35.0,
+        "period_std_minutes": 9171.116882592265,
+        "matches_spec_30min": true
+      },
+      "jumps_up": {
+        "count": 690,
+        "interval_mean": 66.77648766328012,
+        "interval_median": 35.0,
+        "interval_std": 136.81532041405382,
+        "magnitude_mean": 551.39178807947,
+        "magnitude_p95": 701.0909999999856,
+        "thresh_used": 465.9126999999896,
+        "percentile_used": 98.5
+      },
+      "jumps_down": {
+        "count": 696,
+        "interval_mean": 68.3294964028777,
+        "interval_median": 34.0,
+        "interval_std": 194.30663871671157,
+        "magnitude_mean": 549.5674765100669,
+        "magnitude_p95": 702.8659999999799,
+        "thresh_used": 465.9126999999896,
+        "percentile_used": 98.5
+      }
+    },
+    {
+      "file": "OHLC_FX Vol 60_M1.csv",
+      "status": "ok",
+      "metadata": {
+        "raw": "FX Vol 60_M1",
+        "family": "FX Vol",
+        "param": 60,
+        "timeframe": "M1",
+        "is_max": false
+      },
+      "rows": 100000,
+      "date_start": "2026-07-24 01:43:00",
+      "date_end": "2026-10-01 14:11:00",
+      "close_mean": 32261.9804849,
+      "close_std": 4014.645555603446,
+      "direction_bias": 0.5001000120014402,
+      "news_cycle": {
+        "peaks_raw": 398,
+        "bursts": 190,
+        "period_bars_mean": -435.8042328042328,
+        "period_bars_median": 64.0,
+        "period_minutes_mean": -435.8042328042328,
+        "period_minutes_median": 64.0,
+        "period_std_minutes": 7460.613609300757,
+        "matches_spec_30min": false
+      },
+      "jumps_up": {
+        "count": 722,
+        "interval_mean": 136.95561719833563,
+        "interval_median": 64.0,
+        "interval_std": 299.5577613734936,
+        "magnitude_mean": 77.5392647058823,
+        "magnitude_p95": 98.49599999999991,
+        "thresh_used": 66.97029999999735,
+        "percentile_used": 98.5
+      },
+      "jumps_down": {
+        "count": 725,
+        "interval_mean": 138.07596685082873,
+        "interval_median": 65.5,
+        "interval_std": 237.62588644462875,
+        "magnitude_mean": 76.55719414893606,
+        "magnitude_p95": 95.6544999999991,
+        "thresh_used": 66.97029999999735,
+        "percentile_used": 98.5
+      }
+    },
+    {
+      "file": "OHLC_FX Vol 60_M15.csv",
+      "status": "ok",
+      "metadata": {
+        "raw": "FX Vol 60_M15",
+        "family": "FX Vol",
+        "param": 60,
+        "timeframe": "M15",
+        "is_max": false
+      },
+      "rows": 100000,
+      "date_start": "2023-11-23 00:45:00",
+      "date_end": "2026-10-01 14:00:00",
+      "close_mean": 49758.9388003,
+      "close_std": 16473.423635299274,
+      "direction_bias": 0.49808494254827645,
+      "news_cycle": {
+        "peaks_raw": 696,
+        "bursts": 696,
+        "period_bars_mean": 11.115107913669064,
+        "period_bars_median": 6.0,
+        "period_minutes_mean": 166.72661870503595,
+        "period_minutes_median": 90.0,
+        "period_std_minutes": 6827.510625062008,
+        "matches_spec_30min": false
+      },
+      "jumps_up": {
+        "count": 654,
+        "interval_mean": 137.1791730474732,
+        "interval_median": 25.0,
+        "interval_std": 695.752140782844,
+        "magnitude_mean": 570.8457579787232,
+        "magnitude_p95": 826.0554999999995,
+        "thresh_used": 458.5759999999926,
+        "percentile_used": 98.5
+      },
+      "jumps_down": {
+        "count": 655,
+        "interval_mean": 126.06269113149847,
+        "interval_median": 21.0,
+        "interval_std": 557.1284261512649,
+        "magnitude_mean": 578.6043181818183,
+        "magnitude_p95": 806.1520000000003,
+        "thresh_used": 458.5759999999926,
+        "percentile_used": 98.5
+      }
+    },
+    {
+      "file": "OHLC_FX Vol 60_M5.csv",
+      "status": "ok",
+      "metadata": {
+        "raw": "FX Vol 60_M5",
+        "family": "FX Vol",
+        "param": 60,
+        "timeframe": "M5",
+        "is_max": false
+      },
+      "rows": 100000,
+      "date_start": "2025-10-18 19:55:00",
+      "date_end": "2026-10-01 14:10:00",
+      "close_mean": 42108.8322411,
+      "close_std": 10140.308176911652,
+      "direction_bias": 0.49863490444331104,
+      "news_cycle": {
+        "peaks_raw": 817,
+        "bursts": 533,
+        "period_bars_mean": 67.79887218045113,
+        "period_bars_median": 7.5,
+        "period_minutes_mean": 338.9943609022556,
+        "period_minutes_median": 37.5,
+        "period_std_minutes": 8591.368366439827,
+        "matches_spec_30min": true
+      },
+      "jumps_up": {
+        "count": 689,
+        "interval_mean": 145.03924418604652,
+        "interval_median": 42.0,
+        "interval_std": 790.8121266652555,
+        "magnitude_mean": 248.42230978260858,
+        "magnitude_p95": 326.95750000000226,
+        "thresh_used": 209.41089999999977,
+        "percentile_used": 98.5
+      },
+      "jumps_down": {
+        "count": 712,
+        "interval_mean": 139.69338959212376,
+        "interval_median": 38.0,
+        "interval_std": 801.0216289293076,
+        "magnitude_mean": 248.1430759162304,
+        "magnitude_p95": 315.438500000002,
+        "thresh_used": 209.41089999999977,
+        "percentile_used": 98.5
+      }
+    },
+    {
+      "file": "OHLC_FX Vol 80_M1.csv",
+      "status": "ok",
+      "metadata": {
+        "raw": "FX Vol 80_M1",
+        "family": "FX Vol",
+        "param": 80,
+        "timeframe": "M1",
+        "is_max": false
+      },
+      "rows": 100000,
+      "date_start": "2026-07-19 13:45:00",
+      "date_end": "2026-10-01 14:11:00",
+      "close_mean": 54720.97093380001,
+      "close_std": 7790.300199091097,
+      "direction_bias": 0.4999099909990999,
+      "news_cycle": {
+        "peaks_raw": 423,
+        "bursts": 194,
+        "period_bars_mean": -251.58549222797927,
+        "period_bars_median": 39.0,
+        "period_minutes_mean": -251.58549222797927,
+        "period_minutes_median": 39.0,
+        "period_std_minutes": 4803.7446516154705,
+        "matches_spec_30min": true
+      },
+      "jumps_up": {
+        "count": 727,
+        "interval_mean": 126.29063360881543,
+        "interval_median": 71.5,
+        "interval_std": 211.45744961497613,
+        "magnitude_mean": 176.15443257676893,
+        "magnitude_p95": 220.31199999999663,
+        "thresh_used": 152.68030000000013,
+        "percentile_used": 98.5
+      },
+      "jumps_down": {
+        "count": 728,
+        "interval_mean": 137.0563961485557,
+        "interval_median": 66.0,
+        "interval_std": 348.0874344456063,
+        "magnitude_mean": 175.82592543275612,
+        "magnitude_p95": 223.78999999999724,
+        "thresh_used": 152.68030000000013,
+        "percentile_used": 98.5
+      }
+    },
+    {
+      "file": "OHLC_FX Vol 80_M15.csv",
+      "status": "ok",
+      "metadata": {
+        "raw": "FX Vol 80_M15",
+        "family": "FX Vol",
+        "param": 80,
+        "timeframe": "M15",
+        "is_max": false
+      },
+      "rows": 100000,
+      "date_start": "2023-11-23 00:45:00",
+      "date_end": "2026-10-01 14:00:00",
+      "close_mean": 128335.51696369999,
+      "close_std": 52887.368248235514,
+      "direction_bias": 0.4984549536486095,
+      "news_cycle": {
+        "peaks_raw": 790,
+        "bursts": 790,
+        "period_bars_mean": -53.38022813688213,
+        "period_bars_median": 6.0,
+        "period_minutes_mean": -800.703422053232,
+        "period_minutes_median": 90.0,
+        "period_std_minutes": 31997.587527578467,
+        "matches_spec_30min": false
+      },
+      "jumps_up": {
+        "count": 708,
+        "interval_mean": 85.38048090523338,
+        "interval_median": 33.0,
+        "interval_std": 184.38704852637187,
+        "magnitude_mean": 1979.6541076115489,
+        "magnitude_p95": 2616.2500000000055,
+        "thresh_used": 1665.6925999999853,
+        "percentile_used": 98.5
+      },
+      "jumps_down": {
+        "count": 688,
+        "interval_mean": 90.08296943231441,
+        "interval_median": 37.0,
+        "interval_std": 215.566199623908,
+        "magnitude_mean": 1987.7344715447143,
+        "magnitude_p95": 2698.773999999999,
+        "thresh_used": 1665.6925999999853,
+        "percentile_used": 98.5
+      }
+    },
+    {
+      "file": "OHLC_FX Vol 80_M5.csv",
+      "status": "ok",
+      "metadata": {
+        "raw": "FX Vol 80_M5",
+        "family": "FX Vol",
+        "param": 80,
+        "timeframe": "M5",
+        "is_max": false
+      },
+      "rows": 100000,
+      "date_start": "2025-10-18 19:50:00",
+      "date_end": "2026-10-01 14:10:00",
+      "close_mean": 94971.877148,
+      "close_std": 45774.32030427073,
+      "direction_bias": 0.49951498544956346,
+      "news_cycle": {
+        "peaks_raw": 775,
+        "bursts": 519,
+        "period_bars_mean": 17.22007722007722,
+        "period_bars_median": 7.0,
+        "period_minutes_mean": 86.10038610038609,
+        "period_minutes_median": 35.0,
+        "period_std_minutes": 9329.179673676834,
+        "matches_spec_30min": true
+      },
+      "jumps_up": {
+        "count": 666,
+        "interval_mean": 83.0045112781955,
+        "interval_median": 33.0,
+        "interval_std": 343.00839549221627,
+        "magnitude_mean": 916.723897158322,
+        "magnitude_p95": 1211.7,
+        "thresh_used": 764.5160000000086,
+        "percentile_used": 98.5
+      },
+      "jumps_down": {
+        "count": 700,
+        "interval_mean": 79.49928469241775,
+        "interval_median": 33.0,
+        "interval_std": 307.74454493152376,
+        "magnitude_mean": 918.3976478318007,
+        "magnitude_p95": 1185.4199999999837,
+        "thresh_used": 764.5160000000086,
+        "percentile_used": 98.5
+      }
+    },
+    {
+      "file": "OHLC_FX Vol 99_M1.csv",
+      "status": "ok",
+      "metadata": {
+        "raw": "FX Vol 99_M1",
+        "family": "FX Vol",
+        "param": 99,
+        "timeframe": "M1",
+        "is_max": false
+      },
+      "rows": 100000,
+      "date_start": "2026-07-24 01:44:00",
+      "date_end": "2026-10-01 14:12:00",
+      "close_mean": 38409.4380732,
+      "close_std": 2489.7442628033496,
+      "direction_bias": 0.5001150126513917,
+      "news_cycle": {
+        "peaks_raw": 451,
+        "bursts": 249,
+        "period_bars_mean": 399.866935483871,
+        "period_bars_median": 68.0,
+        "period_minutes_mean": 399.866935483871,
+        "period_minutes_median": 68.0,
+        "period_std_minutes": 4810.528745253139,
+        "matches_spec_30min": false
+      },
+      "jumps_up": {
+        "count": 757,
+        "interval_mean": 131.82275132275132,
+        "interval_median": 83.5,
+        "interval_std": 151.7236080476307,
+        "magnitude_mean": 147.9463354838711,
+        "magnitude_p95": 182.46900000000167,
+        "thresh_used": 129.26030000000188,
+        "percentile_used": 98.5
+      },
+      "jumps_down": {
+        "count": 712,
+        "interval_mean": 140.49929676511954,
+        "interval_median": 91.0,
+        "interval_std": 166.74968290992436,
+        "magnitude_mean": 147.62217931034502,
+        "magnitude_p95": 179.6440000000031,
+        "thresh_used": 129.26030000000188,
+        "percentile_used": 98.5
+      }
+    },
+    {
+      "file": "OHLC_FX Vol 99_M15.csv",
+      "status": "ok",
+      "metadata": {
+        "raw": "FX Vol 99_M15",
+        "family": "FX Vol",
+        "param": 99,
+        "timeframe": "M15",
+        "is_max": false
+      },
+      "rows": 100000,
+      "date_start": "2023-11-23 01:00:00",
+      "date_end": "2026-10-01 14:15:00",
+      "close_mean": 83725.13132279999,
+      "close_std": 48105.32147693728,
+      "direction_bias": 0.499659993199864,
+      "news_cycle": {
+        "peaks_raw": 785,
+        "bursts": 785,
+        "period_bars_mean": -11.883928571428571,
+        "period_bars_median": 6.0,
+        "period_minutes_mean": -178.25892857142856,
+        "period_minutes_median": 90.0,
+        "period_std_minutes": 20362.54936033523,
+        "matches_spec_30min": false
+      },
+      "jumps_up": {
+        "count": 693,
+        "interval_mean": 72.41907514450867,
+        "interval_median": 30.0,
+        "interval_std": 206.09891722758186,
+        "magnitude_mean": 1864.192799461642,
+        "magnitude_p95": 2455.662999999996,
+        "thresh_used": 1565.2045000000112,
+        "percentile_used": 98.5
+      },
+      "jumps_down": {
+        "count": 688,
+        "interval_mean": 71.53129548762736,
+        "interval_median": 31.0,
+        "interval_std": 246.27411940383112,
+        "magnitude_mean": 1865.4832100396309,
+        "magnitude_p95": 2427.786000000004,
+        "thresh_used": 1565.2045000000112,
+        "percentile_used": 98.5
+      }
+    },
+    {
+      "file": "OHLC_FX Vol 99_M5.csv",
+      "status": "ok",
+      "metadata": {
+        "raw": "FX Vol 99_M5",
+        "family": "FX Vol",
+        "param": 99,
+        "timeframe": "M5",
+        "is_max": false
+      },
+      "rows": 100000,
+      "date_start": "2025-10-18 19:55:00",
+      "date_end": "2026-10-01 14:10:00",
+      "close_mean": 41320.8103093,
+      "close_std": 5423.16307241835,
+      "direction_bias": 0.5016850505515166,
+      "news_cycle": {
+        "peaks_raw": 845,
+        "bursts": 562,
+        "period_bars_mean": 102.81639928698752,
+        "period_bars_median": 8.0,
+        "period_minutes_mean": 514.0819964349375,
+        "period_minutes_median": 40.0,
+        "period_std_minutes": 15644.538000698798,
+        "matches_spec_30min": true
+      },
+      "jumps_up": {
+        "count": 709,
+        "interval_mean": 139.319209039548,
+        "interval_median": 65.0,
+        "interval_std": 277.8964970584201,
+        "magnitude_mean": 366.36043835616454,
+        "magnitude_p95": 462.37800000000277,
+        "thresh_used": 318.2903000000007,
+        "percentile_used": 98.5
+      },
+      "jumps_down": {
+        "count": 737,
+        "interval_mean": 134.72146739130434,
+        "interval_median": 67.5,
+        "interval_std": 213.15844886318678,
+        "magnitude_mean": 368.0297792207791,
+        "magnitude_p95": 452.0059999999976,
+        "thresh_used": 318.2903000000007,
+        "percentile_used": 98.5
+      }
+    },
+    {
+      "file": "OHLC_FiboX_M1.csv",
+      "status": "ok",
+      "metadata": {
+        "raw": "FiboX_M1",
+        "family": "FiboX",
+        "param": null,
+        "timeframe": "M1",
+        "is_max": false
+      },
+      "rows": 100000,
+      "date_start": "2026-07-20 10:14:00",
+      "date_end": "2026-10-01 14:29:00",
+      "close_mean": 103698.53786,
+      "close_std": 1810.7222378726728,
+      "direction_bias": 0.5005222586642712,
+      "step_sequence": {
+        "kind": "noisy",
+        "median_abs_2nd": 9.0,
+        "cv_2nd": 1.6465922311572003,
+        "median_ratio": 1.25,
+        "is_arithmetic": false,
+        "is_fibonacci": false
+      }
+    },
+    {
+      "file": "OHLC_FiboX_M15.csv",
+      "status": "ok",
+      "metadata": {
+        "raw": "FiboX_M15",
+        "family": "FiboX",
+        "param": null,
+        "timeframe": "M15",
+        "is_max": false
+      },
+      "rows": 46791,
+      "date_start": "2025-06-01 00:00:00",
+      "date_end": "2026-10-01 14:15:00",
+      "close_mean": 99698.17355901776,
+      "close_std": 2625.1678357762275,
+      "direction_bias": 0.5026878818627345,
+      "step_sequence": {
+        "kind": "growing",
+        "median_abs_2nd": 37.0,
+        "cv_2nd": 1.4611006653069059,
+        "median_ratio": 1.2619047619047619,
+        "is_arithmetic": false,
+        "is_fibonacci": false
+      }
+    },
+    {
+      "file": "OHLC_FiboX_M5.csv",
+      "status": "ok",
+      "metadata": {
+        "raw": "FiboX_M5",
+        "family": "FiboX",
+        "param": null,
+        "timeframe": "M5",
+        "is_max": false
+      },
+      "rows": 100000,
+      "date_start": "2025-10-18 22:00:00",
+      "date_end": "2026-10-01 14:25:00",
+      "close_mean": 99961.048935,
+      "close_std": 2845.5720218662304,
+      "direction_bias": 0.5019664180625178,
+      "step_sequence": {
+        "kind": "growing",
+        "median_abs_2nd": 21.0,
+        "cv_2nd": 1.489124825071134,
+        "median_ratio": 1.25,
+        "is_arithmetic": false,
+        "is_fibonacci": false
+      }
+    },
+    {
+      "file": "OHLC_FlipX 1_M1.csv",
+      "status": "ok",
+      "metadata": {
+        "raw": "FlipX 1_M1",
+        "family": "FlipX",
+        "param": 1,
+        "timeframe": "M1",
+        "is_max": false
+      },
+      "rows": 100000,
+      "date_start": "2026-07-24 01:57:00",
+      "date_end": "2026-10-01 14:25:00",
+      "close_mean": 111069.02842,
+      "close_std": 776.8507202882055,
+      "direction_bias": 0.4997158995955747,
+      "step_stats": {
+        "mean_abs": 6.853883262586762,
+        "std_abs": 4.436273518785609,
+        "unique_abs": 28
+      }
+    },
+    {
+      "file": "OHLC_FlipX 1_M15.csv",
+      "status": "ok",
+      "metadata": {
+        "raw": "FlipX 1_M15",
+        "family": "FlipX",
+        "param": 1,
+        "timeframe": "M15",
+        "is_max": false
+      },
+      "rows": 96361,
+      "date_start": "2024-01-01 00:00:00",
+      "date_end": "2026-10-01 14:15:00",
+      "close_mean": 103210.39723539606,
+      "close_std": 5237.625579475531,
+      "direction_bias": 0.5012472017908538,
+      "step_stats": {
+        "mean_abs": 24.603421810041574,
+        "std_abs": 17.960003236413623,
+        "unique_abs": 110
+      }
+    },
+    {
+      "file": "OHLC_FlipX 1_M5.csv",
+      "status": "ok",
+      "metadata": {
+        "raw": "FlipX 1_M5",
+        "family": "FlipX",
+        "param": 1,
+        "timeframe": "M5",
+        "is_max": false
+      },
+      "rows": 100000,
+      "date_start": "2025-10-18 20:25:00",
+      "date_end": "2026-10-01 14:25:00",
+      "close_mean": 109644.36755,
+      "close_std": 2371.047802840971,
+      "direction_bias": 0.5008545037063443,
+      "step_stats": {
+        "mean_abs": 14.46758652505321,
+        "std_abs": 10.31291360191731,
+        "unique_abs": 65
+      }
+    },
+    {
+      "file": "OHLC_FlipX 2_M1.csv",
+      "status": "ok",
+      "metadata": {
+        "raw": "FlipX 2_M1",
+        "family": "FlipX",
+        "param": 2,
+        "timeframe": "M1",
+        "is_max": false
+      },
+      "rows": 100000,
+      "date_start": "2026-07-24 01:57:00",
+      "date_end": "2026-10-01 14:25:00",
+      "close_mean": 108534.80025,
+      "close_std": 1013.6691312405333,
+      "direction_bias": 0.5028558444107045,
+      "step_stats": {
+        "mean_abs": 10.124613970398372,
+        "std_abs": 7.289191604043654,
+        "unique_abs": 51
+      }
+    },
+    {
+      "file": "OHLC_FlipX 2_M15.csv",
+      "status": "ok",
+      "metadata": {
+        "raw": "FlipX 2_M15",
+        "family": "FlipX",
+        "param": 2,
+        "timeframe": "M15",
+        "is_max": false
+      },
+      "rows": 96361,
+      "date_start": "2024-01-01 00:00:00",
+      "date_end": "2026-10-01 14:15:00",
+      "close_mean": 108317.8260084474,
+      "close_std": 3680.0880959281985,
+      "direction_bias": 0.502130555410145,
+      "step_stats": {
+        "mean_abs": 38.198717478930014,
+        "std_abs": 28.469644035389095,
+        "unique_abs": 195
+      }
+    },
+    {
+      "file": "OHLC_FlipX 2_M5.csv",
+      "status": "ok",
+      "metadata": {
+        "raw": "FlipX 2_M5",
+        "family": "FlipX",
+        "param": 2,
+        "timeframe": "M5",
+        "is_max": false
+      },
+      "rows": 100000,
+      "date_start": "2025-10-18 20:20:00",
+      "date_end": "2026-10-01 14:25:00",
+      "close_mean": 109210.50167,
+      "close_std": 1606.4972343322636,
+      "direction_bias": 0.4997412927247456,
+      "step_stats": {
+        "mean_abs": 22.119035782767053,
+        "std_abs": 16.383219993663882,
+        "unique_abs": 112
+      }
+    },
+    {
+      "file": "OHLC_FlipX 3_M1.csv",
+      "status": "ok",
+      "metadata": {
+        "raw": "FlipX 3_M1",
+        "family": "FlipX",
+        "param": 3,
+        "timeframe": "M1",
+        "is_max": false
+      },
+      "rows": 100000,
+      "date_start": "2026-07-24 02:01:00",
+      "date_end": "2026-10-01 14:29:00",
+      "close_mean": 103414.69627,
+      "close_std": 2053.797431149939,
+      "direction_bias": 0.4991708465554304,
+      "step_stats": {
+        "mean_abs": 13.690285597297574,
+        "std_abs": 9.984947869658082,
+        "unique_abs": 69
+      }
+    },
+    {
+      "file": "OHLC_FlipX 3_M15.csv",
+      "status": "ok",
+      "metadata": {
+        "raw": "FlipX 3_M15",
+        "family": "FlipX",
+        "param": 3,
+        "timeframe": "M15",
+        "is_max": false
+      },
+      "rows": 96362,
+      "date_start": "2024-01-01 00:00:00",
+      "date_end": "2026-10-01 14:30:00",
+      "close_mean": 108832.13608061269,
+      "close_std": 9764.276018818351,
+      "direction_bias": 0.4996554028653774,
+      "step_stats": {
+        "mean_abs": 51.984315609205964,
+        "std_abs": 38.915056869594146,
+        "unique_abs": 251
+      }
+    },
+    {
+      "file": "OHLC_FlipX 3_M5.csv",
+      "status": "ok",
+      "metadata": {
+        "raw": "FlipX 3_M5",
+        "family": "FlipX",
+        "param": 3,
+        "timeframe": "M5",
+        "is_max": false
+      },
+      "rows": 100000,
+      "date_start": "2025-10-18 20:25:00",
+      "date_end": "2026-10-01 14:25:00",
+      "close_mean": 102272.25894,
+      "close_std": 4996.892052429198,
+      "direction_bias": 0.4998130463341923,
+      "step_stats": {
+        "mean_abs": 30.173927542822494,
+        "std_abs": 22.499939093009367,
+        "unique_abs": 150
+      }
+    },
+    {
+      "file": "OHLC_FlipX 4_M1.csv",
+      "status": "ok",
+      "metadata": {
+        "raw": "FlipX 4_M1",
+        "family": "FlipX",
+        "param": 4,
+        "timeframe": "M1",
+        "is_max": false
+      },
+      "rows": 100000,
+      "date_start": "2026-07-19 19:44:00",
+      "date_end": "2026-09-27 08:12:00",
+      "close_mean": 86886.77658,
+      "close_std": 3102.0860298682087,
+      "direction_bias": 0.49957685444812644,
+      "step_stats": {
+        "mean_abs": 17.23377007392302,
+        "std_abs": 12.665293501539727,
+        "unique_abs": 89
+      }
+    },
+    {
+      "file": "OHLC_FlipX 4_M15.csv",
+      "status": "ok",
+      "metadata": {
+        "raw": "FlipX 4_M15",
+        "family": "FlipX",
+        "param": 4,
+        "timeframe": "M15",
+        "is_max": false
+      },
+      "rows": 78898,
+      "date_start": "2024-07-01 00:00:00",
+      "date_end": "2026-10-01 14:30:00",
+      "close_mean": 86595.59353849274,
+      "close_std": 5833.630292529988,
+      "direction_bias": 0.4978216005503325,
+      "step_stats": {
+        "mean_abs": 65.7513822008204,
+        "std_abs": 49.4047651891715,
+        "unique_abs": 304
+      }
+    },
+    {
+      "file": "OHLC_FlipX 4_M5.csv",
+      "status": "ok",
+      "metadata": {
+        "raw": "FlipX 4_M5",
+        "family": "FlipX",
+        "param": 4,
+        "timeframe": "M5",
+        "is_max": false
+      },
+      "rows": 100000,
+      "date_start": "2025-10-18 20:25:00",
+      "date_end": "2026-10-01 14:30:00",
+      "close_mean": 86330.14129,
+      "close_std": 3110.0125187573017,
+      "direction_bias": 0.5007312079555426,
+      "step_stats": {
+        "mean_abs": 38.1478149489163,
+        "std_abs": 28.473779795354186,
+        "unique_abs": 185
+      }
+    },
+    {
+      "file": "OHLC_FlipX 5_M1.csv",
+      "status": "ok",
+      "metadata": {
+        "raw": "FlipX 5_M1",
+        "family": "FlipX",
+        "param": 5,
+        "timeframe": "M1",
+        "is_max": false
+      },
+      "rows": 100000,
+      "date_start": "2026-07-24 02:05:00",
+      "date_end": "2026-10-01 14:33:00",
+      "close_mean": 64158.25554,
+      "close_std": 3843.4538506633985,
+      "direction_bias": 0.5003353522214544,
+      "step_stats": {
+        "mean_abs": 20.864070566237146,
+        "std_abs": 15.393045634548752,
+        "unique_abs": 102
+      }
+    },
+    {
+      "file": "OHLC_FlipX 5_M15.csv",
+      "status": "ok",
+      "metadata": {
+        "raw": "FlipX 5_M15",
+        "family": "FlipX",
+        "param": 5,
+        "timeframe": "M15",
+        "is_max": false
+      },
+      "rows": 78898,
+      "date_start": "2024-07-01 00:00:00",
+      "date_end": "2026-10-01 14:30:00",
+      "close_mean": 81430.11483180815,
+      "close_std": 16359.73136317609,
+      "direction_bias": 0.499242858051791,
+      "step_stats": {
+        "mean_abs": 79.6740344849526,
+        "std_abs": 59.70811529833323,
+        "unique_abs": 371
+      }
+    },
+    {
+      "file": "OHLC_FlipX 5_M5.csv",
+      "status": "ok",
+      "metadata": {
+        "raw": "FlipX 5_M5",
+        "family": "FlipX",
+        "param": 5,
+        "timeframe": "M5",
+        "is_max": false
+      },
+      "rows": 100000,
+      "date_start": "2025-10-18 20:30:00",
+      "date_end": "2026-10-01 14:30:00",
+      "close_mean": 65222.47577,
+      "close_std": 7724.063923212502,
+      "direction_bias": 0.49759821149837363,
+      "step_stats": {
+        "mean_abs": 46.24504284951813,
+        "std_abs": 34.57830186479374,
+        "unique_abs": 227
+      }
+    },
+    {
+      "file": "OHLC_GainX 1200_M1.csv",
+      "status": "ok",
+      "metadata": {
+        "raw": "GainX 1200_M1",
+        "family": "GainX",
+        "param": 1200,
+        "timeframe": "M1",
+        "is_max": false
+      },
+      "rows": 100000,
+      "date_start": "2026-07-24 02:10:00",
+      "date_end": "2026-10-01 14:38:00",
+      "close_mean": 92417.94312629999,
+      "close_std": 683.7376427465138,
+      "direction_bias": 0.04910049100491005,
+      "jumps": {
+        "count": 1419,
+        "interval_mean": 70.46755994358251,
+        "interval_median": 51.0,
+        "interval_std": 64.47568181623306,
+        "magnitude_mean": 34.84362908605752,
+        "magnitude_p95": 48.6849999999933,
+        "thresh_used": 28.360000000000582,
+        "percentile_used": 98.5
+      }
+    },
+    {
+      "file": "OHLC_GainX 1200_M15.csv",
+      "status": "ok",
+      "metadata": {
+        "raw": "GainX 1200_M15",
+        "family": "GainX",
+        "param": 1200,
+        "timeframe": "M15",
+        "is_max": false
+      },
+      "rows": 96349,
+      "date_start": "2024-01-01 00:00:00",
+      "date_end": "2026-10-01 14:30:00",
+      "close_mean": 94684.96553736935,
+      "close_std": 3675.3361581418017,
+      "direction_bias": 0.42706462496755776,
+      "jumps": {
+        "count": 1385,
+        "interval_mean": 69.54118497109826,
+        "interval_median": 49.0,
+        "interval_std": 66.55476933427984,
+        "magnitude_mean": 78.18973720608605,
+        "magnitude_p95": 106.59249999999884,
+        "thresh_used": 67.5779500000028,
+        "percentile_used": 98.5
+      }
+    },
+    {
+      "file": "OHLC_GainX 1200_M5.csv",
+      "status": "ok",
+      "metadata": {
+        "raw": "GainX 1200_M5",
+        "family": "GainX",
+        "param": 1200,
+        "timeframe": "M5",
+        "is_max": false
+      },
+      "rows": 100000,
+      "date_start": "2025-10-18 20:35:00",
+      "date_end": "2026-10-01 14:35:00",
+      "close_mean": 92473.47760959998,
+      "close_std": 872.2088187154118,
+      "direction_bias": 0.22101221012210123,
+      "jumps": {
+        "count": 1435,
+        "interval_mean": 69.66666666666667,
+        "interval_median": 49.5,
+        "interval_std": 65.26466162976412,
+        "magnitude_mean": 53.566519999999876,
+        "magnitude_p95": 73.8484999999964,
+        "thresh_used": 47.78999999999403,
+        "percentile_used": 98.5
+      }
+    },
+    {
+      "file": "OHLC_GainX 400_M1.csv",
+      "status": "ok",
+      "metadata": {
+        "raw": "GainX 400_M1",
+        "family": "GainX",
+        "param": 400,
+        "timeframe": "M1",
+        "is_max": false
+      },
+      "rows": 100000,
+      "date_start": "2026-07-20 10:08:00",
+      "date_end": "2026-10-01 14:23:00",
+      "close_mean": 102068.8595291,
+      "close_std": 1022.7917427262939,
+      "direction_bias": 0.14044140441404415,
+      "jumps": {
+        "count": 1431,
+        "interval_mean": 69.83986013986014,
+        "interval_median": 47.5,
+        "interval_std": 70.35034370009643,
+        "magnitude_mean": 44.78056074766347,
+        "magnitude_p95": 63.36499999999213,
+        "thresh_used": 38.61000000000058,
+        "percentile_used": 98.5
+      }
+    },
+    {
+      "file": "OHLC_GainX 400_M15.csv",
+      "status": "ok",
+      "metadata": {
+        "raw": "GainX 400_M15",
+        "family": "GainX",
+        "param": 400,
+        "timeframe": "M15",
+        "is_max": false
+      },
+      "rows": 96348,
+      "date_start": "2024-01-01 00:00:00",
+      "date_end": "2026-10-01 14:15:00",
+      "close_mean": 100747.08067349608,
+      "close_std": 3672.234990358564,
+      "direction_bias": 0.4507764490948347,
+      "jumps": {
+        "count": 1396,
+        "interval_mean": 68.8078853046595,
+        "interval_median": 48.0,
+        "interval_std": 64.71222490779707,
+        "magnitude_mean": 119.40959861591695,
+        "magnitude_p95": 159.98799999999463,
+        "thresh_used": 103.41999999999825,
+        "percentile_used": 98.5
+      }
+    },
+    {
+      "file": "OHLC_GainX 400_M5.csv",
+      "status": "ok",
+      "metadata": {
+        "raw": "GainX 400_M5",
+        "family": "GainX",
+        "param": 400,
+        "timeframe": "M5",
+        "is_max": false
+      },
+      "rows": 100000,
+      "date_start": "2025-10-18 20:20:00",
+      "date_end": "2026-10-01 14:20:00",
+      "close_mean": 104054.16130010001,
+      "close_std": 3089.187734566562,
+      "direction_bias": 0.42887575384800025,
+      "jumps": {
+        "count": 1429,
+        "interval_mean": 70.00070028011204,
+        "interval_median": 48.0,
+        "interval_std": 68.64293292397963,
+        "magnitude_mean": 77.96899333333333,
+        "magnitude_p95": 105.55099999998929,
+        "thresh_used": 67.87030000000972,
+        "percentile_used": 98.5
+      }
+    },
+    {
+      "file": "OHLC_GainX 600_M1.csv",
+      "status": "ok",
+      "metadata": {
+        "raw": "GainX 600_M1",
+        "family": "GainX",
+        "param": 600,
+        "timeframe": "M1",
+        "is_max": false
+      },
+      "rows": 100000,
+      "date_start": "2026-07-19 19:45:00",
+      "date_end": "2026-10-01 14:28:00",
+      "close_mean": 110855.29372470001,
+      "close_std": 1434.8529337615776,
+      "direction_bias": 0.0960109601096011,
+      "jumps": {
+        "count": 1437,
+        "interval_mean": 69.56545961002786,
+        "interval_median": 48.5,
+        "interval_std": 67.69032204330514,
+        "magnitude_mean": 51.14241333333331,
+        "magnitude_p95": 73.28949999999894,
+        "thresh_used": 43.36090000000051,
+        "percentile_used": 98.5
+      }
+    },
+    {
+      "file": "OHLC_GainX 600_M15.csv",
+      "status": "ok",
+      "metadata": {
+        "raw": "GainX 600_M15",
+        "family": "GainX",
+        "param": 600,
+        "timeframe": "M15",
+        "is_max": false
+      },
+      "rows": 78897,
+      "date_start": "2024-07-01 00:00:00",
+      "date_end": "2026-10-01 14:15:00",
+      "close_mean": 105010.5578741904,
+      "close_std": 4022.397316132326,
+      "direction_bias": 0.4366245388974102,
+      "jumps": {
+        "count": 1130,
+        "interval_mean": 69.84056687333924,
+        "interval_median": 47.0,
+        "interval_std": 65.98427827642688,
+        "magnitude_mean": 128.1034712837837,
+        "magnitude_p95": 169.64099999999453,
+        "thresh_used": 110.4307499999926,
+        "percentile_used": 98.5
+      }
+    },
+    {
+      "file": "OHLC_GainX 600_M5.csv",
+      "status": "ok",
+      "metadata": {
+        "raw": "GainX 600_M5",
+        "family": "GainX",
+        "param": 600,
+        "timeframe": "M5",
+        "is_max": false
+      },
+      "rows": 100000,
+      "date_start": "2025-10-18 20:25:00",
+      "date_end": "2026-10-01 14:25:00",
+      "close_mean": 108583.54544049999,
+      "close_std": 2920.797157871649,
+      "direction_bias": 0.3947539475394754,
+      "jumps": {
+        "count": 1441,
+        "interval_mean": 69.42152777777778,
+        "interval_median": 49.5,
+        "interval_std": 67.25213303432014,
+        "magnitude_mean": 85.20031333333334,
+        "magnitude_p95": 118.166500000003,
+        "thresh_used": 83.25029999999983,
+        "percentile_used": 98.5
+      }
+    },
+    {
+      "file": "OHLC_GainX 800_M1.csv",
+      "status": "ok",
+      "metadata": {
+        "raw": "GainX 800_M1",
+        "family": "GainX",
+        "param": 800,
+        "timeframe": "M1",
+        "is_max": false
+      },
+      "rows": 100000,
+      "date_start": "2026-07-15 22:20:00",
+      "date_end": "2026-09-23 10:48:00",
+      "close_mean": 97218.5290572,
+      "close_std": 693.9124338477883,
+      "direction_bias": 0.07273072730727308,
+      "jumps": {
+        "count": 1435,
+        "interval_mean": 69.63528591352859,
+        "interval_median": 48.0,
+        "interval_std": 66.54271734676722,
+        "magnitude_mean": 37.86852666666665,
+        "magnitude_p95": 54.26849999999975,
+        "thresh_used": 31.779999999999273,
+        "percentile_used": 98.5
+      }
+    },
+    {
+      "file": "OHLC_GainX 800_M15.csv",
+      "status": "ok",
+      "metadata": {
+        "raw": "GainX 800_M15",
+        "family": "GainX",
+        "param": 800,
+        "timeframe": "M15",
+        "is_max": false
+      },
+      "rows": 96348,
+      "date_start": "2024-01-01 00:00:00",
+      "date_end": "2026-10-01 14:15:00",
+      "close_mean": 94794.88414808818,
+      "close_std": 2536.5560789797323,
+      "direction_bias": 0.4263499906575041,
+      "jumps": {
+        "count": 1387,
+        "interval_mean": 69.42424242424242,
+        "interval_median": 48.0,
+        "interval_std": 69.15937501571719,
+        "magnitude_mean": 91.88961937716245,
+        "magnitude_p95": 124.61600000000617,
+        "thresh_used": 79.31999999999243,
+        "percentile_used": 98.5
+      }
+    },
+    {
+      "file": "OHLC_GainX 800_M5.csv",
+      "status": "ok",
+      "metadata": {
+        "raw": "GainX 800_M5",
+        "family": "GainX",
+        "param": 800,
+        "timeframe": "M5",
+        "is_max": false
+      },
+      "rows": 100000,
+      "date_start": "2025-10-18 20:25:00",
+      "date_end": "2026-10-01 14:25:00",
+      "close_mean": 93518.72620419998,
+      "close_std": 2120.970560535238,
+      "direction_bias": 0.3143231432314323,
+      "jumps": {
+        "count": 1437,
+        "interval_mean": 69.53203342618384,
+        "interval_median": 49.0,
+        "interval_std": 66.44490841353044,
+        "magnitude_mean": 61.8989666666668,
+        "magnitude_p95": 86.23999999999577,
+        "thresh_used": 58.400600000008396,
+        "percentile_used": 98.5
+      }
+    },
+    {
+      "file": "OHLC_GainX 999_M1.csv",
+      "status": "ok",
+      "metadata": {
+        "raw": "GainX 999_M1",
+        "family": "GainX",
+        "param": 999,
+        "timeframe": "M1",
+        "is_max": false
+      },
+      "rows": 100000,
+      "date_start": "2026-07-19 19:45:00",
+      "date_end": "2026-10-01 14:21:00",
+      "close_mean": 79990.68417,
+      "close_std": 1455.6943277270586,
+      "direction_bias": 0.05978059780597806,
+      "jumps": {
+        "count": 1432,
+        "interval_mean": 69.83088749126485,
+        "interval_median": 51.0,
+        "interval_std": 63.70060712308538,
+        "magnitude_mean": 59.42559333333346,
+        "magnitude_p95": 82.16199999999951,
+        "thresh_used": 49.530899999998766,
+        "percentile_used": 98.5
+      }
+    },
+    {
+      "file": "OHLC_GainX 999_M15.csv",
+      "status": "ok",
+      "metadata": {
+        "raw": "GainX 999_M15",
+        "family": "GainX",
+        "param": 999,
+        "timeframe": "M15",
+        "is_max": false
+      },
+      "rows": 78897,
+      "date_start": "2024-07-01 00:00:00",
+      "date_end": "2026-10-01 14:15:00",
+      "close_mean": 92529.64053778978,
+      "close_std": 6125.726570002706,
+      "direction_bias": 0.4271336400856878,
+      "jumps": {
+        "count": 1124,
+        "interval_mean": 70.04007123775601,
+        "interval_median": 52.0,
+        "interval_std": 63.776024470285556,
+        "magnitude_mean": 138.47972972972977,
+        "magnitude_p95": 185.98699999999226,
+        "thresh_used": 119.71000000001477,
+        "percentile_used": 98.5
+      }
+    },
+    {
+      "file": "OHLC_GainX 999_M5.csv",
+      "status": "ok",
+      "metadata": {
+        "raw": "GainX 999_M5",
+        "family": "GainX",
+        "param": 999,
+        "timeframe": "M5",
+        "is_max": false
+      },
+      "rows": 100000,
+      "date_start": "2025-10-18 20:20:00",
+      "date_end": "2026-10-01 14:20:00",
+      "close_mean": 86966.07022810001,
+      "close_std": 5528.090544491594,
+      "direction_bias": 0.25880258802588024,
+      "jumps": {
+        "count": 1427,
+        "interval_mean": 70.04978962131837,
+        "interval_median": 49.0,
+        "interval_std": 65.07154043920472,
+        "magnitude_mean": 94.43865910607059,
+        "magnitude_p95": 131.9080000000045,
+        "thresh_used": 86.52999999999884,
+        "percentile_used": 98.5
+      }
+    },
+    {
+      "file": "OHLC_MAX GainX 1000_M1.csv",
+      "status": "ok",
+      "metadata": {
+        "raw": "MAX GainX 1000_M1",
+        "family": "GainX",
+        "param": 1000,
+        "timeframe": "M1",
+        "is_max": true
+      },
+      "rows": 100000,
+      "date_start": "2026-07-24 03:47:00",
+      "date_end": "2026-10-01 14:41:00",
+      "close_mean": 70011.45513652,
+      "close_std": 5914.777872484156,
+      "direction_bias": 0.12024120241202411,
+      "jumps": {
+        "count": 1498,
+        "interval_mean": 66.65397461589846,
+        "interval_median": 48.0,
+        "interval_std": 63.56632647576812,
+        "magnitude_mean": 300.85088399999984,
+        "magnitude_p95": 413.05675000000264,
+        "thresh_used": 255.41826999997616,
+        "percentile_used": 98.5
+      }
+    },
+    {
+      "file": "OHLC_MAX GainX 1000_M15.csv",
+      "status": "ok",
+      "metadata": {
+        "raw": "MAX GainX 1000_M15",
+        "family": "GainX",
+        "param": 1000,
+        "timeframe": "M15",
+        "is_max": true
+      },
+      "rows": 26267,
+      "date_start": "2026-01-01 00:00:00",
+      "date_end": "2026-10-01 14:30:00",
+      "close_mean": 77862.0228136445,
+      "close_std": 12656.701192607772,
+      "direction_bias": 0.5254701895987208,
+      "jumps": {
+        "count": 18,
+        "interval_mean": 1283.1176470588234,
+        "interval_median": 427.0,
+        "interval_std": 2339.1461710822136,
+        "magnitude_mean": 958.7030000000005,
+        "magnitude_p95": 1109.8500500000046,
+        "thresh_used": 830.9028500000087,
+        "percentile_used": 99.0
+      }
+    },
+    {
+      "file": "OHLC_MAX GainX 1000_M5.csv",
+      "status": "ok",
+      "metadata": {
+        "raw": "MAX GainX 1000_M5",
+        "family": "GainX",
+        "param": 1000,
+        "timeframe": "M5",
+        "is_max": true
+      },
+      "rows": 78801,
+      "date_start": "2026-01-01 00:00:00",
+      "date_end": "2026-10-01 14:40:00",
+      "close_mean": 77862.72011539195,
+      "close_std": 12656.45229446845,
+      "direction_bias": 0.4907994923857868,
+      "jumps": {
+        "count": 926,
+        "interval_mean": 84.4854054054054,
+        "interval_median": 39.0,
+        "interval_std": 137.5569191397293,
+        "magnitude_mean": 460.1560154798762,
+        "magnitude_p95": 618.7358000000007,
+        "thresh_used": 403.919615000003,
+        "percentile_used": 98.5
+      }
+    },
+    {
+      "file": "OHLC_MAX GainX 2000_M1.csv",
+      "status": "ok",
+      "metadata": {
+        "raw": "MAX GainX 2000_M1",
+        "family": "GainX",
+        "param": 2000,
+        "timeframe": "M1",
+        "is_max": true
+      },
+      "rows": 100000,
+      "date_start": "2026-07-24 03:47:00",
+      "date_end": "2026-10-01 14:41:00",
+      "close_mean": 89290.79598462,
+      "close_std": 21475.32047135048,
+      "direction_bias": 0.07322073220732207,
+      "jumps": {
+        "count": 1497,
+        "interval_mean": 66.75,
+        "interval_median": 40.0,
+        "interval_std": 77.47080914804928,
+        "magnitude_mean": 921.8152653333332,
+        "magnitude_p95": 1425.1842999999897,
+        "thresh_used": 703.7200799999976,
+        "percentile_used": 98.5
+      }
+    },
+    {
+      "file": "OHLC_MAX GainX 2000_M15.csv",
+      "status": "ok",
+      "metadata": {
+        "raw": "MAX GainX 2000_M15",
+        "family": "GainX",
+        "param": 2000,
+        "timeframe": "M15",
+        "is_max": true
+      },
+      "rows": 26267,
+      "date_start": "2026-01-01 00:00:00",
+      "date_end": "2026-10-01 14:30:00",
+      "close_mean": 99879.2143307953,
+      "close_std": 22341.760035625968,
+      "direction_bias": 0.5502550826163101,
+      "jumps": {
+        "count": 51,
+        "interval_mean": 393.3,
+        "interval_median": 100.5,
+        "interval_std": 987.8010983998753,
+        "magnitude_mean": 2386.206666666667,
+        "magnitude_p95": 3033.9755000000005,
+        "thresh_used": 2027.6306500000003,
+        "percentile_used": 99.0
+      }
+    },
+    {
+      "file": "OHLC_MAX GainX 2000_M5.csv",
+      "status": "ok",
+      "metadata": {
+        "raw": "MAX GainX 2000_M5",
+        "family": "GainX",
+        "param": 2000,
+        "timeframe": "M5",
+        "is_max": true
+      },
+      "rows": 78801,
+      "date_start": "2026-01-01 00:00:00",
+      "date_end": "2026-10-01 14:40:00",
+      "close_mean": 99880.00102219514,
+      "close_std": 22342.813661347427,
+      "direction_bias": 0.3385152284263959,
+      "jumps": {
+        "count": 1122,
+        "interval_mean": 70.24620874219447,
+        "interval_median": 29.0,
+        "interval_std": 144.82481972683115,
+        "magnitude_mean": 1315.1566895958726,
+        "magnitude_p95": 1836.3380000000002,
+        "thresh_used": 1184.6400600000295,
+        "percentile_used": 98.5
+      }
+    },
+    {
+      "file": "OHLC_MAX PainX 1000_M1.csv",
+      "status": "ok",
+      "metadata": {
+        "raw": "MAX PainX 1000_M1",
+        "family": "PainX",
+        "param": 1000,
+        "timeframe": "M1",
+        "is_max": true
+      },
+      "rows": 100000,
+      "date_start": "2026-07-24 03:47:00",
+      "date_end": "2026-10-01 14:41:00",
+      "close_mean": 116463.56824493001,
+      "close_std": 7143.176689121141,
+      "direction_bias": 0.8800388003880039,
+      "jumps": {
+        "count": 1496,
+        "interval_mean": 66.65150501672241,
+        "interval_median": 47.0,
+        "interval_std": 59.7932414952071,
+        "magnitude_mean": 486.3625959999999,
+        "magnitude_p95": 664.9811000000037,
+        "thresh_used": 415.2672900000029,
+        "percentile_used": 98.5
+      }
+    },
+    {
+      "file": "OHLC_MAX PainX 1000_M15.csv",
+      "status": "ok",
+      "metadata": {
+        "raw": "MAX PainX 1000_M15",
+        "family": "PainX",
+        "param": 1000,
+        "timeframe": "M15",
+        "is_max": true
+      },
+      "rows": 26267,
+      "date_start": "2026-01-01 00:00:00",
+      "date_end": "2026-10-01 14:30:00",
+      "close_mean": 105371.36475505387,
+      "close_std": 17718.603881804127,
+      "direction_bias": 0.47814665346836216,
+      "jumps": {
+        "count": 23,
+        "interval_mean": 1100.2727272727273,
+        "interval_median": 629.5,
+        "interval_std": 1661.03730410242,
+        "magnitude_mean": 1226.2096086956526,
+        "magnitude_p95": 1579.1688000000008,
+        "thresh_used": 1102.2323499999966,
+        "percentile_used": 99.0
+      }
+    },
+    {
+      "file": "OHLC_MAX PainX 1000_M5.csv",
+      "status": "ok",
+      "metadata": {
+        "raw": "MAX PainX 1000_M5",
+        "family": "PainX",
+        "param": 1000,
+        "timeframe": "M5",
+        "is_max": true
+      },
+      "rows": 78801,
+      "date_start": "2026-01-01 00:00:00",
+      "date_end": "2026-10-01 14:40:00",
+      "close_mean": 105371.72663952234,
+      "close_std": 17718.920322916794,
+      "direction_bias": 0.5112944162436548,
+      "jumps": {
+        "count": 996,
+        "interval_mean": 79.04422110552764,
+        "interval_median": 43.0,
+        "interval_std": 191.52916005146963,
+        "magnitude_mean": 600.9706756496633,
+        "magnitude_p95": 790.5635000000038,
+        "thresh_used": 541.7556500000065,
+        "percentile_used": 98.5
+      }
+    },
+    {
+      "file": "OHLC_MAX PainX 2000_M1.csv",
+      "status": "ok",
+      "metadata": {
+        "raw": "MAX PainX 2000_M1",
+        "family": "PainX",
+        "param": 2000,
+        "timeframe": "M1",
+        "is_max": true
+      },
+      "rows": 100000,
+      "date_start": "2026-07-24 03:47:00",
+      "date_end": "2026-10-01 14:41:00",
+      "close_mean": 127301.08883337,
+      "close_std": 13872.421765674892,
+      "direction_bias": 0.9256692566925669,
+      "jumps": {
+        "count": 1499,
+        "interval_mean": 66.63951935914552,
+        "interval_median": 46.0,
+        "interval_std": 63.69278809496178,
+        "magnitude_mean": 1238.4127566666666,
+        "magnitude_p95": 1791.413800000007,
+        "thresh_used": 983.3158400000082,
+        "percentile_used": 98.5
+      }
+    },
+    {
+      "file": "OHLC_MAX PainX 2000_M15.csv",
+      "status": "ok",
+      "metadata": {
+        "raw": "MAX PainX 2000_M15",
+        "family": "PainX",
+        "param": 2000,
+        "timeframe": "M15",
+        "is_max": true
+      },
+      "rows": 26267,
+      "date_start": "2026-01-01 00:00:00",
+      "date_end": "2026-10-01 14:30:00",
+      "close_mean": 161849.8598625652,
+      "close_std": 82993.3808175231,
+      "direction_bias": 0.4466230107363131,
+      "jumps": {
+        "count": 81,
+        "interval_mean": 33.1375,
+        "interval_median": 19.5,
+        "interval_std": 36.242841965690275,
+        "magnitude_mean": 5317.958102272723,
+        "magnitude_p95": 6751.946399999987,
+        "thresh_used": 4355.4962499999965,
+        "percentile_used": 99.0
+      }
+    },
+    {
+      "file": "OHLC_MAX PainX 2000_M5.csv",
+      "status": "ok",
+      "metadata": {
+        "raw": "MAX PainX 2000_M5",
+        "family": "PainX",
+        "param": 2000,
+        "timeframe": "M5",
+        "is_max": true
+      },
+      "rows": 78801,
+      "date_start": "2026-01-01 00:00:00",
+      "date_end": "2026-10-01 14:40:00",
+      "close_mean": 161851.86579038337,
+      "close_std": 83001.10425203652,
+      "direction_bias": 0.6621192893401016,
+      "jumps": {
+        "count": 874,
+        "interval_mean": 58.832760595647194,
+        "interval_median": 12.0,
+        "interval_std": 272.3280978500629,
+        "magnitude_mean": 2899.0528101145037,
+        "magnitude_p95": 4370.206249999999,
+        "thresh_used": 2261.2110500000135,
+        "percentile_used": 98.5
+      }
+    },
+    {
+      "file": "OHLC_PainX 1200_M1.csv",
+      "status": "ok",
+      "metadata": {
+        "raw": "PainX 1200_M1",
+        "family": "PainX",
+        "param": 1200,
+        "timeframe": "M1",
+        "is_max": false
+      },
+      "rows": 100000,
+      "date_start": "2026-07-24 02:10:00",
+      "date_end": "2026-10-01 14:38:00",
+      "close_mean": 92838.82883520001,
+      "close_std": 748.521008912002,
+      "direction_bias": 0.950359503595036,
+      "jumps": {
+        "count": 1419,
+        "interval_mean": 70.47813822284908,
+        "interval_median": 51.0,
+        "interval_std": 64.40655547435496,
+        "magnitude_mean": 34.68120000000003,
+        "magnitude_p95": 48.361000000000786,
+        "thresh_used": 28.220300000000996,
+        "percentile_used": 98.5
+      }
+    },
+    {
+      "file": "OHLC_PainX 1200_M15.csv",
+      "status": "ok",
+      "metadata": {
+        "raw": "PainX 1200_M15",
+        "family": "PainX",
+        "param": 1200,
+        "timeframe": "M15",
+        "is_max": false
+      },
+      "rows": 96349,
+      "date_start": "2024-01-01 00:00:00",
+      "date_end": "2026-10-01 14:30:00",
+      "close_mean": 95268.90541967221,
+      "close_std": 1435.5135750590966,
+      "direction_bias": 0.5705432311509275,
+      "jumps": {
+        "count": 1386,
+        "interval_mean": 69.50469314079422,
+        "interval_median": 49.0,
+        "interval_std": 68.67751364530828,
+        "magnitude_mean": 79.19658367911492,
+        "magnitude_p95": 107.24500000000262,
+        "thresh_used": 68.07794999999123,
+        "percentile_used": 98.5
+      }
+    },
+    {
+      "file": "OHLC_PainX 1200_M5.csv",
+      "status": "ok",
+      "metadata": {
+        "raw": "PainX 1200_M5",
+        "family": "PainX",
+        "param": 1200,
+        "timeframe": "M5",
+        "is_max": false
+      },
+      "rows": 100000,
+      "date_start": "2025-10-18 20:30:00",
+      "date_end": "2026-10-01 14:35:00",
+      "close_mean": 94280.509498,
+      "close_std": 1219.0188761362385,
+      "direction_bias": 0.7776477764777647,
+      "jumps": {
+        "count": 1445,
+        "interval_mean": 69.19806094182826,
+        "interval_median": 49.0,
+        "interval_std": 63.16874552935588,
+        "magnitude_mean": 53.14216666666686,
+        "magnitude_p95": 73.99050000000497,
+        "thresh_used": 47.51029999999503,
+        "percentile_used": 98.5
+      }
+    },
+    {
+      "file": "OHLC_PainX 400_M1.csv",
+      "status": "ok",
+      "metadata": {
+        "raw": "PainX 400_M1",
+        "family": "PainX",
+        "param": 400,
+        "timeframe": "M1",
+        "is_max": false
+      },
+      "rows": 100000,
+      "date_start": "2026-07-24 02:07:00",
+      "date_end": "2026-10-01 14:35:00",
+      "close_mean": 91172.466764,
+      "close_std": 1218.296002397553,
+      "direction_bias": 0.8600186001860018,
+      "jumps": {
+        "count": 1438,
+        "interval_mean": 69.39248434237996,
+        "interval_median": 51.0,
+        "interval_std": 63.127593004093974,
+        "magnitude_mean": 44.971373333333325,
+        "magnitude_p95": 65.16000000001,
+        "thresh_used": 38.73029999999619,
+        "percentile_used": 98.5
+      }
+    },
+    {
+      "file": "OHLC_PainX 400_M15.csv",
+      "status": "ok",
+      "metadata": {
+        "raw": "PainX 400_M15",
+        "family": "PainX",
+        "param": 400,
+        "timeframe": "M15",
+        "is_max": false
+      },
+      "rows": 96349,
+      "date_start": "2024-01-01 00:00:00",
+      "date_end": "2026-10-01 14:30:00",
+      "close_mean": 92545.93791476818,
+      "close_std": 2139.047634640984,
+      "direction_bias": 0.5507333630899862,
+      "jumps": {
+        "count": 1384,
+        "interval_mean": 69.61605206073753,
+        "interval_median": 51.0,
+        "interval_std": 65.24039269117789,
+        "magnitude_mean": 121.23013139695722,
+        "magnitude_p95": 161.71750000000247,
+        "thresh_used": 104.72180000000874,
+        "percentile_used": 98.5
+      }
+    },
+    {
+      "file": "OHLC_PainX 400_M5.csv",
+      "status": "ok",
+      "metadata": {
+        "raw": "PainX 400_M5",
+        "family": "PainX",
+        "param": 400,
+        "timeframe": "M5",
+        "is_max": false
+      },
+      "rows": 100000,
+      "date_start": "2025-10-18 20:30:00",
+      "date_end": "2026-10-01 14:35:00",
+      "close_mean": 91592.9642832,
+      "close_std": 1741.4228637455087,
+      "direction_bias": 0.5715628813186373,
+      "jumps": {
+        "count": 1449,
+        "interval_mean": 68.93646408839778,
+        "interval_median": 49.0,
+        "interval_std": 64.62455400049213,
+        "magnitude_mean": 78.56880666666667,
+        "magnitude_p95": 107.96600000000616,
+        "thresh_used": 68.09029999999633,
+        "percentile_used": 98.5
+      }
+    },
+    {
+      "file": "OHLC_PainX 600_M1.csv",
+      "status": "ok",
+      "metadata": {
+        "raw": "PainX 600_M1",
+        "family": "PainX",
+        "param": 600,
+        "timeframe": "M1",
+        "is_max": false
+      },
+      "rows": 100000,
+      "date_start": "2026-07-24 01:56:00",
+      "date_end": "2026-10-01 14:24:00",
+      "close_mean": 102577.68832189999,
+      "close_std": 934.9464376325004,
+      "direction_bias": 0.905089050890509,
+      "jumps": {
+        "count": 1428,
+        "interval_mean": 70.01331464611073,
+        "interval_median": 48.0,
+        "interval_std": 66.19861785280256,
+        "magnitude_mean": 49.82427333333348,
+        "magnitude_p95": 72.24100000000544,
+        "thresh_used": 42.61060000000025,
+        "percentile_used": 98.5
+      }
+    },
+    {
+      "file": "OHLC_PainX 600_M15.csv",
+      "status": "ok",
+      "metadata": {
+        "raw": "PainX 600_M15",
+        "family": "PainX",
+        "param": 600,
+        "timeframe": "M15",
+        "is_max": false
+      },
+      "rows": 78897,
+      "date_start": "2024-07-01 00:00:00",
+      "date_end": "2026-10-01 14:15:00",
+      "close_mean": 105033.36223620671,
+      "close_std": 2377.614205297733,
+      "direction_bias": 0.5687900107751791,
+      "jumps": {
+        "count": 1137,
+        "interval_mean": 69.41285211267606,
+        "interval_median": 50.0,
+        "interval_std": 64.57808198492248,
+        "magnitude_mean": 126.45758445945934,
+        "magnitude_p95": 168.4969999999994,
+        "thresh_used": 110.46574999998882,
+        "percentile_used": 98.5
+      }
+    },
+    {
+      "file": "OHLC_PainX 600_M5.csv",
+      "status": "ok",
+      "metadata": {
+        "raw": "PainX 600_M5",
+        "family": "PainX",
+        "param": 600,
+        "timeframe": "M5",
+        "is_max": false
+      },
+      "rows": 100000,
+      "date_start": "2025-10-18 20:15:00",
+      "date_end": "2026-10-01 14:20:00",
+      "close_mean": 104841.3935345,
+      "close_std": 1879.641449049431,
+      "direction_bias": 0.6059721194423888,
+      "jumps": {
+        "count": 1434,
+        "interval_mean": 69.41730635031402,
+        "interval_median": 50.0,
+        "interval_std": 65.36653032990897,
+        "magnitude_mean": 84.38588666666644,
+        "magnitude_p95": 117.41849999999393,
+        "thresh_used": 82.3312000000015,
+        "percentile_used": 98.5
+      }
+    },
+    {
+      "file": "OHLC_PainX 800_M1.csv",
+      "status": "ok",
+      "metadata": {
+        "raw": "PainX 800_M1",
+        "family": "PainX",
+        "param": 800,
+        "timeframe": "M1",
+        "is_max": false
+      },
+      "rows": 100000,
+      "date_start": "2026-07-24 02:08:00",
+      "date_end": "2026-10-01 14:36:00",
+      "close_mean": 117646.0433313,
+      "close_std": 403.57313242929763,
+      "direction_bias": 0.9275092750927509,
+      "jumps": {
+        "count": 1438,
+        "interval_mean": 69.41405706332637,
+        "interval_median": 49.0,
+        "interval_std": 67.15520011072742,
+        "magnitude_mean": 37.2603933333332,
+        "magnitude_p95": 52.235999999995684,
+        "thresh_used": 31.520600000003736,
+        "percentile_used": 98.5
+      }
+    },
+    {
+      "file": "OHLC_PainX 800_M15.csv",
+      "status": "ok",
+      "metadata": {
+        "raw": "PainX 800_M15",
+        "family": "PainX",
+        "param": 800,
+        "timeframe": "M15",
+        "is_max": false
+      },
+      "rows": 96349,
+      "date_start": "2024-01-01 00:00:00",
+      "date_end": "2026-10-01 14:30:00",
+      "close_mean": 108986.52834103105,
+      "close_std": 6197.488127228288,
+      "direction_bias": 0.5748066642445633,
+      "jumps": {
+        "count": 1380,
+        "interval_mean": 69.76939811457578,
+        "interval_median": 50.0,
+        "interval_std": 63.169929030515796,
+        "magnitude_mean": 91.80736514522786,
+        "magnitude_p95": 125.89249999999811,
+        "thresh_used": 78.96589999998872,
+        "percentile_used": 98.5
+      }
+    },
+    {
+      "file": "OHLC_PainX 800_M5.csv",
+      "status": "ok",
+      "metadata": {
+        "raw": "PainX 800_M5",
+        "family": "PainX",
+        "param": 800,
+        "timeframe": "M5",
+        "is_max": false
+      },
+      "rows": 100000,
+      "date_start": "2025-10-18 20:35:00",
+      "date_end": "2026-10-01 14:35:00",
+      "close_mean": 116544.3093325,
+      "close_std": 2389.835362213754,
+      "direction_bias": 0.6880168801688017,
+      "jumps": {
+        "count": 1440,
+        "interval_mean": 69.44544822793607,
+        "interval_median": 52.0,
+        "interval_std": 62.97842305469229,
+        "magnitude_mean": 61.259999999999735,
+        "magnitude_p95": 87.81499999999795,
+        "thresh_used": 57.93030000000696,
+        "percentile_used": 98.5
+      }
+    },
+    {
+      "file": "OHLC_PlusX 1_M1.csv",
+      "status": "ok",
+      "metadata": {
+        "raw": "PlusX 1_M1",
+        "family": "PlusX",
+        "param": 1,
+        "timeframe": "M1",
+        "is_max": false
+      },
+      "rows": 100000,
+      "date_start": "2026-07-24 02:04:00",
+      "date_end": "2026-10-01 14:32:00",
+      "close_mean": 88355.05687,
+      "close_std": 1471.0742886053724,
+      "direction_bias": 0.4971097664940844,
+      "step_sequence": {
+        "kind": "growing",
+        "median_abs_2nd": 12.0,
+        "cv_2nd": 1.4199818477253088,
+        "median_ratio": 1.25,
+        "is_arithmetic": false,
+        "is_fibonacci": false
+      }
+    },
+    {
+      "file": "OHLC_PlusX 1_M15.csv",
+      "status": "ok",
+      "metadata": {
+        "raw": "PlusX 1_M15",
+        "family": "PlusX",
+        "param": 1,
+        "timeframe": "M15",
+        "is_max": false
+      },
+      "rows": 46792,
+      "date_start": "2025-06-01 00:00:00",
+      "date_end": "2026-10-01 14:30:00",
+      "close_mean": 93359.97659856385,
+      "close_std": 4638.957805923998,
+      "direction_bias": 0.49909416382694216,
+      "step_sequence": {
+        "kind": "growing",
+        "median_abs_2nd": 44.0,
+        "cv_2nd": 1.4880002784016582,
+        "median_ratio": 1.255813953488372,
+        "is_arithmetic": false,
+        "is_fibonacci": false
+      }
+    },
+    {
+      "file": "OHLC_PlusX 1_M5.csv",
+      "status": "ok",
+      "metadata": {
+        "raw": "PlusX 1_M5",
+        "family": "PlusX",
+        "param": 1,
+        "timeframe": "M5",
+        "is_max": false
+      },
+      "rows": 100000,
+      "date_start": "2025-10-18 22:05:00",
+      "date_end": "2026-10-01 14:30:00",
+      "close_mean": 92992.38149,
+      "close_std": 5171.417100299528,
+      "direction_bias": 0.49923369703121034,
+      "step_sequence": {
+        "kind": "growing",
+        "median_abs_2nd": 26.0,
+        "cv_2nd": 1.46439759382756,
+        "median_ratio": 1.25,
+        "is_arithmetic": false,
+        "is_fibonacci": false
+      }
+    },
+    {
+      "file": "OHLC_SFX Vol 20_M1.csv",
+      "status": "ok",
+      "metadata": {
+        "raw": "SFX Vol 20_M1",
+        "family": "SFX Vol",
+        "param": 20,
+        "timeframe": "M1",
+        "is_max": false
+      },
+      "rows": 100000,
+      "date_start": "2026-07-24 01:47:00",
+      "date_end": "2026-10-01 14:15:00",
+      "close_mean": 40563.4244882,
+      "close_std": 2096.595406683133,
+      "direction_bias": 0.49817934456404306,
+      "news_cycle": {
+        "peaks_raw": 378,
+        "bursts": 203,
+        "period_bars_mean": -267.45544554455444,
+        "period_bars_median": 39.5,
+        "period_minutes_mean": -267.45544554455444,
+        "period_minutes_median": 39.5,
+        "period_std_minutes": 5610.235108334336,
+        "matches_spec_30min": true
+      },
+      "jumps_up": {
+        "count": 724,
+        "interval_mean": 138.1230982019364,
+        "interval_median": 102.0,
+        "interval_std": 129.02615367556245,
+        "magnitude_mean": 101.24305107526882,
+        "magnitude_p95": 131.5939999999977,
+        "thresh_used": 75.63179999999724,
+        "percentile_used": 98.5
+      },
+      "jumps_down": {
+        "count": 742,
+        "interval_mean": 134.834008097166,
+        "interval_median": 91.0,
+        "interval_std": 137.15005810640778,
+        "magnitude_mean": 101.0430687830687,
+        "magnitude_p95": 131.46749999999702,
+        "thresh_used": 75.63179999999724,
+        "percentile_used": 98.5
+      }
+    },
+    {
+      "file": "OHLC_SFX Vol 20_M15.csv",
+      "status": "ok",
+      "metadata": {
+        "raw": "SFX Vol 20_M15",
+        "family": "SFX Vol",
+        "param": 20,
+        "timeframe": "M15",
+        "is_max": false
+      },
+      "rows": 96361,
+      "date_start": "2024-01-01 00:00:00",
+      "date_end": "2026-10-01 14:15:00",
+      "close_mean": 68062.57049750417,
+      "close_std": 17520.024121592593,
+      "direction_bias": 0.4984951950019718,
+      "news_cycle": {
+        "peaks_raw": 769,
+        "bursts": 769,
+        "period_bars_mean": -48.186197916666664,
+        "period_bars_median": 6.0,
+        "period_minutes_mean": -722.79296875,
+        "period_minutes_median": 90.0,
+        "period_std_minutes": 22886.914932106552,
+        "matches_spec_30min": false
+      },
+      "jumps_up": {
+        "count": 685,
+        "interval_mean": 128.12134502923976,
+        "interval_median": 48.5,
+        "interval_std": 304.04934995031385,
+        "magnitude_mean": 419.6384305555552,
+        "magnitude_p95": 572.5304999999912,
+        "thresh_used": 343.77304999999893,
+        "percentile_used": 98.5
+      },
+      "jumps_down": {
+        "count": 681,
+        "interval_mean": 133.12941176470588,
+        "interval_median": 50.0,
+        "interval_std": 374.24261675251745,
+        "magnitude_mean": 426.3922314049587,
+        "magnitude_p95": 602.2700000000077,
+        "thresh_used": 343.77304999999893,
+        "percentile_used": 98.5
+      }
+    },
+    {
+      "file": "OHLC_SFX Vol 20_M5.csv",
+      "status": "ok",
+      "metadata": {
+        "raw": "SFX Vol 20_M5",
+        "family": "SFX Vol",
+        "param": 20,
+        "timeframe": "M5",
+        "is_max": false
+      },
+      "rows": 100000,
+      "date_start": "2025-10-18 20:00:00",
+      "date_end": "2026-10-01 14:15:00",
+      "close_mean": 48834.352547799994,
+      "close_std": 4874.172060934619,
+      "direction_bias": 0.49764962393983037,
+      "news_cycle": {
+        "peaks_raw": 843,
+        "bursts": 573,
+        "period_bars_mean": -109.87762237762237,
+        "period_bars_median": 8.0,
+        "period_minutes_mean": -549.3881118881119,
+        "period_minutes_median": 40.0,
+        "period_std_minutes": 21176.878743853795,
+        "matches_spec_30min": true
+      },
+      "jumps_up": {
+        "count": 728,
+        "interval_mean": 136.92159559834937,
+        "interval_median": 90.0,
+        "interval_std": 180.13630988464567,
+        "magnitude_mean": 183.45506040268464,
+        "magnitude_p95": 253.8899999999994,
+        "thresh_used": 154.0415000000007,
+        "percentile_used": 98.5
+      },
+      "jumps_down": {
+        "count": 731,
+        "interval_mean": 136.08767123287672,
+        "interval_median": 83.0,
+        "interval_std": 173.5689211695075,
+        "magnitude_mean": 182.5926622516554,
+        "magnitude_p95": 254.14199999999906,
+        "thresh_used": 154.0415000000007,
+        "percentile_used": 98.5
+      }
+    },
+    {
+      "file": "OHLC_SFX Vol 40_M1.csv",
+      "status": "ok",
+      "metadata": {
+        "raw": "SFX Vol 40_M1",
+        "family": "SFX Vol",
+        "param": 40,
+        "timeframe": "M1",
+        "is_max": false
+      },
+      "rows": 100000,
+      "date_start": "2026-07-24 01:48:00",
+      "date_end": "2026-10-01 14:16:00",
+      "close_mean": 96517.9844959,
+      "close_std": 7423.988432455601,
+      "direction_bias": 0.5005200520052006,
+      "news_cycle": {
+        "peaks_raw": 362,
+        "bursts": 186,
+        "period_bars_mean": 260.6756756756757,
+        "period_bars_median": 97.0,
+        "period_minutes_mean": 260.6756756756757,
+        "period_minutes_median": 97.0,
+        "period_std_minutes": 4187.776489647718,
+        "matches_spec_30min": false
+      },
+      "jumps_up": {
+        "count": 752,
+        "interval_mean": 132.5219707057257,
+        "interval_median": 93.0,
+        "interval_std": 131.47800283572752,
+        "magnitude_mean": 477.2044052287579,
+        "magnitude_p95": 633.8600000000034,
+        "thresh_used": 350.62749999999505,
+        "percentile_used": 98.5
+      },
+      "jumps_down": {
+        "count": 718,
+        "interval_mean": 139.33612273361229,
+        "interval_median": 94.0,
+        "interval_std": 136.160634042263,
+        "magnitude_mean": 475.758394557823,
+        "magnitude_p95": 618.6680000000035,
+        "thresh_used": 350.62749999999505,
+        "percentile_used": 98.5
+      }
+    },
+    {
+      "file": "OHLC_SFX Vol 40_M15.csv",
+      "status": "ok",
+      "metadata": {
+        "raw": "SFX Vol 40_M15",
+        "family": "SFX Vol",
+        "param": 40,
+        "timeframe": "M15",
+        "is_max": false
+      },
+      "rows": 96361,
+      "date_start": "2024-01-01 00:00:00",
+      "date_end": "2026-10-01 14:15:00",
+      "close_mean": 101422.24022550616,
+      "close_std": 23491.619850590956,
+      "direction_bias": 0.4992942983457523,
+      "news_cycle": {
+        "peaks_raw": 762,
+        "bursts": 762,
+        "period_bars_mean": 39.614980289093296,
+        "period_bars_median": 6.0,
+        "period_minutes_mean": 594.2247043363994,
+        "period_minutes_median": 90.0,
+        "period_std_minutes": 31809.59211282757,
+        "matches_spec_30min": false
+      },
+      "jumps_up": {
+        "count": 695,
+        "interval_mean": 138.4207492795389,
+        "interval_median": 43.0,
+        "interval_std": 305.43687505197124,
+        "magnitude_mean": 1213.9996467391302,
+        "magnitude_p95": 1671.182499999999,
+        "thresh_used": 996.5830500000038,
+        "percentile_used": 98.5
+      },
+      "jumps_down": {
+        "count": 671,
+        "interval_mean": 143.58059701492536,
+        "interval_median": 49.5,
+        "interval_std": 306.1105525292991,
+        "magnitude_mean": 1230.0340563380291,
+        "magnitude_p95": 1651.3435000000054,
+        "thresh_used": 996.5830500000038,
+        "percentile_used": 98.5
+      }
+    },
+    {
+      "file": "OHLC_SFX Vol 40_M5.csv",
+      "status": "ok",
+      "metadata": {
+        "raw": "SFX Vol 40_M5",
+        "family": "SFX Vol",
+        "param": 40,
+        "timeframe": "M5",
+        "is_max": false
+      },
+      "rows": 100000,
+      "date_start": "2025-10-18 20:05:00",
+      "date_end": "2026-10-01 14:15:00",
+      "close_mean": 88468.8147225,
+      "close_std": 12672.775785748923,
+      "direction_bias": 0.499989999399964,
+      "news_cycle": {
+        "peaks_raw": 821,
+        "bursts": 537,
+        "period_bars_mean": -140.81902985074626,
+        "period_bars_median": 7.0,
+        "period_minutes_mean": -704.0951492537313,
+        "period_minutes_median": 35.0,
+        "period_std_minutes": 13296.885018185352,
+        "matches_spec_30min": true
+      },
+      "jumps_up": {
+        "count": 730,
+        "interval_mean": 137.01508916323732,
+        "interval_median": 74.0,
+        "interval_std": 263.4855080285089,
+        "magnitude_mean": 675.8221333333337,
+        "magnitude_p95": 919.2770000000046,
+        "thresh_used": 562.2906000000078,
+        "percentile_used": 98.5
+      },
+      "jumps_down": {
+        "count": 735,
+        "interval_mean": 136.20980926430516,
+        "interval_median": 77.5,
+        "interval_std": 231.6579847968274,
+        "magnitude_mean": 674.3985200000001,
+        "magnitude_p95": 897.0720000000036,
+        "thresh_used": 562.2906000000078,
+        "percentile_used": 98.5
+      }
+    },
+    {
+      "file": "OHLC_SFX Vol 60_M1.csv",
+      "status": "ok",
+      "metadata": {
+        "raw": "SFX Vol 60_M1",
+        "family": "SFX Vol",
+        "param": 60,
+        "timeframe": "M1",
+        "is_max": false
+      },
+      "rows": 100000,
+      "date_start": "2026-07-24 01:48:00",
+      "date_end": "2026-10-01 14:16:00",
+      "close_mean": 356473.606956,
+      "close_std": 49524.55320090588,
+      "direction_bias": 0.5007550226506795,
+      "news_cycle": {
+        "peaks_raw": 370,
+        "bursts": 179,
+        "period_bars_mean": 310.3707865168539,
+        "period_bars_median": 39.0,
+        "period_minutes_mean": 310.3707865168539,
+        "period_minutes_median": 39.0,
+        "period_std_minutes": 7361.413373973598,
+        "matches_spec_30min": true
+      },
+      "jumps_up": {
+        "count": 720,
+        "interval_mean": 139.05980528511822,
+        "interval_median": 98.0,
+        "interval_std": 131.19752506004608,
+        "magnitude_mean": 2666.5841746248298,
+        "magnitude_p95": 3618.752000000013,
+        "thresh_used": 1916.9858999999706,
+        "percentile_used": 98.5
+      },
+      "jumps_down": {
+        "count": 746,
+        "interval_mean": 133.96241610738255,
+        "interval_median": 96.0,
+        "interval_std": 134.27079193673057,
+        "magnitude_mean": 2705.538239895698,
+        "magnitude_p95": 3722.9090000000133,
+        "thresh_used": 1916.9858999999706,
+        "percentile_used": 98.5
+      }
+    },
+    {
+      "file": "OHLC_SFX Vol 60_M15.csv",
+      "status": "ok",
+      "metadata": {
+        "raw": "SFX Vol 60_M15",
+        "family": "SFX Vol",
+        "param": 60,
+        "timeframe": "M15",
+        "is_max": false
+      },
+      "rows": 96361,
+      "date_start": "2024-01-01 00:00:00",
+      "date_end": "2026-10-01 14:15:00",
+      "close_mean": 133139.09527308767,
+      "close_std": 83624.92487045008,
+      "direction_bias": 0.49948110172481786,
+      "news_cycle": {
+        "peaks_raw": 697,
+        "bursts": 697,
+        "period_bars_mean": -21.902298850574713,
+        "period_bars_median": 6.0,
+        "period_minutes_mean": -328.5344827586207,
+        "period_minutes_median": 90.0,
+        "period_std_minutes": 7693.643158513077,
+        "matches_spec_30min": false
+      },
+      "jumps_up": {
+        "count": 624,
+        "interval_mean": 140.79133226324237,
+        "interval_median": 18.0,
+        "interval_std": 1732.2682811476677,
+        "magnitude_mean": 3678.90446866485,
+        "magnitude_p95": 5547.743499999997,
+        "thresh_used": 2721.398699999979,
+        "percentile_used": 98.5
+      },
+      "jumps_down": {
+        "count": 590,
+        "interval_mean": 154.71307300509338,
+        "interval_median": 19.0,
+        "interval_std": 2453.139361618108,
+        "magnitude_mean": 3726.2644662921334,
+        "magnitude_p95": 5578.152000000001,
+        "thresh_used": 2721.398699999979,
+        "percentile_used": 98.5
+      }
+    },
+    {
+      "file": "OHLC_SFX Vol 60_M5.csv",
+      "status": "ok",
+      "metadata": {
+        "raw": "SFX Vol 60_M5",
+        "family": "SFX Vol",
+        "param": 60,
+        "timeframe": "M5",
+        "is_max": false
+      },
+      "rows": 100000,
+      "date_start": "2025-10-18 20:05:00",
+      "date_end": "2026-10-01 14:15:00",
+      "close_mean": 213066.7710752,
+      "close_std": 98146.48710433423,
+      "direction_bias": 0.5013250662533126,
+      "news_cycle": {
+        "peaks_raw": 778,
+        "bursts": 494,
+        "period_bars_mean": 82.98580121703854,
+        "period_bars_median": 7.0,
+        "period_minutes_mean": 414.9290060851927,
+        "period_minutes_median": 35.0,
+        "period_std_minutes": 11641.558814343545,
+        "matches_spec_30min": true
+      },
+      "jumps_up": {
+        "count": 698,
+        "interval_mean": 103.1119081779053,
+        "interval_median": 37.0,
+        "interval_std": 296.2726197919682,
+        "magnitude_mean": 3132.6296896086365,
+        "magnitude_p95": 4533.889999999956,
+        "thresh_used": 2375.2822999999594,
+        "percentile_used": 98.5
+      },
+      "jumps_down": {
+        "count": 702,
+        "interval_mean": 97.45078459343794,
+        "interval_median": 36.0,
+        "interval_std": 224.6958748299033,
+        "magnitude_mean": 3094.8839657444014,
+        "magnitude_p95": 4508.923999999987,
+        "thresh_used": 2375.2822999999594,
+        "percentile_used": 98.5
+      }
+    },
+    {
+      "file": "OHLC_SFX Vol 80_M1.csv",
+      "status": "ok",
+      "metadata": {
+        "raw": "SFX Vol 80_M1",
+        "family": "SFX Vol",
+        "param": 80,
+        "timeframe": "M1",
+        "is_max": false
+      },
+      "rows": 100000,
+      "date_start": "2026-07-24 01:49:00",
+      "date_end": "2026-10-01 14:17:00",
+      "close_mean": 119164.5669793,
+      "close_std": 37615.633050185985,
+      "direction_bias": 0.4995599735984159,
+      "news_cycle": {
+        "peaks_raw": 329,
+        "bursts": 144,
+        "period_bars_mean": -234.3986013986014,
+        "period_bars_median": 37.0,
+        "period_minutes_mean": -234.3986013986014,
+        "period_minutes_median": 37.0,
+        "period_std_minutes": 4342.5608492258125,
+        "matches_spec_30min": true
+      },
+      "jumps_up": {
+        "count": 709,
+        "interval_mean": 140.2867231638418,
+        "interval_median": 72.5,
+        "interval_std": 366.2813103316929,
+        "magnitude_mean": 1264.7696752368063,
+        "magnitude_p95": 1886.4599999999948,
+        "thresh_used": 786.4412999999972,
+        "percentile_used": 98.5
+      },
+      "jumps_down": {
+        "count": 736,
+        "interval_mean": 125.18503401360545,
+        "interval_median": 75.0,
+        "interval_std": 451.9545140489433,
+        "magnitude_mean": 1258.9716951379762,
+        "magnitude_p95": 1799.5800000000163,
+        "thresh_used": 786.4412999999972,
+        "percentile_used": 98.5
+      }
+    },
+    {
+      "file": "OHLC_SFX Vol 80_M15.csv",
+      "status": "ok",
+      "metadata": {
+        "raw": "SFX Vol 80_M15",
+        "family": "SFX Vol",
+        "param": 80,
+        "timeframe": "M15",
+        "is_max": false
+      },
+      "rows": 96361,
+      "date_start": "2024-01-01 00:00:00",
+      "date_end": "2026-10-01 14:15:00",
+      "close_mean": 99475.89960461181,
+      "close_std": 44479.776822467924,
+      "direction_bias": 0.5019666040535913,
+      "news_cycle": {
+        "peaks_raw": 741,
+        "bursts": 741,
+        "period_bars_mean": -91.80540540540541,
+        "period_bars_median": 6.0,
+        "period_minutes_mean": -1377.081081081081,
+        "period_minutes_median": 90.0,
+        "period_std_minutes": 35071.030881455714,
+        "matches_spec_30min": false
+      },
+      "jumps_up": {
+        "count": 660,
+        "interval_mean": 142.38846737481032,
+        "interval_median": 33.0,
+        "interval_std": 891.1485083666556,
+        "magnitude_mean": 2874.7072268907564,
+        "magnitude_p95": 4067.5794999999885,
+        "thresh_used": 2289.2080499999906,
+        "percentile_used": 98.5
+      },
+      "jumps_down": {
+        "count": 677,
+        "interval_mean": 137.3491124260355,
+        "interval_median": 34.0,
+        "interval_std": 765.3913911658597,
+        "magnitude_mean": 2876.9974316939893,
+        "magnitude_p95": 3979.9655000000025,
+        "thresh_used": 2289.2080499999906,
+        "percentile_used": 98.5
+      }
+    },
+    {
+      "file": "OHLC_SFX Vol 80_M5.csv",
+      "status": "ok",
+      "metadata": {
+        "raw": "SFX Vol 80_M5",
+        "family": "SFX Vol",
+        "param": 80,
+        "timeframe": "M5",
+        "is_max": false
+      },
+      "rows": 100000,
+      "date_start": "2025-10-18 20:05:00",
+      "date_end": "2026-10-01 14:15:00",
+      "close_mean": 115552.68901429999,
+      "close_std": 34848.081848698246,
+      "direction_bias": 0.5008450084500845,
+      "news_cycle": {
+        "peaks_raw": 783,
+        "bursts": 501,
+        "period_bars_mean": 60.624,
+        "period_bars_median": 8.0,
+        "period_minutes_mean": 303.12,
+        "period_minutes_median": 40.0,
+        "period_std_minutes": 7564.287075832064,
+        "matches_spec_30min": true
+      },
+      "jumps_up": {
+        "count": 733,
+        "interval_mean": 116.29371584699453,
+        "interval_median": 50.0,
+        "interval_std": 306.76117392747386,
+        "magnitude_mean": 1966.2226227390186,
+        "magnitude_p95": 2756.932500000001,
+        "thresh_used": 1565.383300000005,
+        "percentile_used": 98.5
+      },
+      "jumps_down": {
+        "count": 694,
+        "interval_mean": 134.15295815295815,
+        "interval_median": 47.0,
+        "interval_std": 467.40562363737536,
+        "magnitude_mean": 1968.4911294765848,
+        "magnitude_p95": 2818.6124999999884,
+        "thresh_used": 1565.383300000005,
+        "percentile_used": 98.5
+      }
+    },
+    {
+      "file": "OHLC_SFX Vol 99_M1.csv",
+      "status": "ok",
+      "metadata": {
+        "raw": "SFX Vol 99_M1",
+        "family": "SFX Vol",
+        "param": 99,
+        "timeframe": "M1",
+        "is_max": false
+      },
+      "rows": 100000,
+      "date_start": "2026-07-24 01:51:00",
+      "date_end": "2026-10-01 14:19:00",
+      "close_mean": 3922.0652653,
+      "close_std": 816.1154987472481,
+      "direction_bias": 0.49791343507630725,
+      "news_cycle": {
+        "peaks_raw": 353,
+        "bursts": 168,
+        "period_bars_mean": 396.7125748502994,
+        "period_bars_median": 67.0,
+        "period_minutes_mean": 396.7125748502994,
+        "period_minutes_median": 67.0,
+        "period_std_minutes": 6222.385405369523,
+        "matches_spec_30min": false
+      },
+      "jumps_up": {
+        "count": 734,
+        "interval_mean": 125.07639836289222,
+        "interval_median": 83.0,
+        "interval_std": 138.20381434575455,
+        "magnitude_mean": 49.70065159574468,
+        "magnitude_p95": 67.40449999999994,
+        "thresh_used": 35.390599999999424,
+        "percentile_used": 98.5
+      },
+      "jumps_down": {
+        "count": 729,
+        "interval_mean": 130.61401098901098,
+        "interval_median": 83.0,
+        "interval_std": 187.25658389035507,
+        "magnitude_mean": 50.10398395721924,
+        "magnitude_p95": 66.88650000000025,
+        "thresh_used": 35.390599999999424,
+        "percentile_used": 98.5
+      }
+    },
+    {
+      "file": "OHLC_SFX Vol 99_M15.csv",
+      "status": "ok",
+      "metadata": {
+        "raw": "SFX Vol 99_M15",
+        "family": "SFX Vol",
+        "param": 99,
+        "timeframe": "M15",
+        "is_max": false
+      },
+      "rows": 96361,
+      "date_start": "2024-01-01 00:00:00",
+      "date_end": "2026-10-01 14:15:00",
+      "close_mean": 35989.739214516245,
+      "close_std": 31213.730411404606,
+      "direction_bias": 0.49779982564656067,
+      "news_cycle": {
+        "peaks_raw": 704,
+        "bursts": 704,
+        "period_bars_mean": -40.43100995732575,
+        "period_bars_median": 5.0,
+        "period_minutes_mean": -606.4651493598863,
+        "period_minutes_median": 75.0,
+        "period_std_minutes": 12238.072948933115,
+        "matches_spec_30min": false
+      },
+      "jumps_up": {
+        "count": 628,
+        "interval_mean": 64.16746411483254,
+        "interval_median": 22.0,
+        "interval_std": 220.54948565805316,
+        "magnitude_mean": 1872.4033651226155,
+        "magnitude_p95": 2771.425500000001,
+        "thresh_used": 1404.3710000000049,
+        "percentile_used": 98.5
+      },
+      "jumps_down": {
+        "count": 614,
+        "interval_mean": 72.48123980424144,
+        "interval_median": 23.0,
+        "interval_std": 327.397765655746,
+        "magnitude_mean": 1843.9334410112358,
+        "magnitude_p95": 2679.7900000000013,
+        "thresh_used": 1404.3710000000049,
+        "percentile_used": 98.5
+      }
+    },
+    {
+      "file": "OHLC_SFX Vol 99_M5.csv",
+      "status": "ok",
+      "metadata": {
+        "raw": "SFX Vol 99_M5",
+        "family": "SFX Vol",
+        "param": 99,
+        "timeframe": "M5",
+        "is_max": false
+      },
+      "rows": 100000,
+      "date_start": "2025-10-18 20:05:00",
+      "date_end": "2026-10-01 14:15:00",
+      "close_mean": 7976.5434348,
+      "close_std": 4440.756078765401,
+      "direction_bias": 0.5006251562890722,
+      "news_cycle": {
+        "peaks_raw": 748,
+        "bursts": 477,
+        "period_bars_mean": -52.338235294117645,
+        "period_bars_median": 8.0,
+        "period_minutes_mean": -261.69117647058823,
+        "period_minutes_median": 40.0,
+        "period_std_minutes": 5364.674460430264,
+        "matches_spec_30min": true
+      },
+      "jumps_up": {
+        "count": 684,
+        "interval_mean": 97.66471449487555,
+        "interval_median": 32.0,
+        "interval_std": 724.4148365217236,
+        "magnitude_mean": 209.97869973190353,
+        "magnitude_p95": 306.3925000000004,
+        "thresh_used": 159.25090000000083,
+        "percentile_used": 98.5
+      },
+      "jumps_down": {
+        "count": 686,
+        "interval_mean": 103.51678832116788,
+        "interval_median": 33.0,
+        "interval_std": 681.1883937798281,
+        "magnitude_mean": 212.54080901856767,
+        "magnitude_p95": 317.10599999999954,
+        "thresh_used": 159.25090000000083,
+        "percentile_used": 98.5
+      }
+    },
+    {
+      "file": "OHLC_SwitchX 1200_M1.csv",
+      "status": "ok",
+      "metadata": {
+        "raw": "SwitchX 1200_M1",
+        "family": "SwitchX",
+        "param": 1200,
+        "timeframe": "M1",
+        "is_max": false
+      },
+      "rows": 100000,
+      "date_start": "2026-07-24 02:12:00",
+      "date_end": "2026-10-01 14:40:00",
+      "close_mean": 101014.86738889999,
+      "close_std": 819.8060418169136,
+      "direction_bias": 0.4976649766497665,
+      "jumps_up": {
+        "count": 872,
+        "interval_mean": 114.46957520091848,
+        "interval_median": 83.0,
+        "interval_std": 101.27807228727241,
+        "magnitude_mean": 33.018054919908664,
+        "magnitude_p95": 43.93100000000267,
+        "thresh_used": 27.180299999993718,
+        "percentile_used": 98.5
+      },
+      "jumps_down": {
+        "count": 623,
+        "interval_mean": 160.68327974276528,
+        "interval_median": 110.0,
+        "interval_std": 144.8328707855466,
+        "magnitude_mean": 34.54407348242813,
+        "magnitude_p95": 44.404999999998836,
+        "thresh_used": 27.180299999993718,
+        "percentile_used": 98.5
+      }
+    },
+    {
+      "file": "OHLC_SwitchX 1200_M15.csv",
+      "status": "ok",
+      "metadata": {
+        "raw": "SwitchX 1200_M15",
+        "family": "SwitchX",
+        "param": 1200,
+        "timeframe": "M15",
+        "is_max": false
+      },
+      "rows": 61163,
+      "date_start": "2025-01-02 00:00:00",
+      "date_end": "2026-10-01 14:30:00",
+      "close_mean": 103375.95402906986,
+      "close_std": 2230.3831695133154,
+      "direction_bias": 0.49924784983158377,
+      "jumps_up": {
+        "count": 485,
+        "interval_mean": 126.31611570247934,
+        "interval_median": 87.0,
+        "interval_std": 123.67556726626016,
+        "magnitude_mean": 53.52687626774824,
+        "magnitude_p95": 62.4679999999993,
+        "thresh_used": 48.31999999999971,
+        "percentile_used": 98.5
+      },
+      "jumps_down": {
+        "count": 421,
+        "interval_mean": 144.59285714285716,
+        "interval_median": 100.5,
+        "interval_std": 140.12177848615272,
+        "magnitude_mean": 53.770023640661975,
+        "magnitude_p95": 62.60099999999656,
+        "thresh_used": 48.31999999999971,
+        "percentile_used": 98.5
+      }
+    },
+    {
+      "file": "OHLC_SwitchX 1200_M5.csv",
+      "status": "ok",
+      "metadata": {
+        "raw": "SwitchX 1200_M5",
+        "family": "SwitchX",
+        "param": 1200,
+        "timeframe": "M5",
+        "is_max": false
+      },
+      "rows": 100000,
+      "date_start": "2025-10-18 20:40:00",
+      "date_end": "2026-10-01 14:40:00",
+      "close_mean": 103861.09555349998,
+      "close_std": 2111.436994401838,
+      "direction_bias": 0.49483989679793594,
+      "jumps_up": {
+        "count": 1332,
+        "interval_mean": 75.05935386927122,
+        "interval_median": 52.0,
+        "interval_std": 73.41771594826143,
+        "magnitude_mean": 39.98981536189083,
+        "magnitude_p95": 49.34549999999943,
+        "thresh_used": 40.18000000000757,
+        "percentile_used": 98.5
+      },
+      "jumps_down": {
+        "count": 144,
+        "interval_mean": 695.2867132867133,
+        "interval_median": 550.0,
+        "interval_std": 594.7934191816391,
+        "magnitude_mean": 49.31208333333284,
+        "magnitude_p95": 55.15099999998929,
+        "thresh_used": 40.18000000000757,
+        "percentile_used": 98.5
+      }
+    },
+    {
+      "file": "OHLC_SwitchX 1800_M1.csv",
+      "status": "ok",
+      "metadata": {
+        "raw": "SwitchX 1800_M1",
+        "family": "SwitchX",
+        "param": 1800,
+        "timeframe": "M1",
+        "is_max": false
+      },
+      "rows": 100000,
+      "date_start": "2026-07-24 02:12:00",
+      "date_end": "2026-10-01 14:40:00",
+      "close_mean": 98303.2721846,
+      "close_std": 370.25563525260696,
+      "direction_bias": 0.5097550975509755,
+      "jumps_up": {
+        "count": 703,
+        "interval_mean": 142.14672364672364,
+        "interval_median": 102.0,
+        "interval_std": 128.79238514823572,
+        "magnitude_mean": 24.04798295454564,
+        "magnitude_p95": 32.52850000001199,
+        "thresh_used": 18.110300000014966,
+        "percentile_used": 98.5
+      },
+      "jumps_down": {
+        "count": 794,
+        "interval_mean": 125.79571248423707,
+        "interval_median": 94.0,
+        "interval_std": 107.97582108389845,
+        "magnitude_mean": 23.115615577889244,
+        "magnitude_p95": 31.522500000006403,
+        "thresh_used": 18.110300000014966,
+        "percentile_used": 98.5
+      }
+    },
+    {
+      "file": "OHLC_SwitchX 1800_M15.csv",
+      "status": "ok",
+      "metadata": {
+        "raw": "SwitchX 1800_M15",
+        "family": "SwitchX",
+        "param": 1800,
+        "timeframe": "M15",
+        "is_max": false
+      },
+      "rows": 61163,
+      "date_start": "2025-01-02 00:00:00",
+      "date_end": "2026-10-01 14:30:00",
+      "close_mean": 96454.78194006179,
+      "close_std": 1567.457912085686,
+      "direction_bias": 0.499362307465908,
+      "jumps_up": {
+        "count": 473,
+        "interval_mean": 129.37076271186442,
+        "interval_median": 91.0,
+        "interval_std": 137.0201806592476,
+        "magnitude_mean": 36.52024896265514,
+        "magnitude_p95": 44.468499999996126,
+        "thresh_used": 32.65670000001248,
+        "percentile_used": 98.5
+      },
+      "jumps_down": {
+        "count": 431,
+        "interval_mean": 142.08837209302325,
+        "interval_median": 107.0,
+        "interval_std": 132.8939482922332,
+        "magnitude_mean": 36.68250000000012,
+        "magnitude_p95": 44.042499999995925,
+        "thresh_used": 32.65670000001248,
+        "percentile_used": 98.5
+      }
+    },
+    {
+      "file": "OHLC_SwitchX 1800_M5.csv",
+      "status": "ok",
+      "metadata": {
+        "raw": "SwitchX 1800_M5",
+        "family": "SwitchX",
+        "param": 1800,
+        "timeframe": "M5",
+        "is_max": false
+      },
+      "rows": 100000,
+      "date_start": "2025-10-18 20:35:00",
+      "date_end": "2026-10-01 14:40:00",
+      "close_mean": 96346.8428008,
+      "close_std": 1434.5831284016626,
+      "direction_bias": 0.5044651339540186,
+      "jumps_up": {
+        "count": 317,
+        "interval_mean": 314.9398734177215,
+        "interval_median": 229.5,
+        "interval_std": 329.7212087487218,
+        "magnitude_mean": 33.60384858044141,
+        "magnitude_p95": 40.41400000000431,
+        "thresh_used": 27.4303000000074,
+        "percentile_used": 98.5
+      },
+      "jumps_down": {
+        "count": 1177,
+        "interval_mean": 85.00765306122449,
+        "interval_median": 61.0,
+        "interval_std": 79.86521879218245,
+        "magnitude_mean": 28.774683009298602,
+        "magnitude_p95": 36.13299999999433,
+        "thresh_used": 27.4303000000074,
+        "percentile_used": 98.5
+      }
+    },
+    {
+      "file": "OHLC_SwitchX 600_M1.csv",
+      "status": "ok",
+      "metadata": {
+        "raw": "SwitchX 600_M1",
+        "family": "SwitchX",
+        "param": 600,
+        "timeframe": "M1",
+        "is_max": false
+      },
+      "rows": 100000,
+      "date_start": "2026-07-24 02:11:00",
+      "date_end": "2026-10-01 14:39:00",
+      "close_mean": 105664.778844,
+      "close_std": 718.7220250972248,
+      "direction_bias": 0.49757995159903196,
+      "jumps_up": {
+        "count": 1019,
+        "interval_mean": 98.14243614931237,
+        "interval_median": 68.5,
+        "interval_std": 91.60313278437552,
+        "magnitude_mean": 45.26278320312473,
+        "magnitude_p95": 57.768500000004856,
+        "thresh_used": 40.93000000000757,
+        "percentile_used": 98.5
+      },
+      "jumps_down": {
+        "count": 473,
+        "interval_mean": 211.36016949152543,
+        "interval_median": 148.0,
+        "interval_std": 199.30772546612374,
+        "magnitude_mean": 50.28309473684195,
+        "magnitude_p95": 61.25099999999656,
+        "thresh_used": 40.93000000000757,
+        "percentile_used": 98.5
+      }
+    },
+    {
+      "file": "OHLC_SwitchX 600_M15.csv",
+      "status": "ok",
+      "metadata": {
+        "raw": "SwitchX 600_M15",
+        "family": "SwitchX",
+        "param": 600,
+        "timeframe": "M15",
+        "is_max": false
+      },
+      "rows": 61163,
+      "date_start": "2025-01-02 00:00:00",
+      "date_end": "2026-10-01 14:30:00",
+      "close_mean": 103186.66014273335,
+      "close_std": 2305.5101927218307,
+      "direction_bias": 0.5002289077828647,
+      "jumps_up": {
+        "count": 428,
+        "interval_mean": 142.2248243559719,
+        "interval_median": 94.0,
+        "interval_std": 141.0291581861453,
+        "magnitude_mean": 86.87249427917646,
+        "magnitude_p95": 100.58200000000069,
+        "thresh_used": 78.66585000000042,
+        "percentile_used": 98.5
+      },
+      "jumps_down": {
+        "count": 470,
+        "interval_mean": 130.03837953091684,
+        "interval_median": 95.0,
+        "interval_std": 126.28185645220722,
+        "magnitude_mean": 86.26247401247399,
+        "magnitude_p95": 99.75,
+        "thresh_used": 78.66585000000042,
+        "percentile_used": 98.5
+      }
+    },
+    {
+      "file": "OHLC_SwitchX 600_M5.csv",
+      "status": "ok",
+      "metadata": {
+        "raw": "SwitchX 600_M5",
+        "family": "SwitchX",
+        "param": 600,
+        "timeframe": "M5",
+        "is_max": false
+      },
+      "rows": 100000,
+      "date_start": "2025-10-18 20:30:00",
+      "date_end": "2026-10-01 14:35:00",
+      "close_mean": 104109.1136578,
+      "close_std": 1789.950544458449,
+      "direction_bias": 0.50160003200064,
+      "jumps_up": {
+        "count": 639,
+        "interval_mean": 156.4435736677116,
+        "interval_median": 115.0,
+        "interval_std": 153.7378354575696,
+        "magnitude_mean": 60.51764705882323,
+        "magnitude_p95": 70.93749999999272,
+        "thresh_used": 53.83030000000201,
+        "percentile_used": 98.5
+      },
+      "jumps_down": {
+        "count": 840,
+        "interval_mean": 118.87008343265792,
+        "interval_median": 85.0,
+        "interval_std": 117.90337066503481,
+        "magnitude_mean": 59.42880562060864,
+        "magnitude_p95": 70.51699999999619,
+        "thresh_used": 53.83030000000201,
+        "percentile_used": 98.5
+      }
+    },
+    {
+      "file": "OHLC_TrendX 1200_M1.csv",
+      "status": "ok",
+      "metadata": {
+        "raw": "TrendX 1200_M1",
+        "family": "TrendX",
+        "param": 1200,
+        "timeframe": "M1",
+        "is_max": false
+      },
+      "rows": 100000,
+      "date_start": "2026-07-24 02:13:00",
+      "date_end": "2026-10-01 14:41:00",
+      "close_mean": 100996.091335,
+      "close_std": 787.3543652505724,
+      "direction_bias": 0.47998479984799847,
+      "jumps_up": {
+        "count": 845,
+        "interval_mean": 118.0675355450237,
+        "interval_median": 91.5,
+        "interval_std": 103.63842513309743,
+        "magnitude_mean": 33.369203233256194,
+        "magnitude_p95": 45.28750000000946,
+        "thresh_used": 27.039999999994034,
+        "percentile_used": 98.5
+      },
+      "jumps_down": {
+        "count": 621,
+        "interval_mean": 160.66129032258064,
+        "interval_median": 107.0,
+        "interval_std": 158.30183944771022,
+        "magnitude_mean": 34.74025236593045,
+        "magnitude_p95": 45.06100000000443,
+        "thresh_used": 27.039999999994034,
+        "percentile_used": 98.5
+      }
+    },
+    {
+      "file": "OHLC_TrendX 1200_M15.csv",
+      "status": "ok",
+      "metadata": {
+        "raw": "TrendX 1200_M15",
+        "family": "TrendX",
+        "param": 1200,
+        "timeframe": "M15",
+        "is_max": false
+      },
+      "rows": 61259,
+      "date_start": "2025-01-01 00:00:00",
+      "date_end": "2026-10-01 14:30:00",
+      "close_mean": 101983.05741964445,
+      "close_std": 1940.4251029674342,
+      "direction_bias": 0.5003591719454059,
+      "jumps_up": {
+        "count": 429,
+        "interval_mean": 141.38785046728972,
+        "interval_median": 102.0,
+        "interval_std": 130.37178699029582,
+        "magnitude_mean": 65.44845265588886,
+        "magnitude_p95": 81.31199999999079,
+        "thresh_used": 57.04145000000736,
+        "percentile_used": 98.5
+      },
+      "jumps_down": {
+        "count": 478,
+        "interval_mean": 128.1593291404612,
+        "interval_median": 94.0,
+        "interval_std": 117.24651850990972,
+        "magnitude_mean": 64.78936213991732,
+        "magnitude_p95": 78.9175000000032,
+        "thresh_used": 57.04145000000736,
+        "percentile_used": 98.5
+      }
+    },
+    {
+      "file": "OHLC_TrendX 1200_M5.csv",
+      "status": "ok",
+      "metadata": {
+        "raw": "TrendX 1200_M5",
+        "family": "TrendX",
+        "param": 1200,
+        "timeframe": "M5",
+        "is_max": false
+      },
+      "rows": 100000,
+      "date_start": "2025-10-18 20:35:00",
+      "date_end": "2026-10-01 14:40:00",
+      "close_mean": 103312.896375,
+      "close_std": 1391.8564310344648,
+      "direction_bias": 0.4958149581495815,
+      "jumps_up": {
+        "count": 1119,
+        "interval_mean": 88.91949910554561,
+        "interval_median": 64.0,
+        "interval_std": 77.8428693147165,
+        "magnitude_mean": 46.06768617021264,
+        "magnitude_p95": 64.081499999998,
+        "thresh_used": 42.40029999999401,
+        "percentile_used": 98.5
+      },
+      "jumps_down": {
+        "count": 372,
+        "interval_mean": 266.90296495956875,
+        "interval_median": 186.0,
+        "interval_std": 275.850112170976,
+        "magnitude_mean": 56.69841397849411,
+        "magnitude_p95": 71.72899999999645,
+        "thresh_used": 42.40029999999401,
+        "percentile_used": 98.5
+      }
+    },
+    {
+      "file": "OHLC_TrendX 1800_M1.csv",
+      "status": "ok",
+      "metadata": {
+        "raw": "TrendX 1800_M1",
+        "family": "TrendX",
+        "param": 1800,
+        "timeframe": "M1",
+        "is_max": false
+      },
+      "rows": 100000,
+      "date_start": "2026-07-24 02:13:00",
+      "date_end": "2026-10-01 14:41:00",
+      "close_mean": 101982.09140389999,
+      "close_std": 478.4496335579954,
+      "direction_bias": 0.5112351123511235,
+      "jumps_up": {
+        "count": 700,
+        "interval_mean": 142.3390557939914,
+        "interval_median": 103.0,
+        "interval_std": 132.95486688779542,
+        "magnitude_mean": 23.98081575246126,
+        "magnitude_p95": 32.8949999999968,
+        "thresh_used": 17.59999999999127,
+        "percentile_used": 98.5
+      },
+      "jumps_down": {
+        "count": 767,
+        "interval_mean": 130.23629242819842,
+        "interval_median": 98.0,
+        "interval_std": 121.6446706153869,
+        "magnitude_mean": 23.143578680202786,
+        "magnitude_p95": 32.565499999999155,
+        "thresh_used": 17.59999999999127,
+        "percentile_used": 98.5
+      }
+    },
+    {
+      "file": "OHLC_TrendX 1800_M15.csv",
+      "status": "ok",
+      "metadata": {
+        "raw": "TrendX 1800_M15",
+        "family": "TrendX",
+        "param": 1800,
+        "timeframe": "M15",
+        "is_max": false
+      },
+      "rows": 61259,
+      "date_start": "2025-01-01 00:00:00",
+      "date_end": "2026-10-01 14:30:00",
+      "close_mean": 101724.70766907721,
+      "close_std": 1143.6523637506996,
+      "direction_bias": 0.5019752522119559,
+      "jumps_up": {
+        "count": 457,
+        "interval_mean": 133.55921052631578,
+        "interval_median": 96.0,
+        "interval_std": 127.81401305299066,
+        "magnitude_mean": 44.87289130434817,
+        "magnitude_p95": 55.62649999999557,
+        "thresh_used": 38.950000000004366,
+        "percentile_used": 98.5
+      },
+      "jumps_down": {
+        "count": 456,
+        "interval_mean": 134.28351648351648,
+        "interval_median": 86.0,
+        "interval_std": 144.1355469068607,
+        "magnitude_mean": 45.12578602620008,
+        "magnitude_p95": 56.48200000000143,
+        "thresh_used": 38.950000000004366,
+        "percentile_used": 98.5
+      }
+    },
+    {
+      "file": "OHLC_TrendX 1800_M5.csv",
+      "status": "ok",
+      "metadata": {
+        "raw": "TrendX 1800_M5",
+        "family": "TrendX",
+        "param": 1800,
+        "timeframe": "M5",
+        "is_max": false
+      },
+      "rows": 100000,
+      "date_start": "2025-10-18 20:35:00",
+      "date_end": "2026-10-01 14:40:00",
+      "close_mean": 102540.6394411,
+      "close_std": 753.3577905467273,
+      "direction_bias": 0.4994749947499475,
+      "jumps_up": {
+        "count": 948,
+        "interval_mean": 105.34846884899683,
+        "interval_median": 76.0,
+        "interval_std": 94.75545697469595,
+        "magnitude_mean": 32.147694704050004,
+        "magnitude_p95": 47.09199999999982,
+        "thresh_used": 27.24000000000524,
+        "percentile_used": 98.5
+      },
+      "jumps_down": {
+        "count": 534,
+        "interval_mean": 186.70356472795498,
+        "interval_median": 128.0,
+        "interval_std": 186.38472770791168,
+        "magnitude_mean": 35.53777985074548,
+        "magnitude_p95": 49.91750000001048,
+        "thresh_used": 27.24000000000524,
+        "percentile_used": 98.5
+      }
+    },
+    {
+      "file": "OHLC_TrendX 600_M1.csv",
+      "status": "ok",
+      "metadata": {
+        "raw": "TrendX 600_M1",
+        "family": "TrendX",
+        "param": 600,
+        "timeframe": "M1",
+        "is_max": false
+      },
+      "rows": 100000,
+      "date_start": "2026-07-24 02:04:00",
+      "date_end": "2026-10-01 14:32:00",
+      "close_mean": 86904.91870610001,
+      "close_std": 1077.7654735809135,
+      "direction_bias": 0.5110402208044161,
+      "jumps_up": {
+        "count": 503,
+        "interval_mean": 197.9641434262948,
+        "interval_median": 140.5,
+        "interval_std": 186.60346005352517,
+        "magnitude_mean": 53.43243137254903,
+        "magnitude_p95": 71.47649999999699,
+        "thresh_used": 41.360300000000414,
+        "percentile_used": 98.5
+      },
+      "jumps_down": {
+        "count": 970,
+        "interval_mean": 103.01341589267285,
+        "interval_median": 75.0,
+        "interval_std": 93.78957204370745,
+        "magnitude_mean": 47.564555555555415,
+        "magnitude_p95": 65.00549999999711,
+        "thresh_used": 41.360300000000414,
+        "percentile_used": 98.5
+      }
+    },
+    {
+      "file": "OHLC_TrendX 600_M15.csv",
+      "status": "ok",
+      "metadata": {
+        "raw": "TrendX 600_M15",
+        "family": "TrendX",
+        "param": 600,
+        "timeframe": "M15",
+        "is_max": false
+      },
+      "rows": 61259,
+      "date_start": "2025-01-01 00:00:00",
+      "date_end": "2026-10-01 14:30:00",
+      "close_mean": 92751.12937968299,
+      "close_std": 4841.5092899652,
+      "direction_bias": 0.49715927643179,
+      "jumps_up": {
+        "count": 474,
+        "interval_mean": 129.4355179704017,
+        "interval_median": 89.0,
+        "interval_std": 124.74573110007228,
+        "magnitude_mean": 97.53304166666652,
+        "magnitude_p95": 118.46349999999656,
+        "thresh_used": 86.70145000000873,
+        "percentile_used": 98.5
+      },
+      "jumps_down": {
+        "count": 425,
+        "interval_mean": 143.9056603773585,
+        "interval_median": 115.0,
+        "interval_std": 133.01202444593275,
+        "magnitude_mean": 97.21938496583083,
+        "magnitude_p95": 115.23599999999715,
+        "thresh_used": 86.70145000000873,
+        "percentile_used": 98.5
+      }
+    },
+    {
+      "file": "OHLC_TrendX 600_M5.csv",
+      "status": "ok",
+      "metadata": {
+        "raw": "TrendX 600_M5",
+        "family": "TrendX",
+        "param": 600,
+        "timeframe": "M5",
+        "is_max": false
+      },
+      "rows": 100000,
+      "date_start": "2025-10-18 20:25:00",
+      "date_end": "2026-10-01 14:30:00",
+      "close_mean": 88925.4716268,
+      "close_std": 2425.6449283468273,
+      "direction_bias": 0.498689973799476,
+      "jumps_up": {
+        "count": 748,
+        "interval_mean": 133.3855421686747,
+        "interval_median": 97.0,
+        "interval_std": 122.72076773093642,
+        "magnitude_mean": 74.52102529960058,
+        "magnitude_p95": 93.02999999999156,
+        "thresh_used": 64.15030000000813,
+        "percentile_used": 98.5
+      },
+      "jumps_down": {
+        "count": 743,
+        "interval_mean": 134.49865229110512,
+        "interval_median": 92.5,
+        "interval_std": 127.7186698314722,
+        "magnitude_mean": 74.77072096128177,
+        "magnitude_p95": 93.03399999999965,
+        "thresh_used": 64.15030000000813,
+        "percentile_used": 98.5
+      }
+    }
+  ]
+}

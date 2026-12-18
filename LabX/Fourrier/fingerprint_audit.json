@@ -1,0 +1,3422 @@
+{
+  "generated_at": "2026-10-03T00:33:33.218338Z",
+  "source": "syntx_fingerprints.json",
+  "file_count": 117,
+  "files": [
+    {
+      "file": "OHLC_BreakX 1200_M1.csv",
+      "family": "BreakX",
+      "param": 1200,
+      "tf": "M1",
+      "verdict": "MATCHES_SPEC",
+      "checks": [
+        {
+          "check": "jumps_up_present",
+          "value": 1446,
+          "expected_range": [
+            5,
+            1000000000
+          ],
+          "unit": "events",
+          "status": "PASS"
+        },
+        {
+          "check": "jumps_down_present",
+          "value": 1120,
+          "expected_range": [
+            5,
+            1000000000
+          ],
+          "unit": "events",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "file": "OHLC_BreakX 1200_M15.csv",
+      "family": "BreakX",
+      "param": 1200,
+      "tf": "M15",
+      "verdict": "DEVIATES_FROM_SPEC",
+      "checks": [
+        {
+          "check": "jumps_up_present",
+          "value": 0,
+          "expected_range": [
+            5,
+            1000000000
+          ],
+          "unit": "events",
+          "status": "FAIL"
+        },
+        {
+          "check": "jumps_down_present",
+          "value": 0,
+          "expected_range": [
+            5,
+            1000000000
+          ],
+          "unit": "events",
+          "status": "FAIL"
+        }
+      ]
+    },
+    {
+      "file": "OHLC_BreakX 1200_M5.csv",
+      "family": "BreakX",
+      "param": 1200,
+      "tf": "M5",
+      "verdict": "DEVIATES_FROM_SPEC",
+      "checks": [
+        {
+          "check": "jumps_up_present",
+          "value": 0,
+          "expected_range": [
+            5,
+            1000000000
+          ],
+          "unit": "events",
+          "status": "FAIL"
+        },
+        {
+          "check": "jumps_down_present",
+          "value": 0,
+          "expected_range": [
+            5,
+            1000000000
+          ],
+          "unit": "events",
+          "status": "FAIL"
+        }
+      ]
+    },
+    {
+      "file": "OHLC_BreakX 1800_M1.csv",
+      "family": "BreakX",
+      "param": 1800,
+      "tf": "M1",
+      "verdict": "MATCHES_SPEC",
+      "checks": [
+        {
+          "check": "jumps_up_present",
+          "value": 1303,
+          "expected_range": [
+            5,
+            1000000000
+          ],
+          "unit": "events",
+          "status": "PASS"
+        },
+        {
+          "check": "jumps_down_present",
+          "value": 1400,
+          "expected_range": [
+            5,
+            1000000000
+          ],
+          "unit": "events",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "file": "OHLC_BreakX 1800_M15.csv",
+      "family": "BreakX",
+      "param": 1800,
+      "tf": "M15",
+      "verdict": "DEVIATES_FROM_SPEC",
+      "checks": [
+        {
+          "check": "jumps_up_present",
+          "value": 0,
+          "expected_range": [
+            5,
+            1000000000
+          ],
+          "unit": "events",
+          "status": "FAIL"
+        },
+        {
+          "check": "jumps_down_present",
+          "value": 0,
+          "expected_range": [
+            5,
+            1000000000
+          ],
+          "unit": "events",
+          "status": "FAIL"
+        }
+      ]
+    },
+    {
+      "file": "OHLC_BreakX 1800_M5.csv",
+      "family": "BreakX",
+      "param": 1800,
+      "tf": "M5",
+      "verdict": "DEVIATES_FROM_SPEC",
+      "checks": [
+        {
+          "check": "jumps_up_present",
+          "value": 2,
+          "expected_range": [
+            5,
+            1000000000
+          ],
+          "unit": "events",
+          "status": "FAIL"
+        },
+        {
+          "check": "jumps_down_present",
+          "value": 12,
+          "expected_range": [
+            5,
+            1000000000
+          ],
+          "unit": "events",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "file": "OHLC_BreakX 600_M1.csv",
+      "family": "BreakX",
+      "param": 600,
+      "tf": "M1",
+      "verdict": "MATCHES_SPEC",
+      "checks": [
+        {
+          "check": "jumps_up_present",
+          "value": 236,
+          "expected_range": [
+            5,
+            1000000000
+          ],
+          "unit": "events",
+          "status": "PASS"
+        },
+        {
+          "check": "jumps_down_present",
+          "value": 116,
+          "expected_range": [
+            5,
+            1000000000
+          ],
+          "unit": "events",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "file": "OHLC_BreakX 600_M15.csv",
+      "family": "BreakX",
+      "param": 600,
+      "tf": "M15",
+      "verdict": "DEVIATES_FROM_SPEC",
+      "checks": [
+        {
+          "check": "jumps_up_present",
+          "value": 0,
+          "expected_range": [
+            5,
+            1000000000
+          ],
+          "unit": "events",
+          "status": "FAIL"
+        },
+        {
+          "check": "jumps_down_present",
+          "value": 0,
+          "expected_range": [
+            5,
+            1000000000
+          ],
+          "unit": "events",
+          "status": "FAIL"
+        }
+      ]
+    },
+    {
+      "file": "OHLC_BreakX 600_M5.csv",
+      "family": "BreakX",
+      "param": 600,
+      "tf": "M5",
+      "verdict": "DEVIATES_FROM_SPEC",
+      "checks": [
+        {
+          "check": "jumps_up_present",
+          "value": 0,
+          "expected_range": [
+            5,
+            1000000000
+          ],
+          "unit": "events",
+          "status": "FAIL"
+        },
+        {
+          "check": "jumps_down_present",
+          "value": 0,
+          "expected_range": [
+            5,
+            1000000000
+          ],
+          "unit": "events",
+          "status": "FAIL"
+        }
+      ]
+    },
+    {
+      "file": "OHLC_FX Vol 20_M1.csv",
+      "family": "FX Vol",
+      "param": 20,
+      "tf": "M1",
+      "verdict": "DEVIATES_FROM_SPEC",
+      "checks": [
+        {
+          "check": "news_cycle",
+          "value": 147.95684523809524,
+          "expected_range": [
+            15,
+            45
+          ],
+          "unit": "min",
+          "status": "FAIL"
+        },
+        {
+          "check": "jumps_present",
+          "value": null,
+          "expected_range": [
+            5,
+            1000000000
+          ],
+          "unit": "events",
+          "status": "MISSING"
+        }
+      ]
+    },
+    {
+      "file": "OHLC_FX Vol 20_M15.csv",
+      "family": "FX Vol",
+      "param": 20,
+      "tf": "M15",
+      "verdict": "DEVIATES_FROM_SPEC",
+      "checks": [
+        {
+          "check": "news_cycle",
+          "value": 2587.2538860103627,
+          "expected_range": [
+            15,
+            45
+          ],
+          "unit": "min",
+          "status": "FAIL"
+        },
+        {
+          "check": "jumps_present",
+          "value": null,
+          "expected_range": [
+            5,
+            1000000000
+          ],
+          "unit": "events",
+          "status": "MISSING"
+        }
+      ]
+    },
+    {
+      "file": "OHLC_FX Vol 20_M5.csv",
+      "family": "FX Vol",
+      "param": 20,
+      "tf": "M5",
+      "verdict": "DEVIATES_FROM_SPEC",
+      "checks": [
+        {
+          "check": "news_cycle",
+          "value": 790.4407051282051,
+          "expected_range": [
+            15,
+            45
+          ],
+          "unit": "min",
+          "status": "FAIL"
+        },
+        {
+          "check": "jumps_present",
+          "value": null,
+          "expected_range": [
+            5,
+            1000000000
+          ],
+          "unit": "events",
+          "status": "MISSING"
+        }
+      ]
+    },
+    {
+      "file": "OHLC_FX Vol 40_M1.csv",
+      "family": "FX Vol",
+      "param": 40,
+      "tf": "M1",
+      "verdict": "DEVIATES_FROM_SPEC",
+      "checks": [
+        {
+          "check": "news_cycle",
+          "value": 153.1571648690293,
+          "expected_range": [
+            15,
+            45
+          ],
+          "unit": "min",
+          "status": "FAIL"
+        },
+        {
+          "check": "jumps_present",
+          "value": null,
+          "expected_range": [
+            5,
+            1000000000
+          ],
+          "unit": "events",
+          "status": "MISSING"
+        }
+      ]
+    },
+    {
+      "file": "OHLC_FX Vol 40_M15.csv",
+      "family": "FX Vol",
+      "param": 40,
+      "tf": "M15",
+      "verdict": "DEVIATES_FROM_SPEC",
+      "checks": [
+        {
+          "check": "news_cycle",
+          "value": 2783.478260869565,
+          "expected_range": [
+            15,
+            45
+          ],
+          "unit": "min",
+          "status": "FAIL"
+        },
+        {
+          "check": "jumps_present",
+          "value": null,
+          "expected_range": [
+            5,
+            1000000000
+          ],
+          "unit": "events",
+          "status": "MISSING"
+        }
+      ]
+    },
+    {
+      "file": "OHLC_FX Vol 40_M5.csv",
+      "family": "FX Vol",
+      "param": 40,
+      "tf": "M5",
+      "verdict": "DEVIATES_FROM_SPEC",
+      "checks": [
+        {
+          "check": "news_cycle",
+          "value": 407.4748743718593,
+          "expected_range": [
+            15,
+            45
+          ],
+          "unit": "min",
+          "status": "FAIL"
+        },
+        {
+          "check": "jumps_present",
+          "value": null,
+          "expected_range": [
+            5,
+            1000000000
+          ],
+          "unit": "events",
+          "status": "MISSING"
+        }
+      ]
+    },
+    {
+      "file": "OHLC_FX Vol 60_M1.csv",
+      "family": "FX Vol",
+      "param": 60,
+      "tf": "M1",
+      "verdict": "DEVIATES_FROM_SPEC",
+      "checks": [
+        {
+          "check": "news_cycle",
+          "value": 191.51181102362204,
+          "expected_range": [
+            15,
+            45
+          ],
+          "unit": "min",
+          "status": "FAIL"
+        },
+        {
+          "check": "jumps_present",
+          "value": null,
+          "expected_range": [
+            5,
+            1000000000
+          ],
+          "unit": "events",
+          "status": "MISSING"
+        }
+      ]
+    },
+    {
+      "file": "OHLC_FX Vol 60_M15.csv",
+      "family": "FX Vol",
+      "param": 60,
+      "tf": "M15",
+      "verdict": "DEVIATES_FROM_SPEC",
+      "checks": [
+        {
+          "check": "news_cycle",
+          "value": 3595.8358208955224,
+          "expected_range": [
+            15,
+            45
+          ],
+          "unit": "min",
+          "status": "FAIL"
+        },
+        {
+          "check": "jumps_present",
+          "value": null,
+          "expected_range": [
+            5,
+            1000000000
+          ],
+          "unit": "events",
+          "status": "MISSING"
+        }
+      ]
+    },
+    {
+      "file": "OHLC_FX Vol 60_M5.csv",
+      "family": "FX Vol",
+      "param": 60,
+      "tf": "M5",
+      "verdict": "DEVIATES_FROM_SPEC",
+      "checks": [
+        {
+          "check": "news_cycle",
+          "value": 1148.6146095717884,
+          "expected_range": [
+            15,
+            45
+          ],
+          "unit": "min",
+          "status": "FAIL"
+        },
+        {
+          "check": "jumps_present",
+          "value": null,
+          "expected_range": [
+            5,
+            1000000000
+          ],
+          "unit": "events",
+          "status": "MISSING"
+        }
+      ]
+    },
+    {
+      "file": "OHLC_FX Vol 80_M1.csv",
+      "family": "FX Vol",
+      "param": 80,
+      "tf": "M1",
+      "verdict": "DEVIATES_FROM_SPEC",
+      "checks": [
+        {
+          "check": "news_cycle",
+          "value": 146.83018867924528,
+          "expected_range": [
+            15,
+            45
+          ],
+          "unit": "min",
+          "status": "FAIL"
+        },
+        {
+          "check": "jumps_present",
+          "value": null,
+          "expected_range": [
+            5,
+            1000000000
+          ],
+          "unit": "events",
+          "status": "MISSING"
+        }
+      ]
+    },
+    {
+      "file": "OHLC_FX Vol 80_M15.csv",
+      "family": "FX Vol",
+      "param": 80,
+      "tf": "M15",
+      "verdict": "DEVIATES_FROM_SPEC",
+      "checks": [
+        {
+          "check": "news_cycle",
+          "value": 2453.0311614730876,
+          "expected_range": [
+            15,
+            45
+          ],
+          "unit": "min",
+          "status": "FAIL"
+        },
+        {
+          "check": "jumps_present",
+          "value": null,
+          "expected_range": [
+            5,
+            1000000000
+          ],
+          "unit": "events",
+          "status": "MISSING"
+        }
+      ]
+    },
+    {
+      "file": "OHLC_FX Vol 80_M5.csv",
+      "family": "FX Vol",
+      "param": 80,
+      "tf": "M5",
+      "verdict": "DEVIATES_FROM_SPEC",
+      "checks": [
+        {
+          "check": "news_cycle",
+          "value": 410.8611825192802,
+          "expected_range": [
+            15,
+            45
+          ],
+          "unit": "min",
+          "status": "FAIL"
+        },
+        {
+          "check": "jumps_present",
+          "value": null,
+          "expected_range": [
+            5,
+            1000000000
+          ],
+          "unit": "events",
+          "status": "MISSING"
+        }
+      ]
+    },
+    {
+      "file": "OHLC_FX Vol 99_M1.csv",
+      "family": "FX Vol",
+      "param": 99,
+      "tf": "M1",
+      "verdict": "DEVIATES_FROM_SPEC",
+      "checks": [
+        {
+          "check": "news_cycle",
+          "value": 165.08139534883722,
+          "expected_range": [
+            15,
+            45
+          ],
+          "unit": "min",
+          "status": "FAIL"
+        },
+        {
+          "check": "jumps_present",
+          "value": null,
+          "expected_range": [
+            5,
+            1000000000
+          ],
+          "unit": "events",
+          "status": "MISSING"
+        }
+      ]
+    },
+    {
+      "file": "OHLC_FX Vol 99_M15.csv",
+      "family": "FX Vol",
+      "param": 99,
+      "tf": "M15",
+      "verdict": "DEVIATES_FROM_SPEC",
+      "checks": [
+        {
+          "check": "news_cycle",
+          "value": 1875.7957559681697,
+          "expected_range": [
+            15,
+            45
+          ],
+          "unit": "min",
+          "status": "FAIL"
+        },
+        {
+          "check": "jumps_present",
+          "value": null,
+          "expected_range": [
+            5,
+            1000000000
+          ],
+          "unit": "events",
+          "status": "MISSING"
+        }
+      ]
+    },
+    {
+      "file": "OHLC_FX Vol 99_M5.csv",
+      "family": "FX Vol",
+      "param": 99,
+      "tf": "M5",
+      "verdict": "DEVIATES_FROM_SPEC",
+      "checks": [
+        {
+          "check": "news_cycle",
+          "value": 854.8843930635838,
+          "expected_range": [
+            15,
+            45
+          ],
+          "unit": "min",
+          "status": "FAIL"
+        },
+        {
+          "check": "jumps_present",
+          "value": null,
+          "expected_range": [
+            5,
+            1000000000
+          ],
+          "unit": "events",
+          "status": "MISSING"
+        }
+      ]
+    },
+    {
+      "file": "OHLC_FiboX_M1.csv",
+      "family": "FiboX",
+      "param": null,
+      "tf": "M1",
+      "verdict": "DEVIATES_FROM_SPEC",
+      "checks": [
+        {
+          "check": "fibonacci_steps",
+          "value": "growing",
+          "expected_range": [
+            "fibonacci"
+          ],
+          "unit": "",
+          "status": "FAIL"
+        }
+      ]
+    },
+    {
+      "file": "OHLC_FiboX_M15.csv",
+      "family": "FiboX",
+      "param": null,
+      "tf": "M15",
+      "verdict": "DEVIATES_FROM_SPEC",
+      "checks": [
+        {
+          "check": "fibonacci_steps",
+          "value": "growing",
+          "expected_range": [
+            "fibonacci"
+          ],
+          "unit": "",
+          "status": "FAIL"
+        }
+      ]
+    },
+    {
+      "file": "OHLC_FiboX_M5.csv",
+      "family": "FiboX",
+      "param": null,
+      "tf": "M5",
+      "verdict": "DEVIATES_FROM_SPEC",
+      "checks": [
+        {
+          "check": "fibonacci_steps",
+          "value": "growing",
+          "expected_range": [
+            "fibonacci"
+          ],
+          "unit": "",
+          "status": "FAIL"
+        }
+      ]
+    },
+    {
+      "file": "OHLC_FlipX 1_M1.csv",
+      "family": "FlipX",
+      "param": 1,
+      "tf": "M1",
+      "verdict": "MATCHES_SPEC",
+      "checks": [
+        {
+          "check": "neutral_bias",
+          "value": 0.4997158995955747,
+          "expected_range": [
+            0.45,
+            0.55
+          ],
+          "unit": "",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "file": "OHLC_FlipX 1_M15.csv",
+      "family": "FlipX",
+      "param": 1,
+      "tf": "M15",
+      "verdict": "MATCHES_SPEC",
+      "checks": [
+        {
+          "check": "neutral_bias",
+          "value": 0.5012472017908538,
+          "expected_range": [
+            0.45,
+            0.55
+          ],
+          "unit": "",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "file": "OHLC_FlipX 1_M5.csv",
+      "family": "FlipX",
+      "param": 1,
+      "tf": "M5",
+      "verdict": "MATCHES_SPEC",
+      "checks": [
+        {
+          "check": "neutral_bias",
+          "value": 0.5008545037063443,
+          "expected_range": [
+            0.45,
+            0.55
+          ],
+          "unit": "",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "file": "OHLC_FlipX 2_M1.csv",
+      "family": "FlipX",
+      "param": 2,
+      "tf": "M1",
+      "verdict": "MATCHES_SPEC",
+      "checks": [
+        {
+          "check": "neutral_bias",
+          "value": 0.5028558444107045,
+          "expected_range": [
+            0.45,
+            0.55
+          ],
+          "unit": "",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "file": "OHLC_FlipX 2_M15.csv",
+      "family": "FlipX",
+      "param": 2,
+      "tf": "M15",
+      "verdict": "MATCHES_SPEC",
+      "checks": [
+        {
+          "check": "neutral_bias",
+          "value": 0.502130555410145,
+          "expected_range": [
+            0.45,
+            0.55
+          ],
+          "unit": "",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "file": "OHLC_FlipX 2_M5.csv",
+      "family": "FlipX",
+      "param": 2,
+      "tf": "M5",
+      "verdict": "MATCHES_SPEC",
+      "checks": [
+        {
+          "check": "neutral_bias",
+          "value": 0.4997412927247456,
+          "expected_range": [
+            0.45,
+            0.55
+          ],
+          "unit": "",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "file": "OHLC_FlipX 3_M1.csv",
+      "family": "FlipX",
+      "param": 3,
+      "tf": "M1",
+      "verdict": "MATCHES_SPEC",
+      "checks": [
+        {
+          "check": "neutral_bias",
+          "value": 0.4991708465554304,
+          "expected_range": [
+            0.45,
+            0.55
+          ],
+          "unit": "",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "file": "OHLC_FlipX 3_M15.csv",
+      "family": "FlipX",
+      "param": 3,
+      "tf": "M15",
+      "verdict": "MATCHES_SPEC",
+      "checks": [
+        {
+          "check": "neutral_bias",
+          "value": 0.4996554028653774,
+          "expected_range": [
+            0.45,
+            0.55
+          ],
+          "unit": "",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "file": "OHLC_FlipX 3_M5.csv",
+      "family": "FlipX",
+      "param": 3,
+      "tf": "M5",
+      "verdict": "MATCHES_SPEC",
+      "checks": [
+        {
+          "check": "neutral_bias",
+          "value": 0.4998130463341923,
+          "expected_range": [
+            0.45,
+            0.55
+          ],
+          "unit": "",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "file": "OHLC_FlipX 4_M1.csv",
+      "family": "FlipX",
+      "param": 4,
+      "tf": "M1",
+      "verdict": "MATCHES_SPEC",
+      "checks": [
+        {
+          "check": "neutral_bias",
+          "value": 0.49957685444812644,
+          "expected_range": [
+            0.45,
+            0.55
+          ],
+          "unit": "",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "file": "OHLC_FlipX 4_M15.csv",
+      "family": "FlipX",
+      "param": 4,
+      "tf": "M15",
+      "verdict": "MATCHES_SPEC",
+      "checks": [
+        {
+          "check": "neutral_bias",
+          "value": 0.4978216005503325,
+          "expected_range": [
+            0.45,
+            0.55
+          ],
+          "unit": "",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "file": "OHLC_FlipX 4_M5.csv",
+      "family": "FlipX",
+      "param": 4,
+      "tf": "M5",
+      "verdict": "MATCHES_SPEC",
+      "checks": [
+        {
+          "check": "neutral_bias",
+          "value": 0.5007312079555426,
+          "expected_range": [
+            0.45,
+            0.55
+          ],
+          "unit": "",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "file": "OHLC_FlipX 5_M1.csv",
+      "family": "FlipX",
+      "param": 5,
+      "tf": "M1",
+      "verdict": "MATCHES_SPEC",
+      "checks": [
+        {
+          "check": "neutral_bias",
+          "value": 0.5003353522214544,
+          "expected_range": [
+            0.45,
+            0.55
+          ],
+          "unit": "",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "file": "OHLC_FlipX 5_M15.csv",
+      "family": "FlipX",
+      "param": 5,
+      "tf": "M15",
+      "verdict": "MATCHES_SPEC",
+      "checks": [
+        {
+          "check": "neutral_bias",
+          "value": 0.499242858051791,
+          "expected_range": [
+            0.45,
+            0.55
+          ],
+          "unit": "",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "file": "OHLC_FlipX 5_M5.csv",
+      "family": "FlipX",
+      "param": 5,
+      "tf": "M5",
+      "verdict": "MATCHES_SPEC",
+      "checks": [
+        {
+          "check": "neutral_bias",
+          "value": 0.49759821149837363,
+          "expected_range": [
+            0.45,
+            0.55
+          ],
+          "unit": "",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "file": "OHLC_GainX 1200_M1.csv",
+      "family": "GainX",
+      "param": 1200,
+      "tf": "M1",
+      "verdict": "DEVIATES_FROM_SPEC",
+      "checks": [
+        {
+          "check": "down_bias",
+          "value": 0.04910049100491005,
+          "expected_range": [
+            0.05,
+            0.45
+          ],
+          "unit": "",
+          "status": "FAIL"
+        },
+        {
+          "check": "jumps_present",
+          "value": 697,
+          "expected_range": [
+            20,
+            1000000000
+          ],
+          "unit": "events",
+          "status": "PASS"
+        },
+        {
+          "check": "jump_interval",
+          "value": 105.0,
+          "expected_range": [
+            960.0,
+            1440.0
+          ],
+          "unit": "bars",
+          "status": "FAIL"
+        }
+      ]
+    },
+    {
+      "file": "OHLC_GainX 1200_M15.csv",
+      "family": "GainX",
+      "param": 1200,
+      "tf": "M15",
+      "verdict": "MATCHES_SPEC",
+      "checks": [
+        {
+          "check": "down_bias",
+          "value": 0.42706462496755776,
+          "expected_range": [
+            0.05,
+            0.45
+          ],
+          "unit": "",
+          "status": "PASS"
+        },
+        {
+          "check": "jumps_present",
+          "value": 44,
+          "expected_range": [
+            20,
+            1000000000
+          ],
+          "unit": "events",
+          "status": "PASS"
+        },
+        {
+          "check": "jump_interval",
+          "value": 1174.0,
+          "expected_range": [
+            960.0,
+            1440.0
+          ],
+          "unit": "bars",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "file": "OHLC_GainX 1200_M5.csv",
+      "family": "GainX",
+      "param": 1200,
+      "tf": "M5",
+      "verdict": "DEVIATES_FROM_SPEC",
+      "checks": [
+        {
+          "check": "down_bias",
+          "value": 0.22101221012210123,
+          "expected_range": [
+            0.05,
+            0.45
+          ],
+          "unit": "",
+          "status": "PASS"
+        },
+        {
+          "check": "jumps_present",
+          "value": 119,
+          "expected_range": [
+            20,
+            1000000000
+          ],
+          "unit": "events",
+          "status": "PASS"
+        },
+        {
+          "check": "jump_interval",
+          "value": 517.5,
+          "expected_range": [
+            960.0,
+            1440.0
+          ],
+          "unit": "bars",
+          "status": "FAIL"
+        }
+      ]
+    },
+    {
+      "file": "OHLC_GainX 400_M1.csv",
+      "family": "GainX",
+      "param": 400,
+      "tf": "M1",
+      "verdict": "MATCHES_SPEC",
+      "checks": [
+        {
+          "check": "down_bias",
+          "value": 0.14044140441404415,
+          "expected_range": [
+            0.05,
+            0.45
+          ],
+          "unit": "",
+          "status": "PASS"
+        },
+        {
+          "check": "jumps_present",
+          "value": 135,
+          "expected_range": [
+            20,
+            1000000000
+          ],
+          "unit": "events",
+          "status": "PASS"
+        },
+        {
+          "check": "jump_interval",
+          "value": 429.5,
+          "expected_range": [
+            320.0,
+            480.0
+          ],
+          "unit": "bars",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "file": "OHLC_GainX 400_M15.csv",
+      "family": "GainX",
+      "param": 400,
+      "tf": "M15",
+      "verdict": "DEVIATES_FROM_SPEC",
+      "checks": [
+        {
+          "check": "down_bias",
+          "value": 0.4507764490948347,
+          "expected_range": [
+            0.05,
+            0.45
+          ],
+          "unit": "",
+          "status": "FAIL"
+        },
+        {
+          "check": "jumps_present",
+          "value": 2,
+          "expected_range": [
+            20,
+            1000000000
+          ],
+          "unit": "events",
+          "status": "FAIL"
+        },
+        {
+          "check": "jump_interval",
+          "value": null,
+          "expected_range": [
+            320.0,
+            480.0
+          ],
+          "unit": "bars",
+          "status": "MISSING"
+        }
+      ]
+    },
+    {
+      "file": "OHLC_GainX 400_M5.csv",
+      "family": "GainX",
+      "param": 400,
+      "tf": "M5",
+      "verdict": "DEVIATES_FROM_SPEC",
+      "checks": [
+        {
+          "check": "down_bias",
+          "value": 0.42887575384800025,
+          "expected_range": [
+            0.05,
+            0.45
+          ],
+          "unit": "",
+          "status": "PASS"
+        },
+        {
+          "check": "jumps_present",
+          "value": 29,
+          "expected_range": [
+            20,
+            1000000000
+          ],
+          "unit": "events",
+          "status": "PASS"
+        },
+        {
+          "check": "jump_interval",
+          "value": 2355.0,
+          "expected_range": [
+            320.0,
+            480.0
+          ],
+          "unit": "bars",
+          "status": "FAIL"
+        }
+      ]
+    },
+    {
+      "file": "OHLC_GainX 600_M1.csv",
+      "family": "GainX",
+      "param": 600,
+      "tf": "M1",
+      "verdict": "DEVIATES_FROM_SPEC",
+      "checks": [
+        {
+          "check": "down_bias",
+          "value": 0.0960109601096011,
+          "expected_range": [
+            0.05,
+            0.45
+          ],
+          "unit": "",
+          "status": "PASS"
+        },
+        {
+          "check": "jumps_present",
+          "value": 245,
+          "expected_range": [
+            20,
+            1000000000
+          ],
+          "unit": "events",
+          "status": "PASS"
+        },
+        {
+          "check": "jump_interval",
+          "value": 308.5,
+          "expected_range": [
+            480.0,
+            720.0
+          ],
+          "unit": "bars",
+          "status": "FAIL"
+        }
+      ]
+    },
+    {
+      "file": "OHLC_GainX 600_M15.csv",
+      "family": "GainX",
+      "param": 600,
+      "tf": "M15",
+      "verdict": "DEVIATES_FROM_SPEC",
+      "checks": [
+        {
+          "check": "down_bias",
+          "value": 0.4366245388974102,
+          "expected_range": [
+            0.05,
+            0.45
+          ],
+          "unit": "",
+          "status": "PASS"
+        },
+        {
+          "check": "jumps_present",
+          "value": 6,
+          "expected_range": [
+            20,
+            1000000000
+          ],
+          "unit": "events",
+          "status": "FAIL"
+        },
+        {
+          "check": "jump_interval",
+          "value": 14372.0,
+          "expected_range": [
+            480.0,
+            720.0
+          ],
+          "unit": "bars",
+          "status": "FAIL"
+        }
+      ]
+    },
+    {
+      "file": "OHLC_GainX 600_M5.csv",
+      "family": "GainX",
+      "param": 600,
+      "tf": "M5",
+      "verdict": "DEVIATES_FROM_SPEC",
+      "checks": [
+        {
+          "check": "down_bias",
+          "value": 0.3947539475394754,
+          "expected_range": [
+            0.05,
+            0.45
+          ],
+          "unit": "",
+          "status": "PASS"
+        },
+        {
+          "check": "jumps_present",
+          "value": 65,
+          "expected_range": [
+            20,
+            1000000000
+          ],
+          "unit": "events",
+          "status": "PASS"
+        },
+        {
+          "check": "jump_interval",
+          "value": 929.5,
+          "expected_range": [
+            480.0,
+            720.0
+          ],
+          "unit": "bars",
+          "status": "FAIL"
+        }
+      ]
+    },
+    {
+      "file": "OHLC_GainX 800_M1.csv",
+      "family": "GainX",
+      "param": 800,
+      "tf": "M1",
+      "verdict": "DEVIATES_FROM_SPEC",
+      "checks": [
+        {
+          "check": "down_bias",
+          "value": 0.07273072730727308,
+          "expected_range": [
+            0.05,
+            0.45
+          ],
+          "unit": "",
+          "status": "PASS"
+        },
+        {
+          "check": "jumps_present",
+          "value": 390,
+          "expected_range": [
+            20,
+            1000000000
+          ],
+          "unit": "events",
+          "status": "PASS"
+        },
+        {
+          "check": "jump_interval",
+          "value": 164.0,
+          "expected_range": [
+            640.0,
+            960.0
+          ],
+          "unit": "bars",
+          "status": "FAIL"
+        }
+      ]
+    },
+    {
+      "file": "OHLC_GainX 800_M15.csv",
+      "family": "GainX",
+      "param": 800,
+      "tf": "M15",
+      "verdict": "DEVIATES_FROM_SPEC",
+      "checks": [
+        {
+          "check": "down_bias",
+          "value": 0.4263499906575041,
+          "expected_range": [
+            0.05,
+            0.45
+          ],
+          "unit": "",
+          "status": "PASS"
+        },
+        {
+          "check": "jumps_present",
+          "value": 1,
+          "expected_range": [
+            20,
+            1000000000
+          ],
+          "unit": "events",
+          "status": "FAIL"
+        },
+        {
+          "check": "jump_interval",
+          "value": null,
+          "expected_range": [
+            640.0,
+            960.0
+          ],
+          "unit": "bars",
+          "status": "MISSING"
+        }
+      ]
+    },
+    {
+      "file": "OHLC_GainX 800_M5.csv",
+      "family": "GainX",
+      "param": 800,
+      "tf": "M5",
+      "verdict": "MATCHES_SPEC",
+      "checks": [
+        {
+          "check": "down_bias",
+          "value": 0.3143231432314323,
+          "expected_range": [
+            0.05,
+            0.45
+          ],
+          "unit": "",
+          "status": "PASS"
+        },
+        {
+          "check": "jumps_present",
+          "value": 93,
+          "expected_range": [
+            20,
+            1000000000
+          ],
+          "unit": "events",
+          "status": "PASS"
+        },
+        {
+          "check": "jump_interval",
+          "value": 753.0,
+          "expected_range": [
+            640.0,
+            960.0
+          ],
+          "unit": "bars",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "file": "OHLC_GainX 999_M1.csv",
+      "family": "GainX",
+      "param": 999,
+      "tf": "M1",
+      "verdict": "DEVIATES_FROM_SPEC",
+      "checks": [
+        {
+          "check": "down_bias",
+          "value": 0.05978059780597806,
+          "expected_range": [
+            0.05,
+            0.45
+          ],
+          "unit": "",
+          "status": "PASS"
+        },
+        {
+          "check": "jumps_present",
+          "value": 498,
+          "expected_range": [
+            20,
+            1000000000
+          ],
+          "unit": "events",
+          "status": "PASS"
+        },
+        {
+          "check": "jump_interval",
+          "value": 144.0,
+          "expected_range": [
+            799.2,
+            1198.8
+          ],
+          "unit": "bars",
+          "status": "FAIL"
+        }
+      ]
+    },
+    {
+      "file": "OHLC_GainX 999_M15.csv",
+      "family": "GainX",
+      "param": 999,
+      "tf": "M15",
+      "verdict": "DEVIATES_FROM_SPEC",
+      "checks": [
+        {
+          "check": "down_bias",
+          "value": 0.4271336400856878,
+          "expected_range": [
+            0.05,
+            0.45
+          ],
+          "unit": "",
+          "status": "PASS"
+        },
+        {
+          "check": "jumps_present",
+          "value": 5,
+          "expected_range": [
+            20,
+            1000000000
+          ],
+          "unit": "events",
+          "status": "FAIL"
+        },
+        {
+          "check": "jump_interval",
+          "value": 19805.0,
+          "expected_range": [
+            799.2,
+            1198.8
+          ],
+          "unit": "bars",
+          "status": "FAIL"
+        }
+      ]
+    },
+    {
+      "file": "OHLC_GainX 999_M5.csv",
+      "family": "GainX",
+      "param": 999,
+      "tf": "M5",
+      "verdict": "DEVIATES_FROM_SPEC",
+      "checks": [
+        {
+          "check": "down_bias",
+          "value": 0.25880258802588024,
+          "expected_range": [
+            0.05,
+            0.45
+          ],
+          "unit": "",
+          "status": "PASS"
+        },
+        {
+          "check": "jumps_present",
+          "value": 113,
+          "expected_range": [
+            20,
+            1000000000
+          ],
+          "unit": "events",
+          "status": "PASS"
+        },
+        {
+          "check": "jump_interval",
+          "value": 694.0,
+          "expected_range": [
+            799.2,
+            1198.8
+          ],
+          "unit": "bars",
+          "status": "FAIL"
+        }
+      ]
+    },
+    {
+      "file": "OHLC_MAX GainX 1000_M1.csv",
+      "family": "GainX",
+      "param": 1000,
+      "tf": "M1",
+      "verdict": "DEVIATES_FROM_SPEC",
+      "checks": [
+        {
+          "check": "down_bias",
+          "value": 0.12024120241202411,
+          "expected_range": [
+            0.05,
+            0.45
+          ],
+          "unit": "",
+          "status": "PASS"
+        },
+        {
+          "check": "jumps_present",
+          "value": 10137,
+          "expected_range": [
+            20,
+            1000000000
+          ],
+          "unit": "events",
+          "status": "PASS"
+        },
+        {
+          "check": "jump_interval",
+          "value": 9.0,
+          "expected_range": [
+            800.0,
+            1200.0
+          ],
+          "unit": "bars",
+          "status": "FAIL"
+        }
+      ]
+    },
+    {
+      "file": "OHLC_MAX GainX 1000_M15.csv",
+      "family": "GainX",
+      "param": 1000,
+      "tf": "M15",
+      "verdict": "DEVIATES_FROM_SPEC",
+      "checks": [
+        {
+          "check": "down_bias",
+          "value": 0.5254701895987208,
+          "expected_range": [
+            0.05,
+            0.45
+          ],
+          "unit": "",
+          "status": "FAIL"
+        },
+        {
+          "check": "jumps_present",
+          "value": 0,
+          "expected_range": [
+            20,
+            1000000000
+          ],
+          "unit": "events",
+          "status": "FAIL"
+        },
+        {
+          "check": "jump_interval",
+          "value": null,
+          "expected_range": [
+            800.0,
+            1200.0
+          ],
+          "unit": "bars",
+          "status": "MISSING"
+        }
+      ]
+    },
+    {
+      "file": "OHLC_MAX GainX 1000_M5.csv",
+      "family": "GainX",
+      "param": 1000,
+      "tf": "M5",
+      "verdict": "DEVIATES_FROM_SPEC",
+      "checks": [
+        {
+          "check": "down_bias",
+          "value": 0.4907994923857868,
+          "expected_range": [
+            0.05,
+            0.45
+          ],
+          "unit": "",
+          "status": "FAIL"
+        },
+        {
+          "check": "jumps_present",
+          "value": 0,
+          "expected_range": [
+            20,
+            1000000000
+          ],
+          "unit": "events",
+          "status": "FAIL"
+        },
+        {
+          "check": "jump_interval",
+          "value": null,
+          "expected_range": [
+            800.0,
+            1200.0
+          ],
+          "unit": "bars",
+          "status": "MISSING"
+        }
+      ]
+    },
+    {
+      "file": "OHLC_MAX GainX 2000_M1.csv",
+      "family": "GainX",
+      "param": 2000,
+      "tf": "M1",
+      "verdict": "DEVIATES_FROM_SPEC",
+      "checks": [
+        {
+          "check": "down_bias",
+          "value": 0.07322073220732207,
+          "expected_range": [
+            0.05,
+            0.45
+          ],
+          "unit": "",
+          "status": "PASS"
+        },
+        {
+          "check": "jumps_present",
+          "value": 6740,
+          "expected_range": [
+            20,
+            1000000000
+          ],
+          "unit": "events",
+          "status": "PASS"
+        },
+        {
+          "check": "jump_interval",
+          "value": 13.0,
+          "expected_range": [
+            1600.0,
+            2400.0
+          ],
+          "unit": "bars",
+          "status": "FAIL"
+        }
+      ]
+    },
+    {
+      "file": "OHLC_MAX GainX 2000_M15.csv",
+      "family": "GainX",
+      "param": 2000,
+      "tf": "M15",
+      "verdict": "DEVIATES_FROM_SPEC",
+      "checks": [
+        {
+          "check": "down_bias",
+          "value": 0.5502550826163101,
+          "expected_range": [
+            0.05,
+            0.45
+          ],
+          "unit": "",
+          "status": "FAIL"
+        },
+        {
+          "check": "jumps_present",
+          "value": 0,
+          "expected_range": [
+            20,
+            1000000000
+          ],
+          "unit": "events",
+          "status": "FAIL"
+        },
+        {
+          "check": "jump_interval",
+          "value": null,
+          "expected_range": [
+            1600.0,
+            2400.0
+          ],
+          "unit": "bars",
+          "status": "MISSING"
+        }
+      ]
+    },
+    {
+      "file": "OHLC_MAX GainX 2000_M5.csv",
+      "family": "GainX",
+      "param": 2000,
+      "tf": "M5",
+      "verdict": "DEVIATES_FROM_SPEC",
+      "checks": [
+        {
+          "check": "down_bias",
+          "value": 0.3385152284263959,
+          "expected_range": [
+            0.05,
+            0.45
+          ],
+          "unit": "",
+          "status": "PASS"
+        },
+        {
+          "check": "jumps_present",
+          "value": 168,
+          "expected_range": [
+            20,
+            1000000000
+          ],
+          "unit": "events",
+          "status": "PASS"
+        },
+        {
+          "check": "jump_interval",
+          "value": 95.0,
+          "expected_range": [
+            1600.0,
+            2400.0
+          ],
+          "unit": "bars",
+          "status": "FAIL"
+        }
+      ]
+    },
+    {
+      "file": "OHLC_MAX PainX 1000_M1.csv",
+      "family": "PainX",
+      "param": 1000,
+      "tf": "M1",
+      "verdict": "DEVIATES_FROM_SPEC",
+      "checks": [
+        {
+          "check": "up_bias",
+          "value": 0.8800388003880039,
+          "expected_range": [
+            0.55,
+            0.95
+          ],
+          "unit": "",
+          "status": "PASS"
+        },
+        {
+          "check": "jumps_present",
+          "value": 10112,
+          "expected_range": [
+            20,
+            1000000000
+          ],
+          "unit": "events",
+          "status": "PASS"
+        },
+        {
+          "check": "jump_interval",
+          "value": 9.0,
+          "expected_range": [
+            800.0,
+            1200.0
+          ],
+          "unit": "bars",
+          "status": "FAIL"
+        }
+      ]
+    },
+    {
+      "file": "OHLC_MAX PainX 1000_M15.csv",
+      "family": "PainX",
+      "param": 1000,
+      "tf": "M15",
+      "verdict": "DEVIATES_FROM_SPEC",
+      "checks": [
+        {
+          "check": "up_bias",
+          "value": 0.47814665346836216,
+          "expected_range": [
+            0.55,
+            0.95
+          ],
+          "unit": "",
+          "status": "FAIL"
+        },
+        {
+          "check": "jumps_present",
+          "value": 0,
+          "expected_range": [
+            20,
+            1000000000
+          ],
+          "unit": "events",
+          "status": "FAIL"
+        },
+        {
+          "check": "jump_interval",
+          "value": null,
+          "expected_range": [
+            800.0,
+            1200.0
+          ],
+          "unit": "bars",
+          "status": "MISSING"
+        }
+      ]
+    },
+    {
+      "file": "OHLC_MAX PainX 1000_M5.csv",
+      "family": "PainX",
+      "param": 1000,
+      "tf": "M5",
+      "verdict": "DEVIATES_FROM_SPEC",
+      "checks": [
+        {
+          "check": "up_bias",
+          "value": 0.5112944162436548,
+          "expected_range": [
+            0.55,
+            0.95
+          ],
+          "unit": "",
+          "status": "FAIL"
+        },
+        {
+          "check": "jumps_present",
+          "value": 0,
+          "expected_range": [
+            20,
+            1000000000
+          ],
+          "unit": "events",
+          "status": "FAIL"
+        },
+        {
+          "check": "jump_interval",
+          "value": null,
+          "expected_range": [
+            800.0,
+            1200.0
+          ],
+          "unit": "bars",
+          "status": "MISSING"
+        }
+      ]
+    },
+    {
+      "file": "OHLC_MAX PainX 2000_M1.csv",
+      "family": "PainX",
+      "param": 2000,
+      "tf": "M1",
+      "verdict": "DEVIATES_FROM_SPEC",
+      "checks": [
+        {
+          "check": "up_bias",
+          "value": 0.9256692566925669,
+          "expected_range": [
+            0.55,
+            0.95
+          ],
+          "unit": "",
+          "status": "PASS"
+        },
+        {
+          "check": "jumps_present",
+          "value": 6843,
+          "expected_range": [
+            20,
+            1000000000
+          ],
+          "unit": "events",
+          "status": "PASS"
+        },
+        {
+          "check": "jump_interval",
+          "value": 12.0,
+          "expected_range": [
+            1600.0,
+            2400.0
+          ],
+          "unit": "bars",
+          "status": "FAIL"
+        }
+      ]
+    },
+    {
+      "file": "OHLC_MAX PainX 2000_M15.csv",
+      "family": "PainX",
+      "param": 2000,
+      "tf": "M15",
+      "verdict": "DEVIATES_FROM_SPEC",
+      "checks": [
+        {
+          "check": "up_bias",
+          "value": 0.4466230107363131,
+          "expected_range": [
+            0.55,
+            0.95
+          ],
+          "unit": "",
+          "status": "FAIL"
+        },
+        {
+          "check": "jumps_present",
+          "value": 37,
+          "expected_range": [
+            20,
+            1000000000
+          ],
+          "unit": "events",
+          "status": "PASS"
+        },
+        {
+          "check": "jump_interval",
+          "value": 46.5,
+          "expected_range": [
+            1600.0,
+            2400.0
+          ],
+          "unit": "bars",
+          "status": "FAIL"
+        }
+      ]
+    },
+    {
+      "file": "OHLC_MAX PainX 2000_M5.csv",
+      "family": "PainX",
+      "param": 2000,
+      "tf": "M5",
+      "verdict": "DEVIATES_FROM_SPEC",
+      "checks": [
+        {
+          "check": "up_bias",
+          "value": 0.6621192893401016,
+          "expected_range": [
+            0.55,
+            0.95
+          ],
+          "unit": "",
+          "status": "PASS"
+        },
+        {
+          "check": "jumps_present",
+          "value": 605,
+          "expected_range": [
+            20,
+            1000000000
+          ],
+          "unit": "events",
+          "status": "PASS"
+        },
+        {
+          "check": "jump_interval",
+          "value": 13.0,
+          "expected_range": [
+            1600.0,
+            2400.0
+          ],
+          "unit": "bars",
+          "status": "FAIL"
+        }
+      ]
+    },
+    {
+      "file": "OHLC_PainX 1200_M1.csv",
+      "family": "PainX",
+      "param": 1200,
+      "tf": "M1",
+      "verdict": "DEVIATES_FROM_SPEC",
+      "checks": [
+        {
+          "check": "up_bias",
+          "value": 0.950359503595036,
+          "expected_range": [
+            0.55,
+            0.95
+          ],
+          "unit": "",
+          "status": "FAIL"
+        },
+        {
+          "check": "jumps_present",
+          "value": 682,
+          "expected_range": [
+            20,
+            1000000000
+          ],
+          "unit": "events",
+          "status": "PASS"
+        },
+        {
+          "check": "jump_interval",
+          "value": 112.0,
+          "expected_range": [
+            960.0,
+            1440.0
+          ],
+          "unit": "bars",
+          "status": "FAIL"
+        }
+      ]
+    },
+    {
+      "file": "OHLC_PainX 1200_M15.csv",
+      "family": "PainX",
+      "param": 1200,
+      "tf": "M15",
+      "verdict": "DEVIATES_FROM_SPEC",
+      "checks": [
+        {
+          "check": "up_bias",
+          "value": 0.5705432311509275,
+          "expected_range": [
+            0.55,
+            0.95
+          ],
+          "unit": "",
+          "status": "PASS"
+        },
+        {
+          "check": "jumps_present",
+          "value": 34,
+          "expected_range": [
+            20,
+            1000000000
+          ],
+          "unit": "events",
+          "status": "PASS"
+        },
+        {
+          "check": "jump_interval",
+          "value": 2574.0,
+          "expected_range": [
+            960.0,
+            1440.0
+          ],
+          "unit": "bars",
+          "status": "FAIL"
+        }
+      ]
+    },
+    {
+      "file": "OHLC_PainX 1200_M5.csv",
+      "family": "PainX",
+      "param": 1200,
+      "tf": "M5",
+      "verdict": "DEVIATES_FROM_SPEC",
+      "checks": [
+        {
+          "check": "up_bias",
+          "value": 0.7776477764777647,
+          "expected_range": [
+            0.55,
+            0.95
+          ],
+          "unit": "",
+          "status": "PASS"
+        },
+        {
+          "check": "jumps_present",
+          "value": 112,
+          "expected_range": [
+            20,
+            1000000000
+          ],
+          "unit": "events",
+          "status": "PASS"
+        },
+        {
+          "check": "jump_interval",
+          "value": 614.0,
+          "expected_range": [
+            960.0,
+            1440.0
+          ],
+          "unit": "bars",
+          "status": "FAIL"
+        }
+      ]
+    },
+    {
+      "file": "OHLC_PainX 400_M1.csv",
+      "family": "PainX",
+      "param": 400,
+      "tf": "M1",
+      "verdict": "DEVIATES_FROM_SPEC",
+      "checks": [
+        {
+          "check": "up_bias",
+          "value": 0.8600186001860018,
+          "expected_range": [
+            0.55,
+            0.95
+          ],
+          "unit": "",
+          "status": "PASS"
+        },
+        {
+          "check": "jumps_present",
+          "value": 205,
+          "expected_range": [
+            20,
+            1000000000
+          ],
+          "unit": "events",
+          "status": "PASS"
+        },
+        {
+          "check": "jump_interval",
+          "value": 308.5,
+          "expected_range": [
+            320.0,
+            480.0
+          ],
+          "unit": "bars",
+          "status": "FAIL"
+        }
+      ]
+    },
+    {
+      "file": "OHLC_PainX 400_M15.csv",
+      "family": "PainX",
+      "param": 400,
+      "tf": "M15",
+      "verdict": "DEVIATES_FROM_SPEC",
+      "checks": [
+        {
+          "check": "up_bias",
+          "value": 0.5507333630899862,
+          "expected_range": [
+            0.55,
+            0.95
+          ],
+          "unit": "",
+          "status": "PASS"
+        },
+        {
+          "check": "jumps_present",
+          "value": 3,
+          "expected_range": [
+            20,
+            1000000000
+          ],
+          "unit": "events",
+          "status": "FAIL"
+        },
+        {
+          "check": "jump_interval",
+          "value": 28794.0,
+          "expected_range": [
+            320.0,
+            480.0
+          ],
+          "unit": "bars",
+          "status": "FAIL"
+        }
+      ]
+    },
+    {
+      "file": "OHLC_PainX 400_M5.csv",
+      "family": "PainX",
+      "param": 400,
+      "tf": "M5",
+      "verdict": "DEVIATES_FROM_SPEC",
+      "checks": [
+        {
+          "check": "up_bias",
+          "value": 0.5715628813186373,
+          "expected_range": [
+            0.55,
+            0.95
+          ],
+          "unit": "",
+          "status": "PASS"
+        },
+        {
+          "check": "jumps_present",
+          "value": 36,
+          "expected_range": [
+            20,
+            1000000000
+          ],
+          "unit": "events",
+          "status": "PASS"
+        },
+        {
+          "check": "jump_interval",
+          "value": 2106.0,
+          "expected_range": [
+            320.0,
+            480.0
+          ],
+          "unit": "bars",
+          "status": "FAIL"
+        }
+      ]
+    },
+    {
+      "file": "OHLC_PainX 600_M1.csv",
+      "family": "PainX",
+      "param": 600,
+      "tf": "M1",
+      "verdict": "DEVIATES_FROM_SPEC",
+      "checks": [
+        {
+          "check": "up_bias",
+          "value": 0.905089050890509,
+          "expected_range": [
+            0.55,
+            0.95
+          ],
+          "unit": "",
+          "status": "PASS"
+        },
+        {
+          "check": "jumps_present",
+          "value": 267,
+          "expected_range": [
+            20,
+            1000000000
+          ],
+          "unit": "events",
+          "status": "PASS"
+        },
+        {
+          "check": "jump_interval",
+          "value": 265.0,
+          "expected_range": [
+            480.0,
+            720.0
+          ],
+          "unit": "bars",
+          "status": "FAIL"
+        }
+      ]
+    },
+    {
+      "file": "OHLC_PainX 600_M15.csv",
+      "family": "PainX",
+      "param": 600,
+      "tf": "M15",
+      "verdict": "DEVIATES_FROM_SPEC",
+      "checks": [
+        {
+          "check": "up_bias",
+          "value": 0.5687900107751791,
+          "expected_range": [
+            0.55,
+            0.95
+          ],
+          "unit": "",
+          "status": "PASS"
+        },
+        {
+          "check": "jumps_present",
+          "value": 4,
+          "expected_range": [
+            20,
+            1000000000
+          ],
+          "unit": "events",
+          "status": "FAIL"
+        },
+        {
+          "check": "jump_interval",
+          "value": 10245.0,
+          "expected_range": [
+            480.0,
+            720.0
+          ],
+          "unit": "bars",
+          "status": "FAIL"
+        }
+      ]
+    },
+    {
+      "file": "OHLC_PainX 600_M5.csv",
+      "family": "PainX",
+      "param": 600,
+      "tf": "M5",
+      "verdict": "DEVIATES_FROM_SPEC",
+      "checks": [
+        {
+          "check": "up_bias",
+          "value": 0.6059721194423888,
+          "expected_range": [
+            0.55,
+            0.95
+          ],
+          "unit": "",
+          "status": "PASS"
+        },
+        {
+          "check": "jumps_present",
+          "value": 67,
+          "expected_range": [
+            20,
+            1000000000
+          ],
+          "unit": "events",
+          "status": "PASS"
+        },
+        {
+          "check": "jump_interval",
+          "value": 846.0,
+          "expected_range": [
+            480.0,
+            720.0
+          ],
+          "unit": "bars",
+          "status": "FAIL"
+        }
+      ]
+    },
+    {
+      "file": "OHLC_PainX 800_M1.csv",
+      "family": "PainX",
+      "param": 800,
+      "tf": "M1",
+      "verdict": "DEVIATES_FROM_SPEC",
+      "checks": [
+        {
+          "check": "up_bias",
+          "value": 0.9275092750927509,
+          "expected_range": [
+            0.55,
+            0.95
+          ],
+          "unit": "",
+          "status": "PASS"
+        },
+        {
+          "check": "jumps_present",
+          "value": 386,
+          "expected_range": [
+            20,
+            1000000000
+          ],
+          "unit": "events",
+          "status": "PASS"
+        },
+        {
+          "check": "jump_interval",
+          "value": 175.0,
+          "expected_range": [
+            640.0,
+            960.0
+          ],
+          "unit": "bars",
+          "status": "FAIL"
+        }
+      ]
+    },
+    {
+      "file": "OHLC_PainX 800_M15.csv",
+      "family": "PainX",
+      "param": 800,
+      "tf": "M15",
+      "verdict": "DEVIATES_FROM_SPEC",
+      "checks": [
+        {
+          "check": "up_bias",
+          "value": 0.5748066642445633,
+          "expected_range": [
+            0.55,
+            0.95
+          ],
+          "unit": "",
+          "status": "PASS"
+        },
+        {
+          "check": "jumps_present",
+          "value": 0,
+          "expected_range": [
+            20,
+            1000000000
+          ],
+          "unit": "events",
+          "status": "FAIL"
+        },
+        {
+          "check": "jump_interval",
+          "value": null,
+          "expected_range": [
+            640.0,
+            960.0
+          ],
+          "unit": "bars",
+          "status": "MISSING"
+        }
+      ]
+    },
+    {
+      "file": "OHLC_PainX 800_M5.csv",
+      "family": "PainX",
+      "param": 800,
+      "tf": "M5",
+      "verdict": "MATCHES_SPEC",
+      "checks": [
+        {
+          "check": "up_bias",
+          "value": 0.6880168801688017,
+          "expected_range": [
+            0.55,
+            0.95
+          ],
+          "unit": "",
+          "status": "PASS"
+        },
+        {
+          "check": "jumps_present",
+          "value": 98,
+          "expected_range": [
+            20,
+            1000000000
+          ],
+          "unit": "events",
+          "status": "PASS"
+        },
+        {
+          "check": "jump_interval",
+          "value": 646.0,
+          "expected_range": [
+            640.0,
+            960.0
+          ],
+          "unit": "bars",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "file": "OHLC_PlusX 1_M1.csv",
+      "family": "PlusX",
+      "param": 1,
+      "tf": "M1",
+      "verdict": "DEVIATES_FROM_SPEC",
+      "checks": [
+        {
+          "check": "arithmetic_steps",
+          "value": "growing",
+          "expected_range": [
+            "arithmetic"
+          ],
+          "unit": "",
+          "status": "FAIL"
+        }
+      ]
+    },
+    {
+      "file": "OHLC_PlusX 1_M15.csv",
+      "family": "PlusX",
+      "param": 1,
+      "tf": "M15",
+      "verdict": "DEVIATES_FROM_SPEC",
+      "checks": [
+        {
+          "check": "arithmetic_steps",
+          "value": "growing",
+          "expected_range": [
+            "arithmetic"
+          ],
+          "unit": "",
+          "status": "FAIL"
+        }
+      ]
+    },
+    {
+      "file": "OHLC_PlusX 1_M5.csv",
+      "family": "PlusX",
+      "param": 1,
+      "tf": "M5",
+      "verdict": "DEVIATES_FROM_SPEC",
+      "checks": [
+        {
+          "check": "arithmetic_steps",
+          "value": "growing",
+          "expected_range": [
+            "arithmetic"
+          ],
+          "unit": "",
+          "status": "FAIL"
+        }
+      ]
+    },
+    {
+      "file": "OHLC_SFX Vol 20_M1.csv",
+      "family": "SFX Vol",
+      "param": 20,
+      "tf": "M1",
+      "verdict": "DEVIATES_FROM_SPEC",
+      "checks": [
+        {
+          "check": "news_cycle",
+          "value": 204.8991769547325,
+          "expected_range": [
+            15,
+            45
+          ],
+          "unit": "min",
+          "status": "FAIL"
+        },
+        {
+          "check": "jumps_present",
+          "value": null,
+          "expected_range": [
+            5,
+            1000000000
+          ],
+          "unit": "events",
+          "status": "MISSING"
+        }
+      ]
+    },
+    {
+      "file": "OHLC_SFX Vol 20_M15.csv",
+      "family": "SFX Vol",
+      "param": 20,
+      "tf": "M15",
+      "verdict": "DEVIATES_FROM_SPEC",
+      "checks": [
+        {
+          "check": "news_cycle",
+          "value": 2151.8518518518517,
+          "expected_range": [
+            15,
+            45
+          ],
+          "unit": "min",
+          "status": "FAIL"
+        },
+        {
+          "check": "jumps_present",
+          "value": null,
+          "expected_range": [
+            5,
+            1000000000
+          ],
+          "unit": "events",
+          "status": "MISSING"
+        }
+      ]
+    },
+    {
+      "file": "OHLC_SFX Vol 20_M5.csv",
+      "family": "SFX Vol",
+      "param": 20,
+      "tf": "M5",
+      "verdict": "DEVIATES_FROM_SPEC",
+      "checks": [
+        {
+          "check": "news_cycle",
+          "value": 875.7314814814815,
+          "expected_range": [
+            15,
+            45
+          ],
+          "unit": "min",
+          "status": "FAIL"
+        },
+        {
+          "check": "jumps_present",
+          "value": null,
+          "expected_range": [
+            5,
+            1000000000
+          ],
+          "unit": "events",
+          "status": "MISSING"
+        }
+      ]
+    },
+    {
+      "file": "OHLC_SFX Vol 40_M1.csv",
+      "family": "SFX Vol",
+      "param": 40,
+      "tf": "M1",
+      "verdict": "DEVIATES_FROM_SPEC",
+      "checks": [
+        {
+          "check": "news_cycle",
+          "value": 213.37687366167023,
+          "expected_range": [
+            15,
+            45
+          ],
+          "unit": "min",
+          "status": "FAIL"
+        },
+        {
+          "check": "jumps_present",
+          "value": null,
+          "expected_range": [
+            5,
+            1000000000
+          ],
+          "unit": "events",
+          "status": "MISSING"
+        }
+      ]
+    },
+    {
+      "file": "OHLC_SFX Vol 40_M15.csv",
+      "family": "SFX Vol",
+      "param": 40,
+      "tf": "M15",
+      "verdict": "DEVIATES_FROM_SPEC",
+      "checks": [
+        {
+          "check": "news_cycle",
+          "value": 3454.0185676392575,
+          "expected_range": [
+            15,
+            45
+          ],
+          "unit": "min",
+          "status": "FAIL"
+        },
+        {
+          "check": "jumps_present",
+          "value": null,
+          "expected_range": [
+            5,
+            1000000000
+          ],
+          "unit": "events",
+          "status": "MISSING"
+        }
+      ]
+    },
+    {
+      "file": "OHLC_SFX Vol 40_M5.csv",
+      "family": "SFX Vol",
+      "param": 40,
+      "tf": "M5",
+      "verdict": "DEVIATES_FROM_SPEC",
+      "checks": [
+        {
+          "check": "news_cycle",
+          "value": 997.4750499001996,
+          "expected_range": [
+            15,
+            45
+          ],
+          "unit": "min",
+          "status": "FAIL"
+        },
+        {
+          "check": "jumps_present",
+          "value": null,
+          "expected_range": [
+            5,
+            1000000000
+          ],
+          "unit": "events",
+          "status": "MISSING"
+        }
+      ]
+    },
+    {
+      "file": "OHLC_SFX Vol 60_M1.csv",
+      "family": "SFX Vol",
+      "param": 60,
+      "tf": "M1",
+      "verdict": "DEVIATES_FROM_SPEC",
+      "checks": [
+        {
+          "check": "news_cycle",
+          "value": 231.69859813084113,
+          "expected_range": [
+            15,
+            45
+          ],
+          "unit": "min",
+          "status": "FAIL"
+        },
+        {
+          "check": "jumps_present",
+          "value": null,
+          "expected_range": [
+            5,
+            1000000000
+          ],
+          "unit": "events",
+          "status": "MISSING"
+        }
+      ]
+    },
+    {
+      "file": "OHLC_SFX Vol 60_M15.csv",
+      "family": "SFX Vol",
+      "param": 60,
+      "tf": "M15",
+      "verdict": "DEVIATES_FROM_SPEC",
+      "checks": [
+        {
+          "check": "news_cycle",
+          "value": 1216.6607142857142,
+          "expected_range": [
+            15,
+            45
+          ],
+          "unit": "min",
+          "status": "FAIL"
+        },
+        {
+          "check": "jumps_present",
+          "value": null,
+          "expected_range": [
+            5,
+            1000000000
+          ],
+          "unit": "events",
+          "status": "MISSING"
+        }
+      ]
+    },
+    {
+      "file": "OHLC_SFX Vol 60_M5.csv",
+      "family": "SFX Vol",
+      "param": 60,
+      "tf": "M5",
+      "verdict": "DEVIATES_FROM_SPEC",
+      "checks": [
+        {
+          "check": "news_cycle",
+          "value": 774.4903581267217,
+          "expected_range": [
+            15,
+            45
+          ],
+          "unit": "min",
+          "status": "FAIL"
+        },
+        {
+          "check": "jumps_present",
+          "value": null,
+          "expected_range": [
+            5,
+            1000000000
+          ],
+          "unit": "events",
+          "status": "MISSING"
+        }
+      ]
+    },
+    {
+      "file": "OHLC_SFX Vol 80_M1.csv",
+      "family": "SFX Vol",
+      "param": 80,
+      "tf": "M1",
+      "verdict": "DEVIATES_FROM_SPEC",
+      "checks": [
+        {
+          "check": "news_cycle",
+          "value": 168.99216710182768,
+          "expected_range": [
+            15,
+            45
+          ],
+          "unit": "min",
+          "status": "FAIL"
+        },
+        {
+          "check": "jumps_present",
+          "value": null,
+          "expected_range": [
+            5,
+            1000000000
+          ],
+          "unit": "events",
+          "status": "MISSING"
+        }
+      ]
+    },
+    {
+      "file": "OHLC_SFX Vol 80_M15.csv",
+      "family": "SFX Vol",
+      "param": 80,
+      "tf": "M15",
+      "verdict": "DEVIATES_FROM_SPEC",
+      "checks": [
+        {
+          "check": "news_cycle",
+          "value": 4037.9032258064517,
+          "expected_range": [
+            15,
+            45
+          ],
+          "unit": "min",
+          "status": "FAIL"
+        },
+        {
+          "check": "jumps_present",
+          "value": null,
+          "expected_range": [
+            5,
+            1000000000
+          ],
+          "unit": "events",
+          "status": "MISSING"
+        }
+      ]
+    },
+    {
+      "file": "OHLC_SFX Vol 80_M5.csv",
+      "family": "unknown",
+      "verdict": "SKIPPED",
+      "reason": "Error tokenizing data. C error: out of memory",
+      "checks": []
+    },
+    {
+      "file": "OHLC_SFX Vol 99_M1.csv",
+      "family": "SFX Vol",
+      "param": 99,
+      "tf": "M1",
+      "verdict": "DEVIATES_FROM_SPEC",
+      "checks": [
+        {
+          "check": "news_cycle",
+          "value": 200.56976744186048,
+          "expected_range": [
+            15,
+            45
+          ],
+          "unit": "min",
+          "status": "FAIL"
+        },
+        {
+          "check": "jumps_present",
+          "value": null,
+          "expected_range": [
+            5,
+            1000000000
+          ],
+          "unit": "events",
+          "status": "MISSING"
+        }
+      ]
+    },
+    {
+      "file": "OHLC_SFX Vol 99_M15.csv",
+      "family": "SFX Vol",
+      "param": 99,
+      "tf": "M15",
+      "verdict": "DEVIATES_FROM_SPEC",
+      "checks": [
+        {
+          "check": "news_cycle",
+          "value": 1641.3406940063091,
+          "expected_range": [
+            15,
+            45
+          ],
+          "unit": "min",
+          "status": "FAIL"
+        },
+        {
+          "check": "jumps_present",
+          "value": null,
+          "expected_range": [
+            5,
+            1000000000
+          ],
+          "unit": "events",
+          "status": "MISSING"
+        }
+      ]
+    },
+    {
+      "file": "OHLC_SFX Vol 99_M5.csv",
+      "family": "unknown",
+      "verdict": "SKIPPED",
+      "reason": "Error tokenizing data. C error: out of memory",
+      "checks": []
+    },
+    {
+      "file": "OHLC_SwitchX 1200_M1.csv",
+      "family": "SwitchX",
+      "param": 1200,
+      "tf": "M1",
+      "verdict": "MATCHES_SPEC",
+      "checks": [
+        {
+          "check": "jumps_up_present",
+          "value": 1518,
+          "expected_range": [
+            5,
+            1000000000
+          ],
+          "unit": "events",
+          "status": "PASS"
+        },
+        {
+          "check": "jumps_down_present",
+          "value": 1157,
+          "expected_range": [
+            5,
+            1000000000
+          ],
+          "unit": "events",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "file": "OHLC_SwitchX 1200_M15.csv",
+      "family": "SwitchX",
+      "param": 1200,
+      "tf": "M15",
+      "verdict": "DEVIATES_FROM_SPEC",
+      "checks": [
+        {
+          "check": "jumps_up_present",
+          "value": 0,
+          "expected_range": [
+            5,
+            1000000000
+          ],
+          "unit": "events",
+          "status": "FAIL"
+        },
+        {
+          "check": "jumps_down_present",
+          "value": 0,
+          "expected_range": [
+            5,
+            1000000000
+          ],
+          "unit": "events",
+          "status": "FAIL"
+        }
+      ]
+    },
+    {
+      "file": "OHLC_SwitchX 1200_M5.csv",
+      "family": "unknown",
+      "verdict": "SKIPPED",
+      "reason": "Error tokenizing data. C error: out of memory",
+      "checks": []
+    },
+    {
+      "file": "OHLC_SwitchX 1800_M1.csv",
+      "family": "SwitchX",
+      "param": 1800,
+      "tf": "M1",
+      "verdict": "MATCHES_SPEC",
+      "checks": [
+        {
+          "check": "jumps_up_present",
+          "value": 1441,
+          "expected_range": [
+            5,
+            1000000000
+          ],
+          "unit": "events",
+          "status": "PASS"
+        },
+        {
+          "check": "jumps_down_present",
+          "value": 1548,
+          "expected_range": [
+            5,
+            1000000000
+          ],
+          "unit": "events",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "file": "OHLC_SwitchX 1800_M15.csv",
+      "family": "SwitchX",
+      "param": 1800,
+      "tf": "M15",
+      "verdict": "DEVIATES_FROM_SPEC",
+      "checks": [
+        {
+          "check": "jumps_up_present",
+          "value": 0,
+          "expected_range": [
+            5,
+            1000000000
+          ],
+          "unit": "events",
+          "status": "FAIL"
+        },
+        {
+          "check": "jumps_down_present",
+          "value": 0,
+          "expected_range": [
+            5,
+            1000000000
+          ],
+          "unit": "events",
+          "status": "FAIL"
+        }
+      ]
+    },
+    {
+      "file": "OHLC_SwitchX 1800_M5.csv",
+      "family": "unknown",
+      "verdict": "SKIPPED",
+      "reason": "Error tokenizing data. C error: out of memory",
+      "checks": []
+    },
+    {
+      "file": "OHLC_SwitchX 600_M1.csv",
+      "family": "SwitchX",
+      "param": 600,
+      "tf": "M1",
+      "verdict": "MATCHES_SPEC",
+      "checks": [
+        {
+          "check": "jumps_up_present",
+          "value": 193,
+          "expected_range": [
+            5,
+            1000000000
+          ],
+          "unit": "events",
+          "status": "PASS"
+        },
+        {
+          "check": "jumps_down_present",
+          "value": 64,
+          "expected_range": [
+            5,
+            1000000000
+          ],
+          "unit": "events",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "file": "OHLC_SwitchX 600_M15.csv",
+      "family": "SwitchX",
+      "param": 600,
+      "tf": "M15",
+      "verdict": "DEVIATES_FROM_SPEC",
+      "checks": [
+        {
+          "check": "jumps_up_present",
+          "value": 0,
+          "expected_range": [
+            5,
+            1000000000
+          ],
+          "unit": "events",
+          "status": "FAIL"
+        },
+        {
+          "check": "jumps_down_present",
+          "value": 0,
+          "expected_range": [
+            5,
+            1000000000
+          ],
+          "unit": "events",
+          "status": "FAIL"
+        }
+      ]
+    },
+    {
+      "file": "OHLC_SwitchX 600_M5.csv",
+      "family": "unknown",
+      "verdict": "SKIPPED",
+      "reason": "Error tokenizing data. C error: out of memory",
+      "checks": []
+    },
+    {
+      "file": "OHLC_TrendX 1200_M1.csv",
+      "family": "TrendX",
+      "param": 1200,
+      "tf": "M1",
+      "verdict": "MATCHES_SPEC",
+      "checks": [
+        {
+          "check": "jumps_up_present",
+          "value": 1380,
+          "expected_range": [
+            5,
+            1000000000
+          ],
+          "unit": "events",
+          "status": "PASS"
+        },
+        {
+          "check": "jumps_down_present",
+          "value": 1113,
+          "expected_range": [
+            5,
+            1000000000
+          ],
+          "unit": "events",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "file": "OHLC_TrendX 1200_M15.csv",
+      "family": "TrendX",
+      "param": 1200,
+      "tf": "M15",
+      "verdict": "DEVIATES_FROM_SPEC",
+      "checks": [
+        {
+          "check": "jumps_up_present",
+          "value": 0,
+          "expected_range": [
+            5,
+            1000000000
+          ],
+          "unit": "events",
+          "status": "FAIL"
+        },
+        {
+          "check": "jumps_down_present",
+          "value": 0,
+          "expected_range": [
+            5,
+            1000000000
+          ],
+          "unit": "events",
+          "status": "FAIL"
+        }
+      ]
+    },
+    {
+      "file": "OHLC_TrendX 1200_M5.csv",
+      "family": "unknown",
+      "verdict": "SKIPPED",
+      "reason": "Error tokenizing data. C error: out of memory",
+      "checks": []
+    },
+    {
+      "file": "OHLC_TrendX 1800_M1.csv",
+      "family": "unknown",
+      "verdict": "SKIPPED",
+      "reason": "Error tokenizing data. C error: out of memory",
+      "checks": []
+    },
+    {
+      "file": "OHLC_TrendX 1800_M15.csv",
+      "family": "TrendX",
+      "param": 1800,
+      "tf": "M15",
+      "verdict": "DEVIATES_FROM_SPEC",
+      "checks": [
+        {
+          "check": "jumps_up_present",
+          "value": 0,
+          "expected_range": [
+            5,
+            1000000000
+          ],
+          "unit": "events",
+          "status": "FAIL"
+        },
+        {
+          "check": "jumps_down_present",
+          "value": 0,
+          "expected_range": [
+            5,
+            1000000000
+          ],
+          "unit": "events",
+          "status": "FAIL"
+        }
+      ]
+    },
+    {
+      "file": "OHLC_TrendX 1800_M5.csv",
+      "family": "unknown",
+      "verdict": "SKIPPED",
+      "reason": "Error tokenizing data. C error: out of memory",
+      "checks": []
+    },
+    {
+      "file": "OHLC_TrendX 600_M1.csv",
+      "family": "unknown",
+      "verdict": "SKIPPED",
+      "reason": "Error tokenizing data. C error: out of memory",
+      "checks": []
+    },
+    {
+      "file": "OHLC_TrendX 600_M15.csv",
+      "family": "TrendX",
+      "param": 600,
+      "tf": "M15",
+      "verdict": "DEVIATES_FROM_SPEC",
+      "checks": [
+        {
+          "check": "jumps_up_present",
+          "value": 0,
+          "expected_range": [
+            5,
+            1000000000
+          ],
+          "unit": "events",
+          "status": "FAIL"
+        },
+        {
+          "check": "jumps_down_present",
+          "value": 0,
+          "expected_range": [
+            5,
+            1000000000
+          ],
+          "unit": "events",
+          "status": "FAIL"
+        }
+      ]
+    },
+    {
+      "file": "OHLC_TrendX 600_M5.csv",
+      "family": "unknown",
+      "verdict": "SKIPPED",
+      "reason": "Error tokenizing data. C error: out of memory",
+      "checks": []
+    }
+  ],
+  "summary_by_family": {
+    "BreakX": {
+      "total": 9,
+      "match": 3,
+      "deviate": 6,
+      "insufficient": 0
+    },
+    "FX Vol": {
+      "total": 15,
+      "match": 0,
+      "deviate": 15,
+      "insufficient": 0
+    },
+    "FiboX": {
+      "total": 3,
+      "match": 0,
+      "deviate": 3,
+      "insufficient": 0
+    },
+    "FlipX": {
+      "total": 15,
+      "match": 15,
+      "deviate": 0,
+      "insufficient": 0
+    },
+    "GainX": {
+      "total": 21,
+      "match": 3,
+      "deviate": 18,
+      "insufficient": 0
+    },
+    "PainX": {
+      "total": 18,
+      "match": 1,
+      "deviate": 17,
+      "insufficient": 0
+    },
+    "PlusX": {
+      "total": 3,
+      "match": 0,
+      "deviate": 3,
+      "insufficient": 0
+    },
+    "SFX Vol": {
+      "total": 13,
+      "match": 0,
+      "deviate": 13,
+      "insufficient": 0
+    },
+    "unknown": {
+      "total": 10,
+      "match": 0,
+      "deviate": 0,
+      "insufficient": 0
+    },
+    "SwitchX": {
+      "total": 6,
+      "match": 3,
+      "deviate": 3,
+      "insufficient": 0
+    },
+    "TrendX": {
+      "total": 4,
+      "match": 1,
+      "deviate": 3,
+      "insufficient": 0
+    }
+  }
+}

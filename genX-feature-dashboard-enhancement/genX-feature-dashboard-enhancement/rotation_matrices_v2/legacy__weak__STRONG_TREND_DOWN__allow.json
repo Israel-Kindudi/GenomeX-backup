@@ -1,0 +1,60 @@
+{
+  "matrix_id": "legacy__weak__STRONG_TREND_DOWN",
+  "engine": "legacy",
+  "generated_at": "2026-11-03T03:12:41.832788",
+  "description": "Weak edge cells for legacy engine \u2014 3 cells, $2,448 expected PnL",
+  "default_action": "block",
+  "allow": [
+    {
+      "strategy": "Scalping RSI+VWMA (tuned)",
+      "symbol": "GainX 600",
+      "regime": "STRONG_TREND_DOWN",
+      "session": "DEAD_ZONE"
+    },
+    {
+      "strategy": "Scalping RSI+VWMA (default)",
+      "symbol": "MAX PainX 1000",
+      "regime": "STRONG_TREND_DOWN",
+      "session": "ASIAN"
+    },
+    {
+      "strategy": "Scalping DMI+MACD (default)",
+      "symbol": "TrendX 600",
+      "regime": "STRONG_TREND_DOWN",
+      "session": "ASIAN"
+    }
+  ],
+  "cell_count": 3,
+  "cells": [
+    {
+      "strategy": "Scalping RSI+VWMA (tuned)",
+      "symbol": "GainX 600",
+      "regime": "STRONG_TREND_DOWN",
+      "session": "DEAD_ZONE",
+      "size_pct": 50,
+      "n": 14,
+      "expected_pnl": 1622.66,
+      "win_rate": 0.5
+    },
+    {
+      "strategy": "Scalping RSI+VWMA (default)",
+      "symbol": "MAX PainX 1000",
+      "regime": "STRONG_TREND_DOWN",
+      "session": "ASIAN",
+      "size_pct": 50,
+      "n": 17,
+      "expected_pnl": 272.97,
+      "win_rate": 0.588
+    },
+    {
+      "strategy": "Scalping DMI+MACD (default)",
+      "symbol": "TrendX 600",
+      "regime": "STRONG_TREND_DOWN",
+      "session": "ASIAN",
+      "size_pct": 50,
+      "n": 70,
+      "expected_pnl": 552.47,
+      "win_rate": 0.529
+    }
+  ]
+}

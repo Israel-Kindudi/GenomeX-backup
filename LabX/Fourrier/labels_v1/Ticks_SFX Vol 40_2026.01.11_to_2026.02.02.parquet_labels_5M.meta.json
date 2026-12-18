@@ -1,0 +1,24 @@
+{
+  "source": "C:\\Users\\PC\\GenomeX\\LabX\\Fourrier\\ohlc_clean\\Ticks_SFX Vol 40_2026.01.11_to_2026.02.02_5M.parquet",
+  "timeframe": "5M",
+  "rows": 6336,
+  "dna_found": false,
+  "dna_params": {
+    "hurst": 0.5,
+    "jump_intensity": 0.01,
+    "found": false
+  },
+  "label_params": {
+    "hurst": 0.5,
+    "jump_intensity": 0.01,
+    "scale": 1.0,
+    "fast_window": 21,
+    "slow_window": 55,
+    "event_z": 5.0
+  },
+  "stats": {
+    "regime_changes": 372,
+    "drops": 10,
+    "jumps": 9
+  }
+}

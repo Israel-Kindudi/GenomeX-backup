@@ -1,0 +1,70 @@
+{
+  "generated_at": "2026-10-06T23:03:27.974102Z",
+  "config": {
+    "k_windows": 3,
+    "target_risk_pct": 0.005,
+    "gross_cap": 1.5,
+    "net_cap": 1.0,
+    "signals": [
+      {
+        "label": "painx_rsi",
+        "strategy": "ScalpingStrategyRSI_VWMA"
+      },
+      {
+        "label": "switchx_rsi",
+        "strategy": "ScalpingStrategyRSI_VWMA"
+      },
+      {
+        "label": "breakx_adx",
+        "strategy": "TrendFollowingADX"
+      }
+    ]
+  },
+  "window_stats": [
+    {
+      "window": 1,
+      "bars": "33293",
+      "total_pnl": -0.9780172861427545,
+      "sharpe": -0.01608198132931991,
+      "max_dd": 1.0458723117849527
+    },
+    {
+      "window": 2,
+      "bars": "33293",
+      "total_pnl": -1.8391958747697381,
+      "sharpe": -0.030354641899321234,
+      "max_dd": 2.08361621781813
+    },
+    {
+      "window": 3,
+      "bars": "33294",
+      "total_pnl": -1.32647521314621,
+      "sharpe": -0.02059816066387839,
+      "max_dd": 1.9963041415688574
+    }
+  ],
+  "portfolio": {
+    "total_pnl": -4.143688374058703,
+    "sharpe": -0.022299661707380757,
+    "max_dd": 4.251632988850076,
+    "bars": 99880,
+    "win_rate": 0.7025263510122135
+  },
+  "per_signal_window_pnl": {
+    "painx_rsi": [
+      3.1209430827281697,
+      2.239528724151556,
+      2.7977154375905426
+    ],
+    "switchx_rsi": [
+      -2.8968612285661473,
+      -2.5862822068094977,
+      -2.838076162361743
+    ],
+    "breakx_adx": [
+      -1.202099140304777,
+      -1.492442392111797,
+      -1.2861144883750097
+    ]
+  }
+}

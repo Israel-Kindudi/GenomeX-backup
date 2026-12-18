@@ -1,0 +1,278 @@
+#!/usr/bin/env python
+"""
+CLI launcher for the GenX live trading engine with Regime Detection.
+"""
+
+import sys
+import os
+import json
+import argparse
+from datetime import datetime
+
+from sympy import symbols
+
+# Ensure project root is in sys.path
+project_root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+if project_root not in sys.path:
+    sys.path.insert(0, project_root)
+
+from live_trading.live_trading_ml_gate import LiveTradingEngine, ALL_SYMBOLS
+from live_trading.live_trading_ml_gate import load_strategies_from_backtest
+
+try:
+    from utils.interactive_config import (
+        interactive_select_strategies,
+        interactive_select_symbols,
+        save_config,
+        load_config,
+        DEFAULT_CONFIG_PATH
+    )
+except ImportError:
+    def interactive_select_strategies(strategies, grouping_csv=None):
+        return strategies
+    def interactive_select_symbols(symbols):
+        return symbols
+    def save_config(config, path=None):
+        print("Config saved (interactive_config not available)")
+    def load_config(path=None):
+        return {}
+    DEFAULT_CONFIG_PATH = "live_config_interactive.json"
+
+
+def parse_args():
+    parser = argparse.ArgumentParser(
+        description="GenX Live Trading Engine (with Regime Detection)",
+        formatter_class=argparse.RawDescriptionHelpFormatter,
+        epilog="""
+Examples:
+  python run_live_reg_detection.py
+  python run_live_reg_detection.py -s "BreakX 600,FX Vol 20" -t "Scalping DMI+MACD (default)"
+  python run_live_reg_detection.py --real --risk 2.0 --cycles 50 --interval 300
+  python run_live_reg_detection.py --config utils/live_config_interactive.json
+  python run_live_reg_detection.py --use-optimized --breakeven 0.4 --profit-lock 0.5
+  python run_live_reg_detection.py --no-regime
+        """
+    )
+
+    parser.add_argument("-s", "--symbols", type=str, help="Comma-separated list of symbols.")
+    parser.add_argument("-t", "--strategies", type=str, help="Comma-separated list of strategies.")
+    parser.add_argument("--demo", action="store_true", default=True, help="Demo mode (default).")
+    parser.add_argument("--real", action="store_false", dest="demo", help="Real mode.")
+    parser.add_argument("--cycles", type=int, default=100, help="Number of cycles.")
+    parser.add_argument("--bars", type=int, default=200, help="Bars per cycle.")
+    parser.add_argument("--interval", type=int, default=60, help="Seconds between cycles.")
+    parser.add_argument("--risk", type=float, default=1.0, help="Risk per trade in percent.")
+    parser.add_argument("--terminal", type=str, help="Path to MT5 terminal executable.")
+    parser.add_argument("--max-positions", type=int, default=7, help="Max total positions.")
+    parser.add_argument("--max-per-strategy", type=int, default=3, help="Max per strategy.")
+    parser.add_argument("--use-optimized", action="store_true", help="Use optimized params.")
+    parser.add_argument("--breakeven", type=float, default=0.0, help="Breakeven trigger (fraction of TP).")
+    parser.add_argument("--profit-lock", type=float, default=0.5, help="Profit lock fraction.")
+    parser.add_argument("--no-regime", action="store_true", help="Disable regime detection.")
+    parser.add_argument("-c", "--config", type=str, help="Load configuration from JSON.")
+    parser.add_argument("--list-symbols", action="store_true", help="List symbols and exit.")
+    parser.add_argument("--list-strategies", action="store_true", help="List strategies and exit.")
+    parser.add_argument("--use-fourrier-gate", action="store_true",
+                        help="Enable Fourrier LabX gate")
+    parser.add_argument("--fourrier-symbols", type=str, default="BreakX 1200",
+                        help="Comma-separated symbols for Fourrier gate")
+    parser.add_argument("--fourrier-buy-threshold", type=float, default=0.5,
+                        help="Minimum p(regime_up_next_5) to allow BUY")
+    parser.add_argument("--fourrier-sell-threshold", type=float, default=0.5,
+                        help="Maximum p(regime_up_next_5) to allow SELL")
+    parser.add_argument("--enable-stacking", action="store_true",
+                        help="Enable hierarchical size multiplier")
+    parser.add_argument("--max-size-multiplier", type=float, default=1.5,
+                        help="Hard cap on size multiplier")
+    return parser.parse_args()
+
+
+def load_config_file(path: str) -> dict:
+    with open(path, 'r') as f:
+        return json.load(f)
+
+
+def main():
+    args = parse_args()
+
+    # -------- Utility flags --------
+    if args.list_symbols:
+        print("Available symbols:")
+        for sym in ALL_SYMBOLS:
+            print(f"  - {sym}")
+        return
+
+    if args.list_strategies:
+        strategies = load_strategies_from_backtest()
+        print("Strategies loaded from backtest summary:")
+        for s in strategies:
+            print(f"  - {s}")
+        return
+
+    # -------- Load config file if provided --------
+    config_overrides = {}
+    if args.config:
+        config_overrides = load_config_file(args.config)
+        for key, value in config_overrides.items():
+            if key == 'symbols' and isinstance(value, list):
+                args.symbols = ",".join(value)
+            elif key == 'strategies' and isinstance(value, list):
+                args.strategies = ",".join(value)
+            elif key == 'demo':
+                args.demo = value
+            elif key == 'cycles':
+                args.cycles = value
+            elif key == 'bars':
+                args.bars = value
+            elif key == 'interval':
+                args.interval = value
+            elif key == 'risk':
+                args.risk = value
+            elif key == 'terminal':
+                args.terminal = value
+            elif key == 'max_positions':
+                args.max_positions = value
+            elif key == 'max_per_strategy':
+                args.max_per_strategy = value
+            elif key == 'use_optimized':
+                args.use_optimized = value
+            elif key == 'breakeven_trigger':
+                args.breakeven = value
+            elif key == 'profit_lock_fraction':
+                args.profit_lock = value
+            elif key == 'use_regime_detection':
+                args.no_regime = not value
+
+    # -------- Interactive mode --------
+    if not args.config and not args.symbols and not args.strategies:
+        print("No configuration provided. Entering interactive setup...")
+        saved = load_config(DEFAULT_CONFIG_PATH)
+        if saved:
+            print("\n✅ Found previous configuration:")
+            print(f"  Strategies: {saved.get('strategies', [])}")
+            print(f"  Symbols: {saved.get('symbols', [])}")
+            use_saved = input("Use this configuration? (y/n) [default=y]: ").strip().lower()
+            if use_saved != 'n':
+                if 'symbols' in saved and saved['symbols']:
+                    args.symbols = ",".join(saved['symbols'])
+                if 'strategies' in saved and saved['strategies']:
+                    args.strategies = ",".join(saved['strategies'])
+                if 'demo' in saved:
+                    args.demo = saved['demo']
+                if 'cycles' in saved:
+                    args.cycles = saved['cycles']
+                if 'interval' in saved:
+                    args.interval = saved['interval']
+                if 'risk' in saved:
+                    args.risk = saved['risk']
+                if 'terminal' in saved:
+                    args.terminal = saved['terminal']
+                if 'max_positions' in saved:
+                    args.max_positions = saved['max_positions']
+                if 'max_per_strategy' in saved:
+                    args.max_per_strategy = saved['max_per_strategy']
+                if 'use_optimized' in saved:
+                    args.use_optimized = saved['use_optimized']
+                if 'breakeven_trigger' in saved:
+                    args.breakeven = saved['breakeven_trigger']
+                if 'profit_lock_fraction' in saved:
+                    args.profit_lock = saved['profit_lock_fraction']
+                if 'use_regime_detection' in saved:
+                    args.no_regime = not saved['use_regime_detection']
+
+        if not args.symbols:
+            symbols = interactive_select_symbols(ALL_SYMBOLS)
+            args.symbols = ",".join(symbols)
+
+        if not args.strategies:
+            strategies = load_strategies_from_backtest()
+            grouping_csv = os.getenv("STRATEGY_GROUPING_CSV", "analysis/strategy_groups.csv")
+            if not os.path.exists(grouping_csv):
+                for p in ["strategy_groups.csv", "../analysis/strategy_groups.csv"]:
+                    if os.path.exists(p):
+                        grouping_csv = p
+                        break
+            selected = interactive_select_strategies(strategies, grouping_csv)
+            args.strategies = ",".join(selected)
+
+        config_to_save = {
+            'symbols': [s.strip() for s in args.symbols.split(',')] if args.symbols else [],
+            'strategies': [s.strip() for s in args.strategies.split(',')] if args.strategies else [],
+            'demo': args.demo,
+            'cycles': args.cycles,
+            'interval': args.interval,
+            'risk': args.risk,
+            'terminal': getattr(args, 'terminal', None),
+            'max_positions': args.max_positions,
+            'max_per_strategy': args.max_per_strategy,
+            'use_optimized': args.use_optimized,
+            'breakeven_trigger': args.breakeven,
+            'profit_lock_fraction': args.profit_lock,
+            'use_regime_detection': not args.no_regime
+        }
+        save_config(config_to_save, DEFAULT_CONFIG_PATH)
+
+    # -------- Validate symbols --------
+    if args.symbols:
+        symbols = [s.strip() for s in args.symbols.split(",")]
+        invalid = [s for s in symbols if s not in ALL_SYMBOLS]
+        if invalid:
+            print(f"❌ Invalid symbol(s): {invalid}")
+            print(f"Available: {', '.join(ALL_SYMBOLS)}")
+            return
+    else:
+        symbols = None
+
+    terminal_path = getattr(args, 'terminal', None) or os.getenv("MT5_TERMINAL")
+
+    # -------- Summary + confirmation --------
+    print("\n📋 Configuration Summary:")
+    print(f"   Symbols: {symbols or 'ALL'}")
+    print(f"   Strategies: {args.strategies or 'from backtest'}")
+    print(f"   Demo mode: {args.demo}")
+    print(f"   Risk: {args.risk} percent per trade")
+    print(f"   Max total positions: {args.max_positions}")
+    print(f"   Max per strategy: {args.max_per_strategy}")
+    print(f"   Use optimized: {args.use_optimized}")
+    print(f"   Terminal: {terminal_path or 'default'}")
+    print(f"   Breakeven trigger: {args.breakeven*100:.1f} percent of TP")
+    print(f"   Profit lock fraction: {args.profit_lock*100:.1f} percent")
+    print(f"   Regime detection: {not args.no_regime}")
+    print("=" * 60)
+
+    confirm = input("Start trading with this configuration? (y/n) [default=y]: ").strip().lower()
+    if confirm not in ['', 'y', 'yes']:
+        print("Aborted by user.")
+        return
+
+    # -------- Instantiate and run --------
+        # Parse Fourrier symbol list from CLI (comma-separated string)
+    fourrier_symbols = [s.strip() for s in args.fourrier_symbols.split(",") if s.strip()]
+
+    engine = LiveTradingEngine(
+        symbols=symbols,
+        strategy_list=[s.strip() for s in args.strategies.split(",")] if args.strategies else None,
+        demo_mode=args.demo,
+        verbose=True,
+        risk_per_trade=args.risk,
+        terminal_path=terminal_path,
+        max_total_positions=args.max_positions,
+        max_positions_per_strategy=args.max_per_strategy,
+        use_optimized=args.use_optimized,
+        breakeven_trigger=args.breakeven,
+        profit_lock_fraction=args.profit_lock,
+        use_regime_detection=not args.no_regime,
+        # Fourrier gate
+        use_fourrier_gate=args.use_fourrier_gate,
+        fourrier_symbols=fourrier_symbols,
+        fourrier_buy_threshold=args.fourrier_buy_threshold,
+        fourrier_sell_threshold=args.fourrier_sell_threshold,
+        # Stacking
+        enable_stacking=args.enable_stacking,
+        max_size_multiplier=args.max_size_multiplier,
+    )
+    engine.run(cycles=args.cycles, bars=args.bars, interval=args.interval)
+
+
+if __name__ == "__main__":
+    main()

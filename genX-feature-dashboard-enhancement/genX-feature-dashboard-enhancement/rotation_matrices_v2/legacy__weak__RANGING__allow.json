@@ -1,0 +1,108 @@
+{
+  "matrix_id": "legacy__weak__RANGING",
+  "engine": "legacy",
+  "generated_at": "2026-11-03T03:12:41.830333",
+  "description": "Weak edge cells for legacy engine \u2014 6 cells, $3,570 expected PnL",
+  "default_action": "block",
+  "allow": [
+    {
+      "strategy": "Scalping RSI+VWMA (default)",
+      "symbol": "FX Vol 99",
+      "regime": "RANGING",
+      "session": "NY_OVERLAP"
+    },
+    {
+      "strategy": "Scalping RSI+VWMA (default)",
+      "symbol": "FlipX 3",
+      "regime": "RANGING",
+      "session": "ASIAN"
+    },
+    {
+      "strategy": "Scalping RSI+VWMA (default)",
+      "symbol": "PainX 1200",
+      "regime": "RANGING",
+      "session": "NY_OVERLAP"
+    },
+    {
+      "strategy": "Scalping DMI+MACD (default)",
+      "symbol": "PlusX 1",
+      "regime": "RANGING",
+      "session": "ASIAN"
+    },
+    {
+      "strategy": "Scalping DMI+MACD (tuned)",
+      "symbol": "SFX Vol 40",
+      "regime": "RANGING",
+      "session": "ASIAN"
+    },
+    {
+      "strategy": "Scalping RSI+VWMA (tuned)",
+      "symbol": "TrendX 600",
+      "regime": "RANGING",
+      "session": "ASIAN"
+    }
+  ],
+  "cell_count": 6,
+  "cells": [
+    {
+      "strategy": "Scalping RSI+VWMA (default)",
+      "symbol": "FX Vol 99",
+      "regime": "RANGING",
+      "session": "NY_OVERLAP",
+      "size_pct": 50,
+      "n": 26,
+      "expected_pnl": 364.84,
+      "win_rate": 0.385
+    },
+    {
+      "strategy": "Scalping RSI+VWMA (default)",
+      "symbol": "FlipX 3",
+      "regime": "RANGING",
+      "session": "ASIAN",
+      "size_pct": 50,
+      "n": 14,
+      "expected_pnl": 1156.32,
+      "win_rate": 0.429
+    },
+    {
+      "strategy": "Scalping RSI+VWMA (default)",
+      "symbol": "PainX 1200",
+      "regime": "RANGING",
+      "session": "NY_OVERLAP",
+      "size_pct": 50,
+      "n": 12,
+      "expected_pnl": 102.71,
+      "win_rate": 0.5
+    },
+    {
+      "strategy": "Scalping DMI+MACD (default)",
+      "symbol": "PlusX 1",
+      "regime": "RANGING",
+      "session": "ASIAN",
+      "size_pct": 50,
+      "n": 62,
+      "expected_pnl": 801.86,
+      "win_rate": 0.468
+    },
+    {
+      "strategy": "Scalping DMI+MACD (tuned)",
+      "symbol": "SFX Vol 40",
+      "regime": "RANGING",
+      "session": "ASIAN",
+      "size_pct": 50,
+      "n": 27,
+      "expected_pnl": 899.08,
+      "win_rate": 0.407
+    },
+    {
+      "strategy": "Scalping RSI+VWMA (tuned)",
+      "symbol": "TrendX 600",
+      "regime": "RANGING",
+      "session": "ASIAN",
+      "size_pct": 50,
+      "n": 13,
+      "expected_pnl": 244.79,
+      "win_rate": 0.692
+    }
+  ]
+}

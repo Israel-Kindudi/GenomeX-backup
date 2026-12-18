@@ -1,0 +1,86 @@
+{
+  "symbol": "PainX 600",
+  "feature_cols": [
+    "entry_price",
+    "lot",
+    "sl",
+    "tp",
+    "exit_price",
+    "holding_minutes",
+    "hour",
+    "pnl_per_lot",
+    "entry_hour",
+    "entry_day",
+    "sl_distance_pct",
+    "tp_distance_pct",
+    "rr_ratio",
+    "is_buy",
+    "log_lot"
+  ],
+  "accuracy": 0.999350991054201,
+  "n_samples": 228040,
+  "win_rate": 0.44885984914927207,
+  "trained_at": "2026-10-10T01:17:56.577914",
+  "feature_importance": [
+    {
+      "feature": "pnl_per_lot",
+      "importance": 0.8952564346371161
+    },
+    {
+      "feature": "holding_minutes",
+      "importance": 0.09171171621385187
+    },
+    {
+      "feature": "log_lot",
+      "importance": 0.003092101215967124
+    },
+    {
+      "feature": "lot",
+      "importance": 0.002794666080085258
+    },
+    {
+      "feature": "entry_price",
+      "importance": 0.0023228924513046595
+    },
+    {
+      "feature": "exit_price",
+      "importance": 0.0020858685533773026
+    },
+    {
+      "feature": "entry_hour",
+      "importance": 0.00045349314016198056
+    },
+    {
+      "feature": "hour",
+      "importance": 0.0003774431763058882
+    },
+    {
+      "feature": "sl_distance_pct",
+      "importance": 0.0003571644103590585
+    },
+    {
+      "feature": "tp",
+      "importance": 0.0003062788823000455
+    },
+    {
+      "feature": "entry_day",
+      "importance": 0.0002928449039452569
+    },
+    {
+      "feature": "tp_distance_pct",
+      "importance": 0.0002901606706367887
+    },
+    {
+      "feature": "is_buy",
+      "importance": 0.000247823514779743
+    },
+    {
+      "feature": "sl",
+      "importance": 0.00023268600640197507
+    },
+    {
+      "feature": "rr_ratio",
+      "importance": 0.0001784261434071318
+    }
+  ]
+}

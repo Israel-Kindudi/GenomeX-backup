@@ -1,0 +1,60 @@
+{
+  "name": "genx-desktop",
+  "version": "1.0.8",
+  "description": "GenX desktop and mobile shells for https://genx.vortech.markets",
+  "main": "main.js",
+  "scripts": {
+    "prepare:bridge-python": "powershell.exe -NoProfile -ExecutionPolicy Bypass -File scripts/prepare-bridge-python.ps1",
+    "build:frontend": "node scripts/build-desktop-frontend.cjs",
+    "pack:win": "npm run prepare:bridge-python && npm run build:frontend && electron-builder --win --dir",
+    "pack:win:verify": "npm run prepare:bridge-python && npm run build:frontend && electron-builder --win --dir --config.forceCodeSigning=false --config.directories.output=release-python-runtime-verify",
+    "dist:win": "npm run prepare:bridge-python && npm run build:frontend && electron-builder --win nsis",
+    "test:bridge": "python -m unittest discover -s tests -p test_bridge_client.py"
+  },
+  "devDependencies": {
+    "electron": "45.3.3",
+    "electron-builder": "26.18.0"
+  },
+  "allowScripts": {
+    "electron@45.3.3": true
+  },
+  "build": {
+    "appId": "com.vortech.genx.localtest",
+    "productName": "GenX",
+    "forceCodeSigning": true,
+    "directories": {
+      "output": "release-genx-v108"
+    },
+    "files": [
+      "main.js",
+      "preload.js",
+      "package.json",
+      "build/genx.ico"
+    ],
+    "extraResources": [
+      {
+        "from": "bridge-runtime",
+        "to": "bridge-runtime"
+      },
+      {
+        "from": "build/bridge-python-3.14.10-win_amd64",
+        "to": "bridge-runtime/python"
+      },
+      {
+        "from": "../genx-website-production-v3/frontend/.next/standalone",
+        "to": "frontend"
+      }
+    ],
+    "win": {
+      "target": "nsis",
+      "icon": "build/genx.ico",
+      "artifactName": "Genx-${version}.${ext}"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "installerIcon": "build/genx.ico",
+      "uninstallerIcon": "build/genx.ico"
+    }
+  }
+}

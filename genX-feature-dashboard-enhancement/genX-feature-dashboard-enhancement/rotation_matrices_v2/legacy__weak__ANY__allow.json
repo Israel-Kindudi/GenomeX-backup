@@ -1,0 +1,252 @@
+{
+  "matrix_id": "legacy__weak__ANY",
+  "engine": "legacy",
+  "generated_at": "2026-11-03T03:12:41.826720",
+  "description": "Weak edge cells for legacy engine \u2014 15 cells, $6,734 expected PnL",
+  "default_action": "block",
+  "allow": [
+    {
+      "strategy": "Scalping HMA+Stoch (tuned)",
+      "symbol": "BreakX 600",
+      "regime": "ANY",
+      "session": "NY_OVERLAP"
+    },
+    {
+      "strategy": "Trend Following ADX (default)",
+      "symbol": "BreakX 600",
+      "regime": "ANY",
+      "session": "ASIAN"
+    },
+    {
+      "strategy": "Scalping RSI+VWMA (tuned)",
+      "symbol": "FX Vol 60",
+      "regime": "ANY",
+      "session": "DEAD_ZONE"
+    },
+    {
+      "strategy": "Scalping DMI+MACD (default)",
+      "symbol": "FiboX",
+      "regime": "ANY",
+      "session": "ASIAN"
+    },
+    {
+      "strategy": "Scalping DMI+MACD (tuned)",
+      "symbol": "FiboX",
+      "regime": "ANY",
+      "session": "ASIAN"
+    },
+    {
+      "strategy": "Scalping VWAP+StochRSI (default)",
+      "symbol": "FlipX 2",
+      "regime": "ANY",
+      "session": "LONDON"
+    },
+    {
+      "strategy": "Scalping VWAP+StochRSI (tuned)",
+      "symbol": "FlipX 2",
+      "regime": "ANY",
+      "session": "LONDON"
+    },
+    {
+      "strategy": "Scalping DMI+MACD (default)",
+      "symbol": "FlipX 4",
+      "regime": "ANY",
+      "session": "NY_OVERLAP"
+    },
+    {
+      "strategy": "Scalping DMI+MACD (tuned)",
+      "symbol": "FlipX 4",
+      "regime": "ANY",
+      "session": "NY_OVERLAP"
+    },
+    {
+      "strategy": "Scalping VWAP+StochRSI (default)",
+      "symbol": "GainX 400",
+      "regime": "ANY",
+      "session": "LONDON"
+    },
+    {
+      "strategy": "Scalping VWAP+StochRSI (default)",
+      "symbol": "GainX 600",
+      "regime": "ANY",
+      "session": "LONDON"
+    },
+    {
+      "strategy": "Scalping RSI+VWMA (default)",
+      "symbol": "GainX 999",
+      "regime": "ANY",
+      "session": "NY_AFTERNOON"
+    },
+    {
+      "strategy": "Scalping VWAP+StochRSI (default)",
+      "symbol": "PainX 400",
+      "regime": "ANY",
+      "session": "ASIAN"
+    },
+    {
+      "strategy": "Scalping VWAP+StochRSI (tuned)",
+      "symbol": "PainX 400",
+      "regime": "ANY",
+      "session": "ASIAN"
+    },
+    {
+      "strategy": "Scalping HMA+Stoch(tuned)",
+      "symbol": "TrendX 1200",
+      "regime": "ANY",
+      "session": "ASIAN"
+    }
+  ],
+  "cell_count": 15,
+  "cells": [
+    {
+      "strategy": "Scalping HMA+Stoch (tuned)",
+      "symbol": "BreakX 600",
+      "regime": "ANY",
+      "session": "NY_OVERLAP",
+      "size_pct": 50,
+      "n": 15,
+      "expected_pnl": 76.08,
+      "win_rate": 0.667
+    },
+    {
+      "strategy": "Trend Following ADX (default)",
+      "symbol": "BreakX 600",
+      "regime": "ANY",
+      "session": "ASIAN",
+      "size_pct": 50,
+      "n": 11,
+      "expected_pnl": 543.6,
+      "win_rate": 0.273
+    },
+    {
+      "strategy": "Scalping RSI+VWMA (tuned)",
+      "symbol": "FX Vol 60",
+      "regime": "ANY",
+      "session": "DEAD_ZONE",
+      "size_pct": 50,
+      "n": 15,
+      "expected_pnl": 88.68,
+      "win_rate": 0.4
+    },
+    {
+      "strategy": "Scalping DMI+MACD (default)",
+      "symbol": "FiboX",
+      "regime": "ANY",
+      "session": "ASIAN",
+      "size_pct": 50,
+      "n": 12,
+      "expected_pnl": 99.31,
+      "win_rate": 0.583
+    },
+    {
+      "strategy": "Scalping DMI+MACD (tuned)",
+      "symbol": "FiboX",
+      "regime": "ANY",
+      "session": "ASIAN",
+      "size_pct": 50,
+      "n": 14,
+      "expected_pnl": 114.54,
+      "win_rate": 0.429
+    },
+    {
+      "strategy": "Scalping VWAP+StochRSI (default)",
+      "symbol": "FlipX 2",
+      "regime": "ANY",
+      "session": "LONDON",
+      "size_pct": 50,
+      "n": 62,
+      "expected_pnl": 104.13,
+      "win_rate": 0.339
+    },
+    {
+      "strategy": "Scalping VWAP+StochRSI (tuned)",
+      "symbol": "FlipX 2",
+      "regime": "ANY",
+      "session": "LONDON",
+      "size_pct": 50,
+      "n": 39,
+      "expected_pnl": 203.12,
+      "win_rate": 0.282
+    },
+    {
+      "strategy": "Scalping DMI+MACD (default)",
+      "symbol": "FlipX 4",
+      "regime": "ANY",
+      "session": "NY_OVERLAP",
+      "size_pct": 50,
+      "n": 16,
+      "expected_pnl": 6.98,
+      "win_rate": 0.688
+    },
+    {
+      "strategy": "Scalping DMI+MACD (tuned)",
+      "symbol": "FlipX 4",
+      "regime": "ANY",
+      "session": "NY_OVERLAP",
+      "size_pct": 50,
+      "n": 10,
+      "expected_pnl": 1.6,
+      "win_rate": 0.5
+    },
+    {
+      "strategy": "Scalping VWAP+StochRSI (default)",
+      "symbol": "GainX 400",
+      "regime": "ANY",
+      "session": "LONDON",
+      "size_pct": 50,
+      "n": 35,
+      "expected_pnl": 11.06,
+      "win_rate": 0.514
+    },
+    {
+      "strategy": "Scalping VWAP+StochRSI (default)",
+      "symbol": "GainX 600",
+      "regime": "ANY",
+      "session": "LONDON",
+      "size_pct": 50,
+      "n": 25,
+      "expected_pnl": 239.05,
+      "win_rate": 0.24
+    },
+    {
+      "strategy": "Scalping RSI+VWMA (default)",
+      "symbol": "GainX 999",
+      "regime": "ANY",
+      "session": "NY_AFTERNOON",
+      "size_pct": 50,
+      "n": 13,
+      "expected_pnl": 2865.9,
+      "win_rate": 0.462
+    },
+    {
+      "strategy": "Scalping VWAP+StochRSI (default)",
+      "symbol": "PainX 400",
+      "regime": "ANY",
+      "session": "ASIAN",
+      "size_pct": 50,
+      "n": 44,
+      "expected_pnl": 1543.44,
+      "win_rate": 0.477
+    },
+    {
+      "strategy": "Scalping VWAP+StochRSI (tuned)",
+      "symbol": "PainX 400",
+      "regime": "ANY",
+      "session": "ASIAN",
+      "size_pct": 50,
+      "n": 35,
+      "expected_pnl": 796.63,
+      "win_rate": 0.429
+    },
+    {
+      "strategy": "Scalping HMA+Stoch(tuned)",
+      "symbol": "TrendX 1200",
+      "regime": "ANY",
+      "session": "ASIAN",
+      "size_pct": 50,
+      "n": 12,
+      "expected_pnl": 39.72,
+      "win_rate": 0.5
+    }
+  ]
+}

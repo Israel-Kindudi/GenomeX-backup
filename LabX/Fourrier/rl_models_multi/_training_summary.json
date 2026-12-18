@@ -1,0 +1,96 @@
+{
+  "generated_at": "2026-10-06T21:04:44.024529Z",
+  "total_elapsed_sec": 13116.4,
+  "total_timesteps_per_agent": 1000000,
+  "n_agents": 8,
+  "results": [
+    {
+      "name": "BreakX_600",
+      "status": "ok",
+      "elapsed_sec": 13032.9,
+      "mean_reward_last50": 150.76527404785156,
+      "std_reward_last50": 467.32965087890625,
+      "max_reward": 859.21875,
+      "min_reward": -1046.2608642578125,
+      "n_episodes": 200,
+      "model_path": "C:\\Users\\PC\\GenomeX\\LabX\\Fourrier\\rl_models_multi\\BreakX_600\\ppo_BreakX_600_final.zip"
+    },
+    {
+      "name": "BreakX_1200",
+      "status": "ok",
+      "elapsed_sec": 13046.3,
+      "mean_reward_last50": 17.462867736816406,
+      "std_reward_last50": 302.6006164550781,
+      "max_reward": 628.6160888671875,
+      "min_reward": -642.5941162109375,
+      "n_episodes": 200,
+      "model_path": "C:\\Users\\PC\\GenomeX\\LabX\\Fourrier\\rl_models_multi\\BreakX_1200\\ppo_BreakX_1200_final.zip"
+    },
+    {
+      "name": "BreakX_1800",
+      "status": "ok",
+      "elapsed_sec": 13069.8,
+      "mean_reward_last50": -62.98310089111328,
+      "std_reward_last50": 166.3990478515625,
+      "max_reward": 249.60153198242188,
+      "min_reward": -484.4195861816406,
+      "n_episodes": 200,
+      "model_path": "C:\\Users\\PC\\GenomeX\\LabX\\Fourrier\\rl_models_multi\\BreakX_1800\\ppo_BreakX_1800_final.zip"
+    },
+    {
+      "name": "GainX_999",
+      "status": "ok",
+      "elapsed_sec": 13083.6,
+      "mean_reward_last50": -289.53289794921875,
+      "std_reward_last50": 699.7576293945312,
+      "max_reward": 926.5982055664062,
+      "min_reward": -1605.901123046875,
+      "n_episodes": 200,
+      "model_path": "C:\\Users\\PC\\GenomeX\\LabX\\Fourrier\\rl_models_multi\\GainX_999\\ppo_GainX_999_final.zip"
+    },
+    {
+      "name": "PainX_600",
+      "status": "ok",
+      "elapsed_sec": 13070.5,
+      "mean_reward_last50": 1657.0089111328125,
+      "std_reward_last50": 184.82046508789062,
+      "max_reward": 2004.543701171875,
+      "min_reward": 1153.223388671875,
+      "n_episodes": 716,
+      "model_path": "C:\\Users\\PC\\GenomeX\\LabX\\Fourrier\\rl_models_multi\\PainX_600\\ppo_PainX_600_final.zip"
+    },
+    {
+      "name": "FiboX",
+      "status": "ok",
+      "elapsed_sec": 13088.6,
+      "mean_reward_last50": -683.2745361328125,
+      "std_reward_last50": 672.7371826171875,
+      "max_reward": 114.99996948242188,
+      "min_reward": -2673.697265625,
+      "n_episodes": 200,
+      "model_path": "C:\\Users\\PC\\GenomeX\\LabX\\Fourrier\\rl_models_multi\\FiboX\\ppo_FiboX_final.zip"
+    },
+    {
+      "name": "PlusX_1",
+      "status": "ok",
+      "elapsed_sec": 13078.2,
+      "mean_reward_last50": -116.55925750732422,
+      "std_reward_last50": 791.8414306640625,
+      "max_reward": 886.6013793945312,
+      "min_reward": -1865.8487548828125,
+      "n_episodes": 200,
+      "model_path": "C:\\Users\\PC\\GenomeX\\LabX\\Fourrier\\rl_models_multi\\PlusX_1\\ppo_PlusX_1_final.zip"
+    },
+    {
+      "name": "QuadX",
+      "status": "ok",
+      "elapsed_sec": 13087.8,
+      "mean_reward_last50": -167.11228942871094,
+      "std_reward_last50": 995.8596801757812,
+      "max_reward": 1636.6490478515625,
+      "min_reward": -2895.08056640625,
+      "n_episodes": 200,
+      "model_path": "C:\\Users\\PC\\GenomeX\\LabX\\Fourrier\\rl_models_multi\\QuadX\\ppo_QuadX_final.zip"
+    }
+  ]
+}

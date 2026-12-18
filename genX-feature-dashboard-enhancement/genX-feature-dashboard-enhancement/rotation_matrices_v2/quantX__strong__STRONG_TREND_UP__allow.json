@@ -1,0 +1,92 @@
+{
+  "matrix_id": "quantX__strong__STRONG_TREND_UP",
+  "engine": "quantX",
+  "generated_at": "2026-11-03T03:12:41.857680",
+  "description": "Strong edge cells for quantX engine \u2014 5 cells, $5,716 expected PnL",
+  "default_action": "block",
+  "allow": [
+    {
+      "strategy": "quantX: keltner_reversion",
+      "symbol": "BreakX 600",
+      "regime": "STRONG_TREND_UP",
+      "session": "NY_AFTERNOON"
+    },
+    {
+      "strategy": "quantX: obv_divergence",
+      "symbol": "BreakX 600",
+      "regime": "STRONG_TREND_UP",
+      "session": "NY_AFTERNOON"
+    },
+    {
+      "strategy": "quantX: bollinger_squeeze_breakout",
+      "symbol": "MAX GainX 2000",
+      "regime": "STRONG_TREND_UP",
+      "session": "ASIAN"
+    },
+    {
+      "strategy": "quantX: kalman_trend",
+      "symbol": "SFX Vol 20",
+      "regime": "STRONG_TREND_UP",
+      "session": "LONDON"
+    },
+    {
+      "strategy": "quantX: triple_confirmation",
+      "symbol": "SFX Vol 20",
+      "regime": "STRONG_TREND_UP",
+      "session": "NY_AFTERNOON"
+    }
+  ],
+  "cell_count": 5,
+  "cells": [
+    {
+      "strategy": "quantX: keltner_reversion",
+      "symbol": "BreakX 600",
+      "regime": "STRONG_TREND_UP",
+      "session": "NY_AFTERNOON",
+      "size_pct": 50,
+      "n": 9,
+      "expected_pnl": 2183.77,
+      "win_rate": 0.667
+    },
+    {
+      "strategy": "quantX: obv_divergence",
+      "symbol": "BreakX 600",
+      "regime": "STRONG_TREND_UP",
+      "session": "NY_AFTERNOON",
+      "size_pct": 50,
+      "n": 10,
+      "expected_pnl": 923.28,
+      "win_rate": 0.6
+    },
+    {
+      "strategy": "quantX: bollinger_squeeze_breakout",
+      "symbol": "MAX GainX 2000",
+      "regime": "STRONG_TREND_UP",
+      "session": "ASIAN",
+      "size_pct": 50,
+      "n": 7,
+      "expected_pnl": 1672.64,
+      "win_rate": 0.571
+    },
+    {
+      "strategy": "quantX: kalman_trend",
+      "symbol": "SFX Vol 20",
+      "regime": "STRONG_TREND_UP",
+      "session": "LONDON",
+      "size_pct": 50,
+      "n": 5,
+      "expected_pnl": 279.23,
+      "win_rate": 0.6
+    },
+    {
+      "strategy": "quantX: triple_confirmation",
+      "symbol": "SFX Vol 20",
+      "regime": "STRONG_TREND_UP",
+      "session": "NY_AFTERNOON",
+      "size_pct": 50,
+      "n": 5,
+      "expected_pnl": 657.2,
+      "win_rate": 0.6
+    }
+  ]
+}

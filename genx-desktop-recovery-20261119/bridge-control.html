@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="dark">
+    <title>GenX MT5 Bridge</title>
+    <style>
+      :root { color-scheme: dark; font: 14px system-ui, sans-serif; background: #101827; color: #e5e7eb; }
+      body { margin: 0; padding: 1.25rem; }
+      h1 { font-size: 1.25rem; margin: 0 0 .4rem; }
+      p { color: #cbd5e1; line-height: 1.5; }
+      label { display: block; margin: .85rem 0 .3rem; }
+      input { box-sizing: border-box; width: 100%; padding: .65rem; border: 1px solid #475569; border-radius: .4rem; background: #0b1220; color: #f8fafc; }
+      button { border: 0; border-radius: .4rem; padding: .65rem .85rem; margin: .8rem .35rem 0 0; background: #2563eb; color: white; cursor: pointer; }
+      button.secondary { background: #334155; }
+      button:disabled { opacity: .6; cursor: wait; }
+      .notice { border-left: 3px solid #f59e0b; padding: .55rem .75rem; background: #1e293b; }
+      #account, #status { white-space: pre-wrap; overflow-wrap: anywhere; }
+      #status { min-height: 4rem; max-height: 12rem; overflow: auto; border: 1px solid #334155; border-radius: .4rem; padding: .6rem; background: #0b1220; }
+      .muted { font-size: .85rem; color: #94a3b8; }
+    </style>
+  </head>
+  <body>
+    <h1>GenX MT5 Bridge</h1>
+    <p class="notice">Install bridge dependencies once to initialize and detect the default logged-in MT5 terminal automatically. Detection is read-only and sends no orders. Automatic trading stays off; live-account orders require a separate dashboard confirmation each session. Limits: 0.25% equity risk per trade, up to 3 open positions, and a 1% daily equity-loss stop. Never enter your broker password here.</p>
+    <p>Bridge: <span id="endpoint">Loading…</span></p>
+    <button id="install" class="secondary" type="button">Install bridge dependencies</button>
+    <h2>MT5 account</h2>
+    <div id="account">Not checked</div>
+    <button id="detect" class="secondary" type="button">Detect current MT5 account</button>
+
+    <h2>Bridge credentials</h2>
+    <p class="muted">Credentials are encrypted by Windows secure storage. They are sent only to the configured GenX bridge over TLS. Never enter a broker password here.</p>
+    <form id="settings">
+      <label for="username">GenX bridge username</label>
+      <input id="username" autocomplete="username" required>
+      <label for="password">GenX password</label>
+      <input id="password" type="password" autocomplete="new-password">
+      <label for="license">Bridge license key</label>
+      <input id="license" autocomplete="off" required>
+      <label for="mt5Path">MT5 terminal path (optional)</label>
+      <input id="mt5Path" autocomplete="off" placeholder="Auto-detect installed terminal">
+      <button id="save" type="submit">Save encrypted settings</button>
+    </form>
+
+    <h2>Connection</h2>
+    <button id="connect" type="button">Connect to GenX bridge</button>
+    <button id="disconnect" class="secondary" type="button">Disconnect</button>
+    <p id="status" role="status" aria-live="polite">Idle</p>
+    <script src="bridge-control.js"></script>
+  </body>
+</html>
